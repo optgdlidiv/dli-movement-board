@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DLI Area Movement Board</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a control office board, dense, exact, calm
+   IDEA the section diagram and line chart a DLI section controller already reads
+   PICTURE the section map with each train moving on the actual section line it used
+   COLOUR white or near-black ground, black ink, coaching blue, goods orange, signal red only for faults
+   TYPE Archivo expanded 800 for the clock and titles, Archivo for text
+   LAYOUT clock bar, tabs, then the working screen; map wide with a list beside it; stacks on a phone */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#ededed);--mut:light-dark(#595959,#a6a6a6);--rule:light-dark(#d9d9d6,#303030);--pan:light-dark(#f4f4f1,#181818);--trk:light-dark(#9a9a96,#5a5a5a);--c:light-dark(#1d4ed8,#7fa6ff);--g:light-dark(#c2410c,#ff9b5e);--red:light-dark(#c8001f,#ff6075);--sel:light-dark(#111,#fff)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+button,select,input,textarea{font:inherit;color:inherit}
+.wrap{max-width:1320px;margin:0 auto;padding:0 max(16px,3vw)}
+header{border-bottom:4px solid var(--ink)}
+.top{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:end;justify-content:space-between;padding-block:20px 14px}
+h1{font-size:clamp(28px,4vw,44px);line-height:1.05;letter-spacing:-.02em;margin:0;font-stretch:112%;font-weight:800;text-wrap:balance}
+.sub{margin:6px 0 0;color:var(--mut);font-size:15px}
+.tag{display:inline-block;background:var(--ink);color:var(--bg);padding:1px 8px;border-radius:3px;font-size:13px;font-weight:700;margin-right:6px}
+.clock{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
+.now{font-size:clamp(34px,5vw,52px);font-weight:800;font-stretch:125%;line-height:1;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.btn{min-height:44px;padding:0 16px;border:1.5px solid var(--ink);background:var(--bg);border-radius:6px;cursor:pointer;font-weight:600}
+.btn:hover{background:var(--pan)}
+.btn.pri{background:var(--ink);color:var(--bg)}
+:focus-visible{outline:3px solid var(--c);outline-offset:2px}
+select{min-height:44px;border:1.5px solid var(--ink);background:var(--bg);border-radius:6px;padding:0 10px;font-size:16px}
+#slider{width:min(360px,100%);accent-color:var(--ink);height:44px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:0;border-top:1px solid var(--rule)}
+.kpi{padding:10px 16px 12px 0}
+.kpi b{display:block;font-size:30px;font-stretch:112%;font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi span{color:var(--mut);font-size:14px}
+.kpi.bad b{color:var(--red)}
+nav{display:flex;gap:4px;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;border-bottom:1px solid var(--rule);margin-top:4px}
+nav a{flex:none;padding:12px 14px;text-decoration:none;color:var(--mut);font-weight:600;border-bottom:3px solid transparent;margin-bottom:-1px;white-space:nowrap}
+nav a:hover{color:var(--ink)}
+nav a[aria-current=page]{color:var(--ink);border-color:var(--ink)}
+section.view{display:none;padding-block:20px 48px}
+section.view.on{display:block}
+h2{font-size:clamp(22px,2.6vw,30px);line-height:1.1;letter-spacing:-.015em;margin:0 0 6px;font-stretch:108%;font-weight:800;text-wrap:balance}
+h3{font-size:17px;margin:0 0 8px}
+.lead{color:var(--mut);margin:0 0 16px;max-width:75ch}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:20px}
+.fig{position:relative;min-height:420px;border:1px solid var(--rule);border-radius:8px;background:var(--pan)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{paint-order:stroke;stroke:var(--pan);stroke-width:4px;font-family:Archivo,sans-serif}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mut);margin-top:10px}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:-1px;margin-right:6px}
+.panel{border:1px solid var(--rule);border-radius:8px;padding:14px 16px;background:var(--bg)}
+.list{list-style:none;margin:0;padding:0;max-height:420px;overflow:auto}
+.list li+li{border-top:1px solid var(--rule)}
+.row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 10px;align-items:center;width:100%;text-align:left;background:none;border:0;padding:10px 4px;cursor:pointer;min-height:44px}
+.row:hover{background:var(--pan)}
+.id{font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
+.m{color:var(--mut);font-size:14px}
+.t{white-space:nowrap;font-variant-numeric:tabular-nums}
+.flag{color:var(--red);font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.chip{min-height:44px;padding:0 14px;border:1.5px solid var(--rule);border-radius:22px;background:var(--bg);cursor:pointer;font-weight:600}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.stn{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:20px}
+.lines{border-top:2px solid var(--ink)}
+.ln{display:grid;grid-template-columns:110px minmax(0,1fr) 92px;gap:12px;align-items:center;border-bottom:1px solid var(--rule);padding:6px 0;min-height:48px}
+.ln .nm b{display:block;font-variant-numeric:tabular-nums}
+.trk{position:relative;height:30px;display:flex;align-items:center}
+.trk::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:3px solid var(--trk)}
+.trk.pf::after{content:"";position:absolute;left:8%;right:8%;top:calc(50% + 6px);height:7px;background:var(--rule);border-radius:2px}
+.occ{position:relative;z-index:1;margin-left:24%;padding:3px 12px;border-radius:4px;color:#fff;font-weight:700;font-size:14px;border:0;cursor:pointer;min-height:30px}
+.occ.C{background:var(--c)}.occ.G{background:var(--g)}
+:root .occ{color:light-dark(#fff,#0e0e0e)}
+.nxt{position:relative;z-index:1;margin-left:24%;padding:2px 10px;background:var(--bg);border:1.5px dashed var(--trk);border-radius:4px;font-size:14px;color:var(--mut)}
+.use{font-size:14px;font-variant-numeric:tabular-nums;text-align:right}
+.bar{height:6px;background:var(--rule);border-radius:3px;margin-top:3px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--ink)}
+.note{font-size:13px;color:var(--mut)}
+.ow{font-size:13px;font-weight:700;color:var(--ink);border:1px solid var(--ink);border-radius:3px;padding:0 4px;margin-left:4px;white-space:nowrap}
+.scroll{overflow-x:auto}
+.tl{min-width:900px}
+.tlh,.tlr{display:grid;grid-template-columns:110px minmax(0,1fr) 56px;align-items:center}
+.tlh{font-size:13px;color:var(--mut);border-bottom:2px solid var(--ink)}
+.hrs{position:relative;height:24px}
+.hrs span{position:absolute;transform:translateX(-50%);top:3px}
+.tlr{border-bottom:1px solid var(--rule);min-height:34px}
+.tlr .nm{font-size:14px;font-weight:700}
+.lane{position:relative;height:34px;background:repeating-linear-gradient(90deg,transparent 0,transparent calc(100%/24 - 1px),var(--rule) calc(100%/24 - 1px),var(--rule) calc(100%/24))}
+.bk{position:absolute;top:7px;height:20px;border-radius:3px;border:0;padding:0;cursor:pointer;min-width:5px}
+.bk.C{background:var(--c)}.bk.G{background:var(--g)}
+.bk.x{outline:2.5px solid var(--red);outline-offset:1px;z-index:2}
+.nowl{position:absolute;top:0;bottom:0;width:2px;background:var(--red);z-index:3;pointer-events:none}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--mut);font-weight:600;border-bottom:2px solid var(--ink)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cnt{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px}
+.hb{display:grid;grid-template-columns:44px minmax(0,1fr) 28px;gap:8px;align-items:center;font-size:13px;font-variant-numeric:tabular-nums}
+.hb .b2{display:flex;flex-direction:column;gap:2px}
+.hb i{display:block;height:8px;border-radius:2px}
+.ins{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px}
+.iss{list-style:none;margin:0;padding:0}
+.iss li{border-bottom:1px solid var(--rule)}
+.iss button{display:grid;grid-template-columns:96px minmax(0,1fr);gap:4px 12px;width:100%;text-align:left;background:none;border:0;padding:12px 4px;cursor:pointer}
+.iss button:hover{background:var(--pan)}
+.sev{font-size:13px;font-weight:700;white-space:nowrap}
+.sev.r{color:var(--red)}.sev.o{color:var(--g)}
+.sug{border-top:2px solid var(--ink)}
+.sug div{padding:12px 0;border-bottom:1px solid var(--rule)}
+.sug b{display:block;margin-bottom:2px}
+textarea{width:100%;min-height:260px;font-size:14px;font-family:ui-monospace,Consolas,monospace;border:1.5px solid var(--ink);border-radius:6px;padding:10px;background:var(--bg)}
+.ask{background:var(--pan);border-radius:8px;padding:14px 18px}
+.ask ol{margin:6px 0 0;padding-left:20px}
+.ask li{margin:6px 0}
+#drawer{position:fixed;right:16px;bottom:16px;width:min(420px,calc(100vw - 32px));max-height:70vh;overflow:auto;background:var(--bg);border:2px solid var(--ink);border-radius:10px;padding:14px 16px;box-shadow:0 8px 24px rgb(0 0 0/.18);z-index:20;display:none}
+#drawer.on{display:block}
+#drawer table{font-size:14px}
+#drawer th,#drawer td{padding:6px}
+.cls{float:right;min-height:44px;min-width:44px;border:0;background:none;font-size:22px;cursor:pointer}
+.empty{color:var(--mut);padding:16px 0}
+@media(max-width:980px){.grid2,.stn,.cnt,.ins{grid-template-columns:minmax(0,1fr)}.list{max-height:none}}
+@media(max-width:600px){.fig{min-height:340px}.ln{grid-template-columns:84px minmax(0,1fr) 64px;gap:8px}.occ,.nxt{margin-left:4%}table{font-size:13px}th,td{padding:6px 4px}.iss button{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<div class="top">
+<div>
+<h1>DLI area movement board</h1>
+<p class="sub"><span class="tag">Mockup</span>All trains, times and counts below are sample data, made up to show how the screens would work.</p>
+</div>
+<div class="clock" aria-label="Day clock">
+<div class="now" id="now">06:20</div>
+<button class="btn pri" id="play" type="button">Pause</button>
+<label class="m" for="speed">Speed</label>
+<select id="speed"><option value="1">1 min per second</option><option value="3" selected>3 min per second</option><option value="10">10 min per second</option></select>
+<input type="range" id="slider" min="0" max="1439" value="380" aria-label="Time of day">
+</div>
+</div>
+<div class="kpis" id="kpis"></div>
+<nav id="tabs" aria-label="Screens">
+<a href="#map">Section map</a>
+<a href="#station">Station view</a>
+<a href="#timeline">Line timeline</a>
+<a href="#counts">Received and despatched</a>
+<a href="#insights">Lapses and suggestions</a>
+<a href="#data">Your data</a>
+</nav>
+</div>
+</header>
+
+<main class="wrap">
+<section class="view" id="v-map">
+<h2>Where every train is right now</h2>
+<p class="lead">The DLI to GZB section with every station and the number of section lines between them. Each dot is a train, drawn on the section line it actually used. Tap a dot or a row to see its run.</p>
+<div class="grid2">
+<div>
+<div class="fig"><svg id="mapsvg" role="img" aria-label="Section map with moving trains"></svg></div>
+<div class="legend"><span><i class="dot" style="background:var(--c)"></i>Coaching</span><span><i class="dot" style="background:var(--g)"></i>Goods</span><span><i class="dot" style="background:var(--bg);border:2.5px solid var(--red)"></i>Train with a route fault</span><span>Solid line: both ways · Dashed: one way only</span></div>
+</div>
+<div class="panel">
+<h3 id="movh">On the move</h3>
+<ul class="list" id="moving"></ul>
+</div>
+</div>
+</section>
+
+<section class="view" id="v-station">
+<h2 id="sth">Station view</h2>
+<p class="lead">Each line of the station from top to bottom, as in your layout drawing, with the train on it at the clock time and how busy it was through the sample day.</p>
+<div class="chips" id="chips1"></div>
+<div class="stn">
+<div class="lines" id="lines"></div>
+<div class="panel"><h3>Connections from your tables</h3><p id="stinfo" style="margin:0"></p><h3 style="margin-top:16px">Busiest and idle lines today</h3><div id="stbusy"></div></div>
+</div>
+</section>
+
+<section class="view" id="v-timeline">
+<h2 id="tlh">Line timeline</h2>
+<p class="lead">One row per line, 00:00 to 24:00. Each block is a train holding that line, from arrival to departure. Blocks with a red outline overlap another train on the same line. The red rule is the clock.</p>
+<div class="chips" id="chips2"></div>
+<div class="scroll"><div class="tl" id="tl"></div></div>
+<p class="note">Assumption: a train that starts here holds its line 15 minutes before departure, and a train that ends here holds it 15 minutes after arrival.</p>
+</section>
+
+<section class="view" id="v-counts">
+<h2 id="cnth">Received and despatched</h2>
+<p class="lead">Trains despatched from one station and received at the next, for the sample day, with running time against a standard time.</p>
+<div class="cnt">
+<div class="scroll"><table id="ctab"></table></div>
+<div>
+<h3>DSBP, trains per hour</h3>
+<p class="m" style="margin:0 0 10px">Every NDLS to GZB train must use DSBP line 1. Dark bars are line 1 (L-R), grey bars are line 2 (R-L).</p>
+<div id="hours"></div>
+</div>
+</div>
+<p class="note">Standard times are placeholders (coaching; goods taken as 1.5 times). They would come from your working timetable.</p>
+</section>
+
+<section class="view" id="v-insights">
+<h2 id="insh">Lapses and suggestions</h2>
+<p class="lead">The board checks every train against the connection tables you shared, and flags clashes, long holds, slow runs and missing reports. Suggestions come from the same data and your layouts.</p>
+<div class="ins">
+<div><h3>Lapses found</h3><ul class="iss" id="iss"></ul></div>
+<div><h3>Better use of lines and platforms</h3><div class="sug" id="sug"></div></div>
+</div>
+</section>
+
+<section class="view" id="v-data">
+<h2>How your data would go in</h2>
+<p class="lead">One row per train per station: the line or platform it used, arrival and departure times, and which section line it came in on. Paste your own rows below and press Load to redraw every screen. Nothing leaves this page.</p>
+<div class="cnt">
+<div>
+<label for="csv"><b>Train movements (CSV)</b></label>
+<textarea id="csv" spellcheck="false"></textarea>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px"><button class="btn pri" id="load" type="button">Load</button><button class="btn" id="reset" type="button">Back to sample</button><span id="msg" class="m" style="align-self:center"></span></div>
+</div>
+<div>
+<div class="ask">
+<b>Questions for you before the real build</b>
+<ol>
+<li>Will your data be train by train with times at each station (as here), or only counts per station pair?</li>
+<li>Do you record which line or platform each train used? Without it, the route checks and timelines cannot work.</li>
+<li>Can you share booked times, so delays can be measured against the timetable?</li>
+<li>Should a day run 00:00 to 24:00 or by shifts?</li>
+<li>Which stations beyond GZB and DLI should appear on the map?</li>
+</ol>
+</div>
+<p class="m">Columns: train, type (Coaching or Goods), station code, line as in your layout (e.g. PF-3, ML-8, 7A), arrive and depart as HH:MM, came_by is the section line used to arrive (e.g. DGL, 5TH, 1UP). The real site would read the same file from GitHub.</p>
+</div>
+</div>
+</section>
+</main>
+
+<aside id="drawer" aria-live="polite"></aside>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const mm=s=>/^\d{1,2}:\d{2}$/.test(s||'')?(+s.split(':')[0])*60+(+s.split(':')[1]):null;
+const hm=m=>{m=((Math.round(m)%1440)+1440)%1440;return String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0')};
+const L=(a,pf,note,dir)=>({l:a,pf:pf||'',note:note||'',dir:dir||''});
+
+const ST={
+DLI:{x:.03,y:.5,info:'Left: DKZ and DEE. Right: SZM, DSA and NDLS. Lines 13 and 14 are bay lines that only reach DSA. Lines 28, 29 and 30 reach SZM only. Line 15 has no route to DSA.',
+ lines:[L('27','PF-16'),L('26'),L('25'),L('24'),L('23'),L('22'),L('1','PF-15'),L('2','PF-14'),L('4A-3A'),L('4-3','PF-12/13'),L('6-5','PF-11'),L('8-7','PF-10'),L('10-9','PF-9'),L('12A-11A'),L('12-11','PF-5/6'),L('13','PF-8','DSA side only'),L('14','PF-7','DSA side only'),L('15','PF-4','No DSA route'),L('28','PF-3','SZM only'),L('29','PF-2','SZM only'),L('30','PF-1','SZM only')]},
+NDLS:{x:.17,y:.5,info:'Left: DLI, SZM, DKZ and DEE. Right: six section lines to TKJ. DKZ 4B and DEE 6ML reach only lines 10 and below. TKJ 5th line reaches only lines 8 and below.',
+ lines:['16','15','14','13A','13','12','11','10','9','8','7A','7','6','5A','5','4','3','2','1A','1'].map(l=>L(l,/A/.test(l)?'':'PF-'+l,(+l>8||l=='13A')?'No TKJ 5th line':''))},
+TKJ:{x:.32,y:.5,info:'Left: NDLS. Right: DSBP (DGL, UGL) and NZM. Line 4 is L-R only and line 3 is R-L only. DSBP DGL leaves from every line except 3.',
+ lines:[L('7','PF-7'),L('6','PF-6'),L('4','PF-5','','LR'),L('3','PF-4','','RL'),L('2','PF-3'),L('1','PF-2'),L('5','PF-1')]},
+NZM:{x:.41,y:.1,ext:1},
+DSBP:{x:.465,y:.5,info:'One path each way. Line 1 is L-R only (TKJ DGL to SBB 1 or DSAP 1). Line 2 is R-L only. Every NDLS to GZB train uses line 1.',
+ lines:[L('1','','Only L-R path','LR'),L('2','','Only R-L path','RL')]},
+ANVT:{x:.585,y:.16,info:'Terminal. Every line leaves L-R on SBB section line 1 and arrives R-L from SBB section line 2.',
+ lines:[L('1','PF-1'),L('1A'),L('2','PF-2'),L('3','PF-3'),L('3A'),L('4','PF-4'),L('5','PF-5'),L('5A'),L('6','PF-6'),L('7','PF-7'),L('8','PF-9'),L('9'),L('10','PF-8')]},
+DSAP:{x:.585,y:.84,info:'Left: DSBC and DSA. Right: SBB and DSBP. Line 1 reaches SBB section 1 only. Line 3 has no link to DSBC.',
+ lines:[L('1'),L('2'),L('3')]},
+SBB:{x:.70,y:.5,info:'Left: DSAP, DSBP and ANVT. Right: four lines to GZB. Line 8 cannot reach DSBP line 2. Line 1 cannot go L-R to GZB section line 2.',
+ lines:[L('1'),L('2','PF-1'),L('3'),L('4'),L('5','PF-2'),L('6','PF-3'),L('7'),L('8','PF-5','No route to DSBP 2')]},
+GZB:{x:.85,y:.5,info:'Left: SBB section lines 1 to 4. Right: GUH, MFH and CYZ. ML-8 is L-R only, ML-7 is R-L only. PF-6 cannot reach GUH or MFH. CYZ 3rd line cannot reach ML-8, CHG-2 or CHG-1.',
+ lines:[L('CHG-12'),L('CHG-11'),L('PF-1','PF-1'),L('PF-2','PF-2'),L('ML-8','','','LR'),L('ML-7','','','RL'),L('PF-3','PF-3'),L('PF-4','PF-4'),L('PF-5','PF-5'),L('PF-6','PF-6','No GUH or MFH'),L('CHG-2'),L('CHG-1')]},
+GUH:{x:.975,y:.2,ext:1},MFH:{x:.975,y:.5,ext:1},CYZ:{x:.975,y:.8,ext:1}
+};
+const MAIN=['DLI','NDLS','TKJ','DSBP','SBB','GZB','ANVT','DSAP'];
+const ORD={DLI:0,NDLS:1,TKJ:2,NZM:2.6,DSBP:3,ANVT:3.5,DSAP:3.5,SBB:4,GZB:5,GUH:6,MFH:6,CYZ:6};
+const SEC=[
+['DLI','NDLS',[['1ML','LR'],['2ML','RL']]],
+['NDLS','TKJ',[['6TH','B'],['UPGAL','LR'],['DNGAL','RL'],['EAST','B'],['WEST','B'],['5TH','B']]],
+['TKJ','NZM',[['3RD','B'],['EAST','B'],['WEST','B'],['EMU','B'],['DNGAL','RL'],['UPGAL','LR']]],
+['TKJ','DSBP',[['DGL','LR'],['UGL','RL']]],
+['DSBP','SBB',[['1','LR'],['2','RL']]],
+['DSBP','DSAP',[['1','B']]],
+['ANVT','SBB',[['1','LR'],['2','RL']]],
+['DSAP','SBB',[['1','B'],['2','B']]],
+['SBB','GZB',[['1','B'],['2','B'],['3','B'],['4','B']]],
+['GZB','GUH',[['1UP','LR'],['2DN','RL']]],
+['GZB','MFH',[['DN','LR'],['UP','RL']]],
+['GZB','CYZ',[['DN','LR'],['UP','RL'],['3RD','RL']]]];
+const findSec=(a,b)=>{for(const s of SEC){if(s[0]==a&&s[1]==b)return{s,fwd:1};if(s[0]==b&&s[1]==a)return{s,fwd:0}}return null};
+const RULES=[
+{s:'GZB',l:['PF-6'],nb:['GUH','MFH'],why:'GZB PF-6 has no route to or from GUH and MFH. It only works towards SBB and CYZ.'},
+{s:'DLI',l:['13','14'],nb:['DKZ','DEE','SZM','NDLS'],why:'DLI lines 13 and 14 are bay lines that only connect to DSA.'},
+{s:'DLI',l:['28','29','30'],nb:['NDLS','DSA'],why:'DLI lines 28 to 30 only reach SZM on the right side.'},
+{s:'NDLS',l:['16','15','14','13A','13','12','11','10','9'],nb:['TKJ'],via:'5TH',why:'TKJ 5th line only reaches NDLS lines 8 and below.'},
+{s:'SBB',l:['8'],nb:['DSBP'],dir:'RL',why:'SBB line 8 has no route to DSBP line 2.'},
+{s:'SBB',l:['1'],nb:['GZB'],via:'2',dir:'LR',why:'SBB line 1 cannot go L-R onto GZB section line 2.'}];
+const STD={'DLI-NDLS':14,'NDLS-TKJ':12,'TKJ-DSBP':4,'DSBP-SBB':7,'SBB-GZB':12,'ANVT-SBB':8,'DSAP-SBB':12,'DSBP-DSAP':6,'GZB-GUH':12,'GZB-MFH':12,'GZB-CYZ':12,'TKJ-NZM':10};
+const std=(a,b,ty)=>{const v=STD[a+'-'+b]??STD[b+'-'+a];return v==null?null:Math.round(v*(ty=='G'?1.5:1))};
+
+// ---------- sample data, written in the same CSV the user would paste ----------
+function sample(){
+ const r=['train,type,station,line,arrive,depart,came_by',
+ 'C101,Coaching,NDLS,9,,05:40,','C101,Coaching,TKJ,2,05:52,05:54,EAST','C101,Coaching,DSBP,1,05:58,05:59,DGL','C101,Coaching,SBB,5,06:06,06:08,1','C101,Coaching,GZB,PF-3,06:20,,2',
+ 'C111,Coaching,SBB,6,,06:00,','C111,Coaching,GZB,PF-3,06:12,06:30,3','C111,Coaching,CYZ,,06:42,,DN',
+ 'G201,Goods,NDLS,1A,,06:00,','G201,Goods,TKJ,5,06:15,06:25,5TH','G201,Goods,DSBP,1,06:31,06:33,DGL','G201,Goods,SBB,4,06:45,07:05,1','G201,Goods,GZB,CHG-1,07:20,,3',
+ 'C102,Coaching,GZB,PF-4,,06:10,','C102,Coaching,SBB,6,06:22,06:24,2','C102,Coaching,DSBP,2,06:31,06:32,2','C102,Coaching,TKJ,3,06:36,06:38,UGL','C102,Coaching,NDLS,12,06:52,,DNGAL',
+ 'C104,Coaching,NDLS,5,,06:15,','C104,Coaching,TKJ,6,06:27,06:36,6TH','C104,Coaching,DSBP,1,06:40,06:41,DGL','C104,Coaching,SBB,8,06:48,06:50,1','C104,Coaching,GZB,PF-2,07:02,,4',
+ 'C103,Coaching,DLI,4-3,,06:30,','C103,Coaching,NDLS,7,06:44,06:46,1ML','C103,Coaching,TKJ,7,06:58,07:00,6TH','C103,Coaching,DSBP,1,07:04,07:05,DGL','C103,Coaching,SBB,2,07:12,07:14,1','C103,Coaching,GZB,PF-1,07:26,,1',
+ 'C105,Coaching,GZB,PF-5,,07:30,','C105,Coaching,SBB,2,07:42,07:44,4','C105,Coaching,ANVT,3,07:52,,2',
+ 'C106,Coaching,ANVT,6,,08:05,','C106,Coaching,SBB,5,08:12,08:14,1','C106,Coaching,GZB,PF-6,08:26,08:30,2','C106,Coaching,GUH,,08:42,,1UP',
+ 'G202,Goods,GZB,CHG-2,,08:30,','G202,Goods,SBB,1,08:45,09:10,1','G202,Goods,DSAP,3,09:22,,2',
+ 'C107,Coaching,NDLS,14,,09:00,','C107,Coaching,TKJ,3,09:12,09:14,EAST','C107,Coaching,DSBP,1,09:18,09:19,DGL','C107,Coaching,SBB,6,09:26,09:28,1','C107,Coaching,GZB,PF-4,09:40,,3',
+ 'C108,Coaching,GZB,PF-1,,09:20,','C108,Coaching,SBB,2,09:32,09:34,1','C108,Coaching,DSBP,2,09:41,09:42,2','C108,Coaching,TKJ,3,09:46,09:48,UGL','C108,Coaching,NDLS,3,10:02,,DNGAL',
+ 'G203,Goods,TKJ,1,,09:30,','G203,Goods,DSBP,1,09:36,09:38,DGL','G203,Goods,SBB,7,09:54,10:20,1'];
+ const add=(id,ty,stops)=>stops.forEach(([s,l,a,d,v])=>r.push([id,ty,s,l,a==null?'':hm(a),d==null?'':hm(d),v||''].join(',')));
+ let n=300;
+ for(let h=10;h<=22;h++){
+  const lr=(t,slow)=>{const tk=[['7','6TH'],['6','6TH'],['2','EAST'],['1','WEST']][h%4];
+   add('C'+(n++),'Coaching',[['NDLS',['16','14','12','10','8','6','4','2'][h%8],null,t],['TKJ',tk[0],t+12,t+14,tk[1]],['DSBP','1',t+18,t+19,'DGL'],['SBB',['2','5','6','8'][h%4],t+26,t+28,'1'],['GZB',['PF-1','PF-2','PF-3','PF-4','PF-5'][h%5],t+40+slow,null,String(h%4+1)]])};
+  lr(h*60+10,h%5==2?7:0);
+  if(h>=17&&h<=19)lr(h*60+35,0);
+  const t=h*60+40,tk=[['3','DNGAL'],['7','6TH'],['2','EAST'],['1','WEST']][h%4];
+  add('C'+(n++),'Coaching',[['GZB',['PF-1','PF-2','PF-3','PF-4','PF-5','PF-6'][(h+2)%6],null,t],['SBB',['2','5','6'][h%3],t+12,t+14,String((h+1)%4+1)],['DSBP','2',t+21,t+22,'2'],['TKJ',tk[0],t+26,t+28,'UGL'],['NDLS',['15','13','11','9','7','5','3','1'][h%8],t+42,null,tk[1]]]);
+  if(h%3==1){const g=h*60+25;add('G'+(n++),'Goods',[['TKJ',['1','5','2'][h%3],null,g],['DSBP','1',g+6,g+8,'DGL'],['SBB',['3','4','7'][Math.floor(h/3)%3],g+20,g+32,'1'],['GZB',['CHG-1','CHG-2','CHG-11','CHG-12'][h%4],g+47,null,'3']])}
+  if(h%4==2){const g=h*60+50;add('G'+(n++),'Goods',[['GZB','CHG-11',null,g],['SBB','3',g+15,g+25,'4'],['DSBP','2',g+33,g+35,'2'],['TKJ','3',g+40,null,'UGL']])}
+ }
+ return r.join('\n');
+}
+
+// ---------- parse and analyse ----------
+let TR=[],ISS=[],BAD=[];
+function parse(txt){
+ const rows=txt.trim().split(/\r?\n/).map(r=>r.split(',').map(c=>c.trim()));
+ const head=(rows.shift()||[]).map(h=>h.toLowerCase());const ix=k=>head.indexOf(k);
+ const map=new Map(),bad=[];
+ rows.forEach((r,i)=>{if(!r.join(''))return;const id=r[ix('train')],st=(r[ix('station')]||'').toUpperCase();
+  const a=mm(r[ix('arrive')]),d=mm(r[ix('depart')]);
+  if(!id||!ST[st]||(a==null&&d==null)){bad.push(i+2);return}
+  if(!map.has(id))map.set(id,{id,ty:/^g/i.test(r[ix('type')]||'')?'G':'C',S:[]});
+  map.get(id).S.push({s:st,l:r[ix('line')]||'',a,d,via:r[ix('came_by')]||''})});
+ const trains=[...map.values()];
+ for(const t of trains){t.S.sort((x,y)=>(x.a??x.d)-(y.a??y.d));const S=t.S,n=S.length;
+  t.dir=ORD[S[n-1].s]>=ORD[S[0].s]?'LR':'RL';
+  S.forEach((s,i)=>{s.oa=s.a??(ST[s.s].ext?s.d:s.d-15);s.od=s.d??(ST[s.s].ext?s.a:s.a+15)})}
+ return {trains,bad};
+}
+function analyse(){
+ ISS=[];const push=(sev,kind,t,st,time,text)=>ISS.push({sev,kind,t,st,time,text});
+ for(const t of TR){const S=t.S;t.fault=0;
+  S.forEach((s,i)=>{const p=S[i-1],n=S[i+1];
+   const sd=ST[s.s];
+   if(sd.lines&&s.l){const ln=sd.lines.find(x=>x.l==s.l);
+    if(!ln)push('r','route',t,s.s,s.oa,`${s.s} has no line "${s.l}" in your layout.`);
+    else if(ln.dir&&ln.dir!=t.dir){t.fault=1;push('r','route',t,s.s,s.oa,`Booked on ${s.s} line ${s.l}, which is ${ln.dir=='LR'?'L-R':'R-L'} only, but this train runs ${t.dir=='LR'?'L-R':'R-L'}.`)}
+    for(const R of RULES){if(R.s!=s.s||!R.l.includes(s.l))continue;if(R.dir&&R.dir!=t.dir)continue;
+     const hit=(p&&R.nb.includes(p.s)&&(!R.via||s.via==R.via))||(n&&R.nb.includes(n.s)&&(!R.via||n.via==R.via));
+     if(hit){t.fault=1;push('r','route',t,s.s,s.oa,`No route possible: ${R.why}`)}}}
+   if(p){const f=findSec(p.s,s.s);
+    if(f){const ln=f.s[2].find(x=>x[0]==s.via);const hd=f.fwd?'LR':'RL';
+     if(ln&&ln[1]!='B'&&ln[1]!=hd){t.fault=1;push('r','route',t,s.s,s.oa,`Came in on ${p.s} to ${s.s} ${s.via} line, which only runs the other way.`)}}
+    if(p.d!=null&&s.a!=null){const run=s.a-p.d,sd2=std(p.s,s.s,t.ty);if(sd2&&run-sd2>=5)push('o','slow',t,s.s,s.a,`${p.s} to ${s.s} took ${run} min against ${sd2} min standard.`)}}
+   if(p&&n&&s.a!=null&&s.d!=null){const dw=s.d-s.a,ex=t.ty=='G'?10:2;if(dw-ex>=5)push('o','held',t,s.s,s.a,`Held ${dw-ex} min at ${s.s} line ${s.l} (stood ${dw} min).`)}
+   if(!n&&s.d!=null)push('o','missing',t,s.s,s.d,`Despatched from ${s.s} at ${hm(s.d)}, but no station has reported receiving it.`);
+  })}
+ const occ={};
+ for(const t of TR)for(const s of t.S){if(!s.l||ST[s.s].ext)continue;const k=s.s+'|'+s.l;(occ[k]=occ[k]||[]).push({t,s})}
+ for(const k in occ){const a=occ[k].sort((x,y)=>x.s.oa-y.s.oa);
+  for(let i=0;i<a.length;i++)for(let j=i+1;j<a.length&&a[j].s.oa<a[i].s.od;j++){a[i].s.x=a[j].s.x=1;
+   const [st,l]=k.split('|');push('r','clash',a[j].t,st,a[j].s.oa,`${st} line ${l} given to ${a[j].t.id} at ${hm(a[j].s.oa)} while ${a[i].t.id} still holds it until ${hm(a[i].s.od)}.`)}}
+ ISS.sort((x,y)=>(x.sev==y.sev?0:x.sev=='r'?-1:1)||x.time-y.time);
+}
+function load(txt){const p=parse(txt);TR=p.trains;BAD=p.bad;TR.forEach(t=>t.S.forEach(s=>s.x=0));analyse();renderStatic();tick(true)}
+
+// ---------- state ----------
+let T=380,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches,SEL=null,STN='GZB',lastMin=-1;
+const where=(t,m)=>{const S=t.S;for(let i=0;i<S.length;i++){const s=S[i];if(m>=s.oa&&m<=s.od)return{at:s.s,s};const n=S[i+1];if(n&&m>s.od&&m<n.oa)return{from:s.s,to:n.s,f:(m-s.od)/(n.oa-s.od),via:n.via,n}}return null};
+
+// ---------- map ----------
+const svg=$('#mapsvg');
+function drawMap(){
+ const W=svg.clientWidth,H=svg.clientHeight;if(!W)return;
+ const bw=Math.max(42,Math.min(78,W*.07)),bh=34,px=bw/2+8,py=44,fs=W<520?12:13;
+ const P=k=>[px+ST[k].x*(W-2*px),py+ST[k].y*(H-2*py)];
+ const edge=(k,ux,uy)=>ST[k].ext?10:Math.min(bw/2/Math.max(Math.abs(ux),1e-6),bh/2/Math.max(Math.abs(uy),1e-6));
+ const geo={};let o='';
+ for(const sec of SEC){const [a,b,ls]=sec;const [x1,y1]=P(a),[x2,y2]=P(b);const dx=x2-x1,dy=y2-y1,len=Math.hypot(dx,dy),ux=dx/len,uy=dy/len,nx=-uy,ny=ux;
+  const ea=edge(a,ux,uy),eb=edge(b,ux,uy),gap=W<520?3.5:5;
+  geo[a+'>'+b]={x1:x1+ux*ea,y1:y1+uy*ea,x2:x2-ux*eb,y2:y2-uy*eb,nx,ny,gap,n:ls.length,ls};
+  const g=geo[a+'>'+b];
+  ls.forEach(([k,d],i)=>{const off=(i-(ls.length-1)/2)*gap;o+=`<line x1="${g.x1+nx*off}" y1="${g.y1+ny*off}" x2="${g.x2+nx*off}" y2="${g.y2+ny*off}" stroke="var(--trk)" stroke-width="1.6" ${d=='B'?'':'stroke-dasharray="4 3"'}><title>${a}–${b} ${k} (${d=='B'?'both ways':d=='LR'?'L-R only':'R-L only'})</title></line>`});
+  if(len>(W<520?60:90)){const mx=(g.x1+g.x2)/2,my=(g.y1+g.y2)/2,off=ls.length*gap/2+12;const lx=mx+nx*off*(ny<0?-1:1),ly=my+ny*off*(ny<0?-1:1);
+   o+=`<text x="${lx}" y="${ly+4}" font-size="${fs}" fill="var(--mut)" text-anchor="middle">${ls.length}${len>140?(ls.length>1?' lines':' line'):''}</text>`}}
+ for(const k in ST){const [x,y]=P(k);
+  if(ST[k].ext){o+=`<circle cx="${x}" cy="${y}" r="6" fill="var(--pan)" stroke="var(--trk)" stroke-width="2"/><text x="${x}" y="${y-12}" font-size="${fs}" font-weight="700" text-anchor="middle" fill="var(--mut)">${k}</text>`;continue}
+  const pinch=k=='DSBP';
+  o+=`<rect x="${x-bw/2}" y="${y-bh/2}" width="${bw}" height="${bh}" rx="5" fill="var(--bg)" stroke="${pinch?'var(--red)':'var(--ink)'}" stroke-width="${pinch?2.5:2}"/><text x="${x}" y="${y+5}" font-size="${W<520?12:15}" font-weight="800" text-anchor="middle" fill="var(--ink)">${k}</text>`;
+  if(pinch&&W>=520)o+=`<text x="${x}" y="${y-bh/2-10}" font-size="13" font-weight="700" text-anchor="middle" fill="var(--red)">Pinch point</text>`}
+ const dw={};let mk='';
+ for(const t of TR){const w=where(t,T);if(!w)continue;const col=t.ty=='G'?'var(--g)':'var(--c)';let x,y;
+  if(w.at){if(ST[w.at].ext)continue;const [cx,cy]=P(w.at);const j=dw[w.at]=(dw[w.at]||0)+1;const per=Math.max(1,Math.floor((bw-4)/12));
+   x=cx-bw/2+8+((j-1)%per)*12;y=cy+bh/2+9+Math.floor((j-1)/per)*12;
+   mk+=`<rect data-id="${esc(t.id)}" x="${x-5}" y="${y-5}" width="10" height="10" rx="2" fill="${col}" stroke="${t.fault?'var(--red)':'var(--bg)'}" stroke-width="${t.fault?2.5:1.5}" style="cursor:pointer"><title>${esc(t.id)} at ${w.at} line ${esc(w.s.l)}</title></rect>`}
+  else{let g=geo[w.from+'>'+w.to],f=w.f;if(!g){g=geo[w.to+'>'+w.from];f=1-f}if(!g)continue;let i=g.ls.findIndex(z=>z[0]==w.via);if(i<0)i=0;const off=(i-(g.n-1)/2)*g.gap;
+   x=g.x1+(g.x2-g.x1)*f+g.nx*off;y=g.y1+(g.y2-g.y1)*f+g.ny*off;
+   mk+=`<circle data-id="${esc(t.id)}" cx="${x}" cy="${y}" r="${SEL==t.id?9:7}" fill="${col}" stroke="${t.fault?'var(--red)':'var(--bg)'}" stroke-width="${t.fault?3:2}" style="cursor:pointer"><title>${esc(t.id)} ${w.from} to ${w.to}</title></circle>`;
+   if(W>=900||SEL==t.id)mk+=`<text x="${x}" y="${y-12}" font-size="13" font-weight="700" text-anchor="middle" fill="var(--ink)">${esc(t.id)}</text>`}
+  if(SEL==t.id)mk+=`<circle cx="${x}" cy="${y}" r="14" fill="none" stroke="var(--sel)" stroke-width="2"/>`}
+ svg.innerHTML=o+mk;
+}
+svg.addEventListener('click',e=>{const id=e.target.closest('[data-id]')?.dataset.id;if(id)openTrain(id)});
+const roMap=new ResizeObserver(()=>drawMap());roMap.observe(svg);
+
+function drawMoving(){
+ const mv=[],at=[];for(const t of TR){const w=where(t,T);if(!w)continue;(w.at?at:mv).push([t,w])}
+ $('#movh').textContent=`On the move: ${mv.length} · standing at stations: ${at.length}`;
+ $('#moving').innerHTML=mv.length?mv.map(([t,w])=>`<li><button class="row" type="button" data-id="${esc(t.id)}"><span class="dot" style="background:var(--${t.ty=='G'?'g':'c'})"></span><span><span class="id">${esc(t.id)}</span> <span class="m">${w.from} → ${w.to} on ${esc(w.via||'?')}</span>${t.fault?' <span class="flag">fault</span>':''}</span><span class="t m">due ${hm(w.n.a??w.n.oa)}</span></button></li>`).join(''):'<li class="empty">No train is between stations at this time. Move the clock or press Play.</li>';
+}
+$('#moving').addEventListener('click',e=>{const b=e.target.closest('[data-id]');if(b)openTrain(b.dataset.id)});
+
+// ---------- station view and timeline ----------
+function chips(el){$(el).innerHTML=MAIN.map(k=>`<button class="chip" type="button" data-s="${k}" aria-pressed="${k==STN}">${k}</button>`).join('')}
+['#chips1','#chips2'].forEach(c=>$(c).addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;STN=b.dataset.s;renderStation();renderTimeline()}));
+const useOf=(st,l)=>{let m=0,n=0;for(const t of TR)for(const s of t.S)if(s.s==st&&s.l==l){m+=s.od-s.oa;n++}return{m,n}};
+function renderStation(){
+ chips('#chips1');const sd=ST[STN];$('#sth').textContent=`${STN}: ${sd.lines.length} lines`;$('#stinfo').textContent=sd.info;
+ const span=19*60;const rows=sd.lines.map(ln=>{const u=useOf(STN,ln.l);let cur=null,nxt=null;
+  for(const t of TR)for(const s of t.S){if(s.s!=STN||s.l!=ln.l)continue;if(T>=s.oa&&T<=s.od)cur={t,s};else if(s.oa>T&&s.oa-T<=90&&(!nxt||s.oa<nxt.s.oa))nxt={t,s}}
+  return{ln,u,cur,nxt}});
+ $('#lines').innerHTML=rows.map(({ln,u,cur,nxt})=>`<div class="ln"><div class="nm"><b style="white-space:nowrap">${/^\d/.test(ln.l)?'Line ':''}${esc(ln.l)}${ln.dir?`<span class="ow">${ln.dir=='LR'?'L-R':'R-L'}</span>`:''}</b><span class="note">${esc(ln.pf?(ln.pf==ln.l?'Platform':ln.pf):'No platform')}${ln.note?' · '+esc(ln.note):''}</span></div><div class="trk${ln.pf?' pf':''}">${cur?`<button class="occ ${cur.t.ty}" type="button" data-id="${esc(cur.t.id)}">${esc(cur.t.id)} until ${hm(cur.s.od)}</button>`:nxt?`<span class="nxt">Next ${esc(nxt.t.id)} at ${hm(nxt.s.oa)}</span>`:''}</div><div class="use">${u.n} train${u.n==1?'':'s'}<div class="bar"><i style="width:${Math.min(100,u.m/span*100*3)}%"></i></div></div></div>`).join('');
+ const sorted=rows.slice().sort((a,b)=>b.u.n-a.u.n);const idle=rows.filter(r=>!r.u.n&&r.ln.pf).map(r=>r.ln.l);
+ $('#stbusy').innerHTML=`<p style="margin:0">Busiest: ${sorted.slice(0,3).filter(r=>r.u.n).map(r=>`line ${esc(r.ln.l)} (${r.u.n})`).join(', ')||'none'}.</p><p style="margin:6px 0 0">Platform lines not used today: ${idle.length?idle.map(esc).join(', '):'none'}.</p><p class="note">The bar shows time occupied across the sample day, 05:00 to 24:00.</p>`;
+}
+$('#lines').addEventListener('click',e=>{const b=e.target.closest('[data-id]');if(b)openTrain(b.dataset.id)});
+function renderTimeline(){
+ chips('#chips2');const sd=ST[STN];$('#tlh').textContent=`${STN} line timeline`;
+ let h='<div class="tlh"><span>Line</span><div class="hrs">'+Array.from({length:12},(_,i)=>`<span style="left:${i*2/24*100}%">${String(i*2).padStart(2,'0')}</span>`).join('')+'</div><span style="text-align:right">Trains</span></div>';
+ h+=sd.lines.map(ln=>{const b=[];for(const t of TR)for(const s of t.S)if(s.s==STN&&s.l==ln.l)b.push(`<button class="bk ${t.ty}${s.x?' x':''}" type="button" data-id="${esc(t.id)}" style="left:${s.oa/14.4}%;width:${Math.max(.35,(s.od-s.oa)/14.4)}%" title="${esc(t.id)} ${hm(s.oa)}–${hm(s.od)}" aria-label="${esc(t.id)} ${hm(s.oa)} to ${hm(s.od)}"></button>`);
+  return `<div class="tlr"><span class="nm">${esc(ln.l)}${ln.pf&&ln.pf!=ln.l?` <span class="note">${esc(ln.pf)}</span>`:''}</span><div class="lane">${b.join('')}<i class="nowl" style="left:${T/14.4}%"></i></div><span class="use">${b.length}</span></div>`}).join('');
+ $('#tl').innerHTML=h;
+}
+$('#tl').addEventListener('click',e=>{const b=e.target.closest('[data-id]');if(b)openTrain(b.dataset.id)});
+
+// ---------- counts ----------
+function renderCounts(){
+ const P={};
+ for(const t of TR)t.S.forEach((s,i)=>{const n=t.S[i+1];if(!n||s.d==null)return;const k=s.s+'|'+n.s;const p=P[k]=P[k]||{a:s.s,b:n.s,c:0,g:0,run:[],over:0,rc:0};
+  p[t.ty=='G'?'g':'c']++;if(n.a!=null){p.rc++;const r=n.a-s.d;p.run.push(r);const sd=std(s.s,n.s,t.ty);if(sd&&r-sd>=5)p.over++}});
+ const miss=ISS.filter(i=>i.kind=='missing');
+ const rows=Object.values(P).sort((x,y)=>(x.c+x.g)<(y.c+y.g)?1:-1);
+ $('#cnth').textContent=`Received and despatched: ${rows.reduce((a,p)=>a+p.c+p.g,0)} movements, ${miss.length} not reported received`;
+ $('#ctab').innerHTML='<thead><tr><th>From → to</th><th class="n">Despatched</th><th class="n">Received</th><th class="n">Coaching</th><th class="n">Goods</th><th class="n">Avg run</th><th class="n">Std</th><th class="n">Slow</th></tr></thead><tbody>'+
+ rows.map(p=>`<tr><td><b>${p.a} → ${p.b}</b></td><td class="n">${p.c+p.g}</td><td class="n">${p.rc}</td><td class="n">${p.c}</td><td class="n">${p.g}</td><td class="n">${p.run.length?Math.round(p.run.reduce((a,b)=>a+b,0)/p.run.length)+' min':'–'}</td><td class="n">${std(p.a,p.b,'C')??'–'}</td><td class="n${p.over?' flag':''}">${p.over}</td></tr>`).join('')+
+ miss.map(i=>`<tr><td><b>${i.st} → ?</b> <span class="flag">${esc(i.t.id)} not received</span></td><td class="n">1</td><td class="n flag">0</td><td class="n">${i.t.ty=='C'?1:0}</td><td class="n">${i.t.ty=='G'?1:0}</td><td class="n">–</td><td class="n">–</td><td class="n">–</td></tr>`).join('')+'</tbody>';
+ const hr=Array.from({length:24},()=>[0,0]);for(const t of TR)for(const s of t.S)if(s.s=='DSBP'){const h=Math.floor(s.oa/60);if(h>=0&&h<24)hr[h][s.l=='2'?1:0]++}
+ const mx=Math.max(1,...hr.map(x=>Math.max(x[0],x[1])));
+ $('#hours').innerHTML=hr.map((x,h)=>h<5?'':`<div class="hb"><span>${String(h).padStart(2,'0')}:00</span><span class="b2"><i style="width:${x[0]/mx*100}%;background:var(--ink)"></i><i style="width:${x[1]/mx*100}%;background:var(--trk)"></i></span><span>${x[0]+x[1]}</span></div>`).join('');
+}
+
+// ---------- insights ----------
+const KIND={route:'Route fault',clash:'Line clash',held:'Held',slow:'Slow run',missing:'Not received'};
+function renderInsights(){
+ $('#insh').textContent=`${ISS.length} lapses found in the sample day`;
+ $('#iss').innerHTML=ISS.length?ISS.map(i=>`<li><button type="button" data-id="${esc(i.t.id)}"><span class="sev ${i.sev}">${KIND[i.kind]}<br><span class="m t">${hm(i.time)} · ${esc(i.t.id)}</span></span><span>${esc(i.text)}</span></button></li>`).join(''):'<li class="empty">No lapses found.</li>';
+ const d1=TR.filter(t=>t.S.some(s=>s.s=='DSBP'&&s.l=='1')),hrs={};d1.forEach(t=>{const s=t.S.find(s=>s.s=='DSBP');const h=Math.floor(s.oa/60);hrs[h]=(hrs[h]||0)+1});
+ const pk=Object.entries(hrs).sort((a,b)=>b[1]-a[1])[0]||['0',0];
+ const held=ISS.filter(i=>i.kind=='held'&&i.st=='TKJ').map(i=>i.t.id);
+ const g=ST.GZB.lines.filter(l=>l.pf).map(l=>({l:l.l,n:useOf('GZB',l.l).n})).sort((a,b)=>b.n-a.n);
+ const pf6=TR.filter(t=>t.S.some(s=>s.s=='GZB'&&s.l=='PF-6'));
+ const idle=['NDLS','TKJ','SBB','GZB'].flatMap(k=>ST[k].lines.filter(l=>l.pf&&!useOf(k,l.l).n).map(l=>k+' '+l.pf)).slice(0,8);
+ const S=[
+ [`Protect the DSBP line 1 path`,`${d1.length} trains used DSBP line 1 today, with ${pk[1]} in the ${String(pk[0]).padStart(2,'0')}:00 hour. It is the only L-R path, so a train held there stops everything behind it.${held.length?` ${held.join(', ')} waited at TKJ.`:''} Give goods a fixed slot and let them wait at TKJ, not inside DSBP.`],
+ [`Spread GZB arrivals over more platforms`,`Busiest GZB platform today: ${g[0]?.l} (${g[0]?.n} trains), quietest: ${g[g.length-1]?.l} (${g[g.length-1]?.n}). Spreading SBB arrivals over PF-1 to PF-5 would avoid clashes like the PF-3 one at 06:20.`],
+ [`Book GZB PF-6 only for SBB and CYZ traffic`,`PF-6 has no route to GUH or MFH. ${pf6.length} trains used it today. Keep it for trains that start or end towards ANVT, SBB, DSAP or CYZ.`],
+ [`Platform lines with no train today`,idle.length?idle.join(', ')+'. These could take load off busy platforms, where your connection tables allow the route.':'Every platform line had at least one train.'],
+ [`One-way lines need a direction check at booking`,`TKJ line 4 and GZB ML-8 are L-R only, TKJ line 3 and GZB ML-7 are R-L only. The real board would refuse a booking that breaks this, before the train runs.`]];
+ $('#sug').innerHTML=S.map(([a,b])=>`<div><b>${esc(a)}</b><span>${esc(b)}</span></div>`).join('')+'<p class="note">Sample suggestions, to show the kind of advice this panel gives. Real ones would come from your data.</p>';
+}
+$('#iss').addEventListener('click',e=>{const b=e.target.closest('[data-id]');if(b)openTrain(b.dataset.id)});
+
+// ---------- train drawer ----------
+const dr=$('#drawer');
+function openTrain(id){const t=TR.find(x=>x.id==id);if(!t)return;SEL=id;const is=ISS.filter(i=>i.t==t);
+ dr.innerHTML=`<button class="cls" type="button" aria-label="Close">×</button><h3 style="font-size:22px;margin:4px 0 2px">${esc(t.id)}</h3><p class="m" style="margin:0 0 8px">${t.ty=='G'?'Goods':'Coaching'} · ${t.dir=='LR'?'L-R':'R-L'} · ${esc(t.S[0].s)} to ${esc(t.S[t.S.length-1].s)}</p>
+ <table><thead><tr><th>Station</th><th>Line</th><th>Came by</th><th class="n">Arr</th><th class="n">Dep</th></tr></thead><tbody>${t.S.map(s=>`<tr><td><b>${esc(s.s)}</b></td><td>${esc(s.l||'–')}</td><td>${esc(s.via||'–')}</td><td class="n">${s.a!=null?hm(s.a):'–'}</td><td class="n">${s.d!=null?hm(s.d):'–'}</td></tr>`).join('')}</tbody></table>
+ ${is.length?`<h3 style="margin-top:12px">Flags</h3>${is.map(i=>`<p style="margin:4px 0"><span class="sev ${i.sev}">${KIND[i.kind]}</span> ${esc(i.text)}</p>`).join('')}`:'<p class="m">No flags for this train.</p>'}`;
+ dr.classList.add('on');drawMap();
+ dr.querySelector('.cls').addEventListener('click',()=>{dr.classList.remove('on');SEL=null;drawMap()});
+}
+
+// ---------- KPIs, clock, routing ----------
+function renderKpis(){let mv=0;for(const t of TR){const w=where(t,T);if(w&&!w.at)mv++}
+ const c=TR.filter(t=>t.ty=='C').length,r=ISS.filter(i=>i.sev=='r').length;
+ $('#kpis').innerHTML=`<div class="kpi"><b>${TR.length}</b><span>trains today, ${c} coaching, ${TR.length-c} goods</span></div><div class="kpi"><b>${mv}</b><span>between stations now</span></div><div class="kpi bad"><b>${r}</b><span>route faults and clashes</span></div><div class="kpi"><b>${ISS.length-r}</b><span>holds, slow runs, missing reports</span></div>`}
+function renderStatic(){renderCounts();renderInsights();renderStation();renderTimeline()}
+function tick(force){const m=Math.floor(T);$('#now').textContent=hm(m);$('#slider').value=m;drawMap();
+ if(m!=lastMin||force){lastMin=m;drawMoving();renderKpis();const v=location.hash.slice(1);if(v=='station')renderStation();if(v=='timeline')renderTimeline()}}
+let last=performance.now(),acc=0;
+function loop(now){const dt=(now-last)/1000;last=now;if(playing){T+=dt*(+$('#speed').value);if(T>=1440)T=300;acc+=dt;if(acc>.08){acc=0;tick()}}requestAnimationFrame(loop)}
+$('#play').addEventListener('click',()=>{playing=!playing;$('#play').textContent=playing?'Pause':'Play'});
+$('#play').textContent=playing?'Pause':'Play';
+$('#slider').addEventListener('input',e=>{T=+e.target.value;tick(true)});
+const VIEWS=['map','station','timeline','counts','insights','data'];
+function route(){let v=location.hash.slice(1);if(!VIEWS.includes(v))v='map';VIEWS.forEach(k=>$('#v-'+k).classList.toggle('on',k==v));
+ document.querySelectorAll('#tabs a').forEach(a=>a.getAttribute('href')=='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ if(v=='map')drawMap();if(v=='station')renderStation();if(v=='timeline')renderTimeline()}
+addEventListener('hashchange',route);
+$('#load').addEventListener('click',()=>{load($('#csv').value);$('#msg').textContent=`Loaded ${TR.length} trains.${BAD.length?` Skipped rows ${BAD.slice(0,8).join(', ')}${BAD.length>8?'…':''} (unknown station or no time).`:''}`});
+$('#reset').addEventListener('click',()=>{$('#csv').value=sample();load($('#csv').value);$('#msg').textContent='Sample data restored.'});
+$('#csv').value=sample();
+load($('#csv').value);route();requestAnimationFrame(loop);
+}
+</script>
+</body>
+</html>
