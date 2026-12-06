@@ -37,3 +37,6 @@ Plain static site (`index.html`), ready for GitHub Pages: Settings > Pages > Dep
 - Stops at TKJ, DSA, SZM, DKZ and DEE are estimated from the register's exit line (marked `estimated`), so they are left out of line counts.
 - NDLS data runs only to about 16:00. 148 entries are marked verify in the source.
 - Not mapped: DLI platform 2A (7 entries), NDLS "15/14" and "-".
+
+## Train names
+`data/train_names.csv` (number,name) gives names for the train numbers shown on the board (tooltips, lists, timeline, train popup). It was matched from the public datameet railways list, which is older than the 2026 timetable, so some names are out of date and many local or special numbers are missing. Add or correct rows in the file and the board picks them up.

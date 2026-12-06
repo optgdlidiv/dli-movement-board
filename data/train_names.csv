@@ -1,0 +1,168 @@
+number,name
+02412,Sardarshahr-Ratangarh Passenger Special
+11057,Dadar Amritsar Express
+11058,Amritsar Dadar Express
+11077,Jhelum Express
+11078,Jhelum Express
+12002,New Delhi-Bhopal Shatabdi Express
+12004,NewDelh-Lucknowi Swarn Shatabdi Express
+12005,New Delhi-Kalka Shatabdi
+12006,Kalka-New Delhi Shatabdi
+12011,Kalka Shatabdi Express
+12012,Kalka-New Delhi Shatabdi
+12013,New Delhi-Amritsar Shatabdi Express
+12014,Amritsar-NewDelhi Shatabdi
+12015,New Delhi-Ajmer Shatabdi
+12016,Ajmer-New Delhi Shatabdi
+12017,New Delhi-Dehradun Shatabdi
+12029,New Delhi-Amritsar Swarna Shatabdi Express
+12030,Amritsar-New Delhi Swarna Shatabdi Express
+12033,Kanpur Shatabdi
+12034,New Delhi-Kanpur Shatabdi Express
+12037,New Delhi-Ludhiana Shatabdi Express
+12038,Ludhiana-New Delhi Shatabdi Express
+12055,Dehradun Jan Shatabdi Express
+12056,Dehradun Jan Shatabdi Express
+12057,New Delhi-Una Janshatabdi
+12058,Una-New Delhi Janshatabdi
+12138,Punjab Mail
+12203,Saharsa Amritsar Garib Rath
+12218,CHANDIGARH - KOCHUVELI Kerala Sampark Kranti Exp
+12225,Kaifiat Express
+12226,Kaifiat Express
+12229,Lucknow Mail
+12259,Sealdah-New Delhi AC Duronto Express
+12260,New Delhi-Sealdah AC Duronto Express
+12275,Allahabad-New Delhi Duronto Express
+12289,Mumbai CSTM-Nagpur Duronto Express
+12301,Howrah-New Delhi Rajdhani Express
+12309,Rajendra Nagar-New Delhi Rajdhani Express
+12313,KOL SEALDAH - NEW DELHI Rajdhani Exp
+12381,Poorva Express
+12382,Poorva Express
+12391,Shramjeevi Express
+12392,Shramjeevi Express
+12393,Sampoorna Kranti Express
+12397,Mahabodhi Express
+12398,Mahabodhi Express
+12412,AMRITSAR - CHANDIGARH Intercity SF Exp
+12413,Pooja express
+12414,Pooja Express
+12415,Indore-Nizamuddin Express
+12416,Nizamuddin-Indore Express
+12417,Prayagraj Express
+12418,Prayagraj Express
+12419,Gomti Express
+12420,Gomti Express
+12423,DIBRUGARH TOWN - NEW DELHI Rajdhani Exp
+12425,Jammu Rajdhani Express
+12426,Jammu Rajdhani Express
+12429,Bangalore - Hazrat Nizamuddin Rajdhani Express
+12437,Secunderabad Rajdhani Express
+12440,NEW DELHI - RANCHI Rajdhani Exp
+12441,Bilaspur-New Delhi Rajdhani Express
+12445,Uttar Sampark Kranti Express
+12446,Uttar Sampark Kranti Express
+12451,Shram Shakti Express
+12452,Shram Shakti Express
+12471,Mumbai Bandra (T.) - Jammu Tawi SF Swaraj Express
+12472,Jammu Tawi - Mumbai Bandra (T.) SF Swaraj Express
+12475,Hapa - Jammu Tawi Sarvodaya SF Express
+12481,Delhi Sriganganagar InterCity
+12482,Sriganganagar Delhi InterCity Express
+12483,KOCHUVELI - AMRITSAR SF Exp
+12485,H S NANDED - SHRI GANGANAGAR Exp
+12497,Shan-e-Punjab Express
+12498,Shan-e-Punjab Express
+12555,Gorakhdham Express
+12556,Gorakhdham Express
+12559,Shiv Ganga Express
+12561,Swatantrata Sainani Express
+12565,Bihar Sampark Kranti Express
+12566,Bihar Sampark Kranti Express
+12581,Pune Bhubaneshwar Express
+12615,Grand Trunk (GT) Express
+12616,GrandTrunk Express
+12621,Tamil Nadu Express
+12622,Tamil Nadu Express
+12625,Kerala Express
+12627,Karnataka Express
+12628,Karnataka Express
+12715,Sachkhand SF Express
+12716,Sachkhand SF Express
+12723,Andhra Pradesh Express
+12915,Ashram SF Express
+12916,Ashram SF Express
+12919,Malwa Express
+12920,Malwa Express
+12925,Paschim Express
+12926,Paschim Express
+12951,Mumbai Central-New Delhi Rajdhani Express
+12957,Ahmadabad-New Delhi Swarna Jayanti Rajdhani Expres
+12958,New Delhi-Ahmedabad Swarna Jayanti Rajdhani Expres
+13051,Hool Express
+13052,Hool Express
+14019,Chhindwara Delhi SR (Biweekly) Kanhan valley Express
+14020,Delhi SR Chhindwara Kanhan Valley Express
+14205,Faizabad Delhi Express
+14206,Delhi-Faizabad Express
+14207,Padmavat Express
+14208,Padmavat Express
+14211,Agra-New Delhi Intercity Express
+14217,Unchahar Express
+14218,Chandigarh Allahabad Unchahar Express
+14321,BAREILLY - BHUJ Ala Hazrat Exp
+14322,BHUJ - BAREILLY Ala Hazrat Exp
+14545,Farukhnagar Saharanpur Express
+14546,Saharanpur Farukhnagar Express
+14661,Delhi Barmer Link Express
+14662,Barmer-Delhi MALANI Express
+14681,New Delhi-Jalandhar Express
+14682,Jalandhar NDLS Express
+14731,Delhi Bhatinda Intercity Express
+14732,Bhatinda Delhi Express
+15013,Ranikhet Express
+15014,Ranikhet Express
+15035,Uttarakhand Sampark Kranti Express
+15036,Uttarakhand Sampark Kranti Express
+15307,Nainital Express
+15308,Nainital Express
+15657,KOLKATA SEALDAH - GUWAHATI KanchanJungha Exp
+15658,GUWAHATI - KOLKATA SEALDAH KanchanJungha Exp
+15707,Amrapali Express
+15708,Amrapali Express
+15743,InterCity Express
+16031,Andaman Express
+16788,JAMMU ERODE - TIRUNELVELI Link Exp
+18309,Nagavali Express
+18310,Nagavali Express
+19269,Porbandar Muzaffarpur Express
+22403,Puducherry-New Delhi SF Express
+22447,Khajuraho Nizamuddin Express
+22823,BHUBANESWAR - NEW DELHI RAJDHANI Express
+54005,Delhi Bhiwani Passenger
+54024,Jind Delhi Passenger
+54032,JIND - DELHI PASSENGER
+54035,DELHI - JAKHAL PASSENGER
+54075,Sitapur Delhi Passenger
+54076,Delhi - Sitapur Cant Passenger
+54085,Delhi Rewari Pass
+54086,Rewari Delhi Pass
+54308,Delhi Moradabad Passenger
+54309,Delhi Rewari Passenger
+54310,Rewari Delhi Passenger
+54411,Rewari Meerut Cantt. Passenger
+54413,Delhi Rewari Passenger
+54414,Rewari Delhi Passenger
+54417,Delhi Rewari Passenger
+54420,Rewari Delhi Passenger
+54421,Rewari Delhi Sarai Rohilla Passenger
+54473,Delhi Saharanpur Passenger
+54474,Saharanpur Delhi Passenger
+64001,Delhi Panipat EMU
+64002,Panipat Delhi EMU
+64090,Nizamuddin Parikrama EMU
+64091,Nizamuddin Nizamuddin Parikrama EMU
+64092,Nizamuddin Parikrama EMU
+64093,Nizamuddin Shakurbasti Parikrama
+64491,Palwal NDLS Ladies Special

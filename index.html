@@ -75,6 +75,7 @@ svg .t{paint-order:stroke;stroke:var(--pan);stroke-width:4px}
 .id{font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
 .t2{white-space:nowrap;font-variant-numeric:tabular-nums}
 .empty{color:var(--mut);padding:8px 0}
+.nmx{font-size:13px;color:var(--ink)}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{min-height:44px;padding:0 12px;border:1.5px solid var(--rule);border-radius:22px;background:var(--pan);cursor:pointer;font-weight:600;font-size:14px}
 .chip:hover{border-color:var(--trk)}
@@ -374,6 +375,10 @@ const descSet=(set,lines)=>{if(!set)return 'none';if(set===A)return 'all lines';
 const stubName=e=>`${e.nb} ${e.key}`;
 const stubFor=(st,nb,key)=>{for(const side of ['L','R']){const i=CN[st][side].findIndex(e=>e.key==key&&(e.nb==nb||e.alias==nb)||e.k2==key&&e.nb==nb);if(i>=0)return{side,i}}return null};
 
+// ---------- train names ----------
+let NAMES={};
+const nameOf=id=>NAMES[String(id).replace(/-\d+$/,'')]||'';
+function loadNames(){return fetch('data/train_names.csv').then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{NAMES={};t.trim().split(/\r?\n/).slice(1).forEach(l=>{const i=l.indexOf(',');if(i>0)NAMES[l.slice(0,i).trim()]=l.slice(i+1).trim().replace(/^"|"$/g,'')});if(STN)renderStation();if(TR.length)tick(true)}).catch(()=>{})}
 // ---------- state ----------
 let T=380,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches,STN=null,TAB='live',SELX=null,SEL=null,lastMin=-1;
 const hms=m=>hm(m);
@@ -451,7 +456,7 @@ function drawStatic(){
  o+=`<text class="t" x="${W/2}" y="20" text-anchor="middle" font-size="13" font-weight="800" fill="#c4cfdb" letter-spacing=".5">${STN}</text>`;
  svg.innerHTML=`<g id="gS">${o}</g><g id="gD"></g>`;
 }
-const pill=(x,y,id,t,o={})=>{const w=Math.max(34,id.length*7.4+12);return `<g data-id="${esc(t.id)}" style="cursor:pointer"><rect x="${x-w/2}" y="${y-10}" width="${w}" height="20" rx="5" fill="${t.ty=='G'?'#ffb347':'#5aa9ff'}" fill-opacity="${o.est?.35:1}" stroke="${o.bad?'#ff6b7a':o.est?'#c4cfdb':'#0a0e13'}" stroke-width="${o.bad?2.5:o.est?1.5:1}" ${o.est?'stroke-dasharray="4 3"':''}/><text x="${x}" y="${y+4.5}" text-anchor="middle" font-size="12" font-weight="800" fill="${o.est?'#e8edf3':'#06101c'}">${esc(id)}</text><title>${esc(t.id)}${o.tip?' · '+esc(o.tip):''}</title></g>`};
+const pill=(x,y,id,t,o={})=>{const w=Math.max(34,id.length*7.4+12);return `<g data-id="${esc(t.id)}" style="cursor:pointer"><rect x="${x-w/2}" y="${y-10}" width="${w}" height="20" rx="5" fill="${t.ty=='G'?'#ffb347':'#5aa9ff'}" fill-opacity="${o.est?.35:1}" stroke="${o.bad?'#ff6b7a':o.est?'#c4cfdb':'#0a0e13'}" stroke-width="${o.bad?2.5:o.est?1.5:1}" ${o.est?'stroke-dasharray="4 3"':''}/><text x="${x}" y="${y+4.5}" text-anchor="middle" font-size="12" font-weight="800" fill="${o.est?'#e8edf3':'#06101c'}">${esc(id)}</text><title>${esc(t.id)}${nameOf(t.id)?' '+esc(nameOf(t.id)):''}${o.tip?' · '+esc(o.tip):''}</title></g>`};
 function drawDyn(){
  const g=$('#gD');if(!g||!G.W)return;const cn=CN[STN],{xs0,xl,xt0,xt1,xr,xs1,ty,sy,lines}=G;let o='';const used={},su={};const nud=(key,x)=>{const k=su[key]=su[key]||[];const n=k.filter(v=>Math.abs(v-x)<46).length;k.push(x);return n*22};
  const place=(x,y,key,step=30)=>{const n=used[key]=(used[key]||0)+1;return x+((n%2?1:-1)*Math.floor(n/2))*step};
@@ -473,8 +478,8 @@ function sideBoard(){
   if(q&&s.d!=null&&s.d>T&&s.d<=T+60)nxt.push({t,s,time:s.d,k:'leaves',via:q.via,nb:q.s});
  });
  $('#nowh').textContent=`On the station now: ${now.length}`;
- $('#atnow').innerHTML=now.length?now.sort((a,b)=>a.s.od-b.s.od).map(({t,s})=>`<li><button class="rowb" type="button" data-id="${esc(t.id)}"><span class="id">${esc(t.id)}</span><span><span class="m">${esc(s.pf&&s.pf!=s.l?'line '+s.l+' · PF-'+s.pf:'line '+s.l)}</span>${s.x||t.fault?' <span class="flag">flag</span>':''}</span><span class="t2 m">until ${s.d!=null?hm(s.d):'?'}</span></button></li>`).join(''):'<li class="empty">No train recorded on a line at this time.</li>';
- $('#nexth').innerHTML=nxt.length?nxt.sort((a,b)=>a.time-b.time).slice(0,14).map(({t,s,time,k,via,nb})=>`<li><button class="rowb" type="button" data-id="${esc(t.id)}"><span class="t2 id">${hm(time)}</span><span><span class="id">${esc(t.id)}</span> <span class="m">${k} ${k=='arrives'?'from':'for'} ${esc(nb)}${via?' on '+esc(via):''}${s.l?' · line '+esc(s.l):''}</span></span><span></span></button></li>`).join(''):'<li class="empty">Nothing due in the next hour.</li>';
+ $('#atnow').innerHTML=now.length?now.sort((a,b)=>a.s.od-b.s.od).map(({t,s})=>`<li><button class="rowb" type="button" data-id="${esc(t.id)}"><span class="id">${esc(t.id)}</span><span>${nameOf(t.id)?`<span class="nmx">${esc(nameOf(t.id))}</span><br>`:''}<span class="m">${esc(s.pf&&s.pf!=s.l?'line '+s.l+' · PF-'+s.pf:'line '+s.l)}</span>${s.x||t.fault?' <span class="flag">flag</span>':''}</span><span class="t2 m">until ${s.d!=null?hm(s.d):'?'}</span></button></li>`).join(''):'<li class="empty">No train recorded on a line at this time.</li>';
+ $('#nexth').innerHTML=nxt.length?nxt.sort((a,b)=>a.time-b.time).slice(0,14).map(({t,s,time,k,via,nb})=>`<li><button class="rowb" type="button" data-id="${esc(t.id)}"><span class="t2 id">${hm(time)}</span><span><span class="id">${esc(t.id)}</span>${nameOf(t.id)?` <span class="nmx">${esc(nameOf(t.id))}</span>`:''}<br><span class="m">${k} ${k=='arrives'?'from':'for'} ${esc(nb)}${via?' on '+esc(via):''}${s.l?' · line '+esc(s.l):''}</span></span><span></span></button></li>`).join(''):'<li class="empty">Nothing due in the next hour.</li>';
 }
 function selText(){const x=SELX,cn=CN[STN],ll=ST[STN].lines.map(l=>l.l);let h='Click an entry or exit line, or a station line, to see which lines it connects to. Blue solid: into the station. Amber dashed: out of the station.';
  if(x&&x.k=='stub'){const e=cn[x.side][x.i],toSt=x.side=='L'?e.lr:e.rl,fromSt=x.side=='L'?e.rl:e.lr;h=`<b>${esc(stubName(e))}</b>${e.note?' ('+esc(e.note)+')':''}. Into ${STN}: ${esc(descSet(toSt,ll))}. Out of ${STN}: ${esc(descSet(fromSt,ll))}.`}
@@ -492,7 +497,7 @@ $('#clr').addEventListener('click',()=>select(null));
 function renderTimeline(){
  const sd=ST[STN];
  let h='<div class="tlh"><span>Line</span><div class="hrs">'+Array.from({length:12},(_,i)=>`<span style="left:${i*2/24*100}%">${String(i*2).padStart(2,'0')}</span>`).join('')+'</div><span style="text-align:right">Trains</span></div>';
- h+=sd.lines.map(ln=>{const b=[];for(const t of TR)for(const s of t.S)if(s.s==STN&&s.l==ln.l&&!s.est)b.push(`<button class="bk ${t.ty}${s.x?' x':''}" type="button" data-id="${esc(t.id)}" style="left:${Math.max(0,s.oa)/14.4}%;width:${Math.max(.5,(s.od-s.oa)/14.4)}%" title="${esc(t.id)} ${hm(s.oa)}–${hm(s.od)}" aria-label="${esc(t.id)} ${hm(s.oa)} to ${hm(s.od)}">${esc(t.id)}</button>`);
+ h+=sd.lines.map(ln=>{const b=[];for(const t of TR)for(const s of t.S)if(s.s==STN&&s.l==ln.l&&!s.est)b.push(`<button class="bk ${t.ty}${s.x?' x':''}" type="button" data-id="${esc(t.id)}" style="left:${Math.max(0,s.oa)/14.4}%;width:${Math.max(.5,(s.od-s.oa)/14.4)}%" title="${esc(t.id)}${nameOf(t.id)?' '+esc(nameOf(t.id)):''} ${hm(s.oa)}–${hm(s.od)}" aria-label="${esc(t.id)} ${esc(nameOf(t.id))} ${hm(s.oa)} to ${hm(s.od)}">${esc(t.id)}</button>`);
   return `<div class="tlr"><span class="nm2">${esc(lbl(STN,ln))}</span><div class="lane">${b.join('')}<i class="nowl" style="left:${T/14.4}%"></i></div><span class="t2 m" style="text-align:right">${b.length}</span></div>`}).join('');
  $('#tl').innerHTML=h;
 }
@@ -522,7 +527,7 @@ const KIND={route:'Route fault',clash:'Line clash',held:'Held',slow:'Slow run',m
 function renderLapses(){
  const is=ISS.filter(i=>i.st==STN);
  $('#insh').textContent=`${is.length} lapses at ${STN}`;
- $('#iss').innerHTML=is.length?is.slice(0,200).map(i=>`<li><button type="button" data-id="${esc(i.t.id)}"><span class="sev ${i.sev}">${KIND[i.kind]}<br><span class="m t2">${hm(i.time)} · ${esc(i.t.id)}</span></span><span>${esc(i.text)}</span></button></li>`).join('')+(is.length>200?`<li class="empty">Showing the first 200 of ${is.length}.</li>`:''):'<li class="empty">No lapses found for this station in the loaded data.</li>';
+ $('#iss').innerHTML=is.length?is.slice(0,200).map(i=>`<li><button type="button" data-id="${esc(i.t.id)}"><span class="sev ${i.sev}">${KIND[i.kind]}<br><span class="m t2">${hm(i.time)} · ${esc(i.t.id)}${nameOf(i.t.id)?'<br>'+esc(nameOf(i.t.id)):''}</span></span><span>${esc(i.text)}</span></button></li>`).join('')+(is.length>200?`<li class="empty">Showing the first 200 of ${is.length}.</li>`:''):'<li class="empty">No lapses found for this station in the loaded data.</li>';
  const S=[],L=lineStats(STN),u=L.filter(r=>r.n).sort((a,b)=>b.pct-a.pct),idle=L.filter(r=>!r.n&&r.ln.pf),cl=is.filter(i=>i.kind=='clash').length;
  if(u.length){S.push([`Lighten the busiest lines`,`${u.slice(0,3).map(r=>`${lbl(STN,r.ln)} (${r.n} trains, ${r.pct}% occupied)`).join(', ')} carry the most. ${idle.length?`${idle.map(r=>lbl(STN,r.ln)).join(', ')} had no train`:`The quietest are ${u.slice(-3).map(r=>lbl(STN,r.ln)).join(', ')}`}. Moving trains there would spread the load, where the connection tables allow the route.`]);
   if(cl)S.push(['Check the clashes first',`${cl} line clashes at ${STN}. Compare them with the register before acting: some may be reading slips.`]);
@@ -534,7 +539,7 @@ function renderLapses(){
 // ---------- train drawer ----------
 const dr=$('#drawer');
 function openTrain(id){const t=TR.find(x=>x.id==id);if(!t)return;SEL=id;const is=ISS.filter(i=>i.t==t);
- dr.innerHTML=`<button class="cls" type="button" aria-label="Close">×</button><h3 style="font-size:24px;margin:4px 0 2px">${esc(t.id)}</h3><p class="m" style="margin:0 0 8px">${t.ty=='G'?'Goods':'Coaching'} · ${t.dir=='LR'?'L-R':'R-L'} · ${esc(t.S[0].s)} to ${esc(t.S[t.S.length-1].s)}</p>
+ dr.innerHTML=`<button class="cls" type="button" aria-label="Close">×</button><h3 style="font-size:24px;margin:4px 0 2px">${esc(t.id)}${nameOf(t.id)?` <span style="font-size:16px;font-weight:600">${esc(nameOf(t.id))}</span>`:''}</h3><p class="m" style="margin:0 0 8px">${t.ty=='G'?'Goods':'Coaching'} · ${t.dir=='LR'?'L-R':'R-L'} · ${esc(t.S[0].s)} to ${esc(t.S[t.S.length-1].s)}</p>
  <table><thead><tr><th>Station</th><th>Line</th><th>Entry line</th><th class="n">Arr</th><th class="n">Dep</th></tr></thead><tbody>${t.S.map(s=>`<tr><td><b>${esc(s.s)}</b>${s.oa!=null?` <button class="chip" type="button" data-t="${Math.max(0,Math.round(s.oa))}" style="min-height:32px;padding:0 8px">go</button>`:''}</td><td>${esc(s.est?'estimated':(s.l||'–')+(s.pf&&s.pf!=s.l?' (PF '+s.pf+')':''))}${s.v?' <span class="flag">verify</span>':''}</td><td>${esc(s.via||'–')}</td><td class="n">${s.a!=null?hm(s.a):'–'}</td><td class="n">${s.d!=null?hm(s.d):'–'}</td></tr>`).join('')}</tbody></table>
  ${is.length?`<h3 style="margin-top:12px">Flags</h3>${is.map(i=>`<p style="margin:4px 0"><span class="sev ${i.sev}">${KIND[i.kind]}</span> ${esc(i.text)}</p>`).join('')}`:'<p class="m">No flags for this train.</p>'}`;
  dr.classList.add('on');dr.querySelectorAll('[data-t]').forEach(b=>b.addEventListener('click',()=>{playing=false;$('#play').textContent='Play';setT(+b.dataset.t)}));dr.querySelector('.cls').addEventListener('click',()=>{dr.classList.remove('on');SEL=null})}
@@ -581,7 +586,7 @@ const REAL='data/movements_2026-12-04.csv';
 function loadReal(){return fetch(REAL).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{$('#csv').value=t;load(t,'real');$('#msg').textContent=`Loaded ${TR.length} train runs from the 04 Dec registers.`;return 1})}
 $('#real').addEventListener('click',()=>loadReal().catch(()=>{$('#msg').textContent='The 04 Dec file could not be read here. Open the site from GitHub Pages.'}));
 $('#csv').value=sample();load($('#csv').value,'sample');route();requestAnimationFrame(loop);
-loadReal().catch(()=>{});
+loadReal().catch(()=>{});loadNames();
 
 }
 </script>
