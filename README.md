@@ -11,6 +11,7 @@ The board works one station at a time. Open a station from the home screen or th
 - **Line analysis:** per line, trains, minutes occupied each hour, peak hour, longest idle gap and clashes.
 - **Entry and exit:** trains in and out on each entry and exit line, by hour.
 - **Lapses and suggestions:** route faults, clashes, long holds, slow runs and suggestions for that station.
+- **Full journey:** enter a train number and a station to follow it to. It shows each station the train passes, the entry line, the line or platform used, and the exit line, then runs along the clock. Recorded legs come from the registers, estimated legs from the neighbouring register, and legs beyond the data are projected from the connection tables (the lines the train can use, with times added from standard running times).
 - **Your data:** paste a CSV or load the 04 Dec registers.
 
 ## Data format
