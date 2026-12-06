@@ -5,13 +5,13 @@ A dashboard to track coaching and goods train movements in the DLI (Delhi) area,
 **Status:** first version. It opens on the real DLI and NDLS registers for 04.12.2026 (`data/movements_2026-12-04.csv`). `data/sample_movements.csv` is made-up demo data.
 
 ## Screens
-- Section map: trains moving on the section lines they used.
-- Station view: each station's lines and platforms, with occupancy.
-- Line timeline: each line through the day, with clashes outlined in red.
-- Line analysis: per line and platform, trains, minutes occupied each hour, peak hour, longest idle gap and clashes, plus trains per hour on each section line.
-- Received and despatched: counts and running times per station pair.
-- Lapses and suggestions: route checks against the station connection tables, clashes, holds, slow runs, missing reports.
-- Your data: paste a CSV to redraw every screen.
+The board works one station at a time. Open a station from the home screen or the bar at the top.
+- **Live layout:** the station's own lines and platforms in the middle, its entry and exit lines on each side, and every train as a numbered marker moving in, standing on its line, and moving out. Click an entry or exit line, or a station line, to see which lines it connects to (from your connection tables).
+- **Line timeline:** each line through the day, with train numbers on the blocks and clashes outlined in red.
+- **Line analysis:** per line, trains, minutes occupied each hour, peak hour, longest idle gap and clashes.
+- **Entry and exit:** trains in and out on each entry and exit line, by hour.
+- **Lapses and suggestions:** route faults, clashes, long holds, slow runs and suggestions for that station.
+- **Your data:** paste a CSV or load the 04 Dec registers.
 
 ## Data format
 `data/sample_movements.csv`, one row per train per station:
