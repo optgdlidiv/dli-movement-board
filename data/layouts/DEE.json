@@ -1,0 +1,486 @@
+{
+ "code": "DEE",
+ "drawn_left_to_right": "L-R = travel from the left neighbours towards the right neighbours; R-L is the reverse.",
+ "neighbours": {
+  "left": [
+   {
+    "station": "DLI",
+    "lines": [
+     "NL",
+     "SL"
+    ]
+   },
+   {
+    "station": "NDLS",
+    "lines": [
+     "5ML",
+     "6ML"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "station": "DBSI",
+    "lines": [
+     "1"
+    ]
+   },
+   {
+    "station": "PTNR",
+    "lines": [
+     "UP",
+     "SOUTH"
+    ]
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "1",
+   "platforms": [
+    "PF-1"
+   ]
+  },
+  {
+   "id": "2",
+   "platforms": []
+  },
+  {
+   "id": "3",
+   "platforms": []
+  },
+  {
+   "id": "4",
+   "platforms": [
+    "PF-2",
+    "PF-3"
+   ]
+  },
+  {
+   "id": "5",
+   "platforms": [
+    "PF-2",
+    "PF-3"
+   ]
+  },
+  {
+   "id": "6",
+   "platforms": []
+  },
+  {
+   "id": "7",
+   "platforms": [
+    "PF-4",
+    "PF-5"
+   ]
+  },
+  {
+   "id": "8",
+   "platforms": [
+    "PF-4",
+    "PF-5"
+   ]
+  }
+ ],
+ "platforms": [
+  {
+   "id": "PF-1",
+   "lines": [
+    "1"
+   ]
+  },
+  {
+   "id": "PF-2",
+   "lines": [
+    "4",
+    "5"
+   ],
+   "note": "One platform beside lines 4 and 5; PF-2 is the left half (reading of drawing).",
+   "half": "left"
+  },
+  {
+   "id": "PF-3",
+   "lines": [
+    "4",
+    "5"
+   ],
+   "note": "PF-3 is the right half of the same platform.",
+   "half": "right"
+  },
+  {
+   "id": "PF-4",
+   "lines": [
+    "7",
+    "8"
+   ],
+   "note": "One platform beside lines 7 and 8; PF-4 is the left half (reading of drawing).",
+   "half": "left"
+  },
+  {
+   "id": "PF-5",
+   "lines": [
+    "7",
+    "8"
+   ],
+   "note": "PF-5 is the right half of the same platform.",
+   "half": "right"
+  }
+ ],
+ "connections": {
+  "left": [
+   {
+    "stub": "DLI_NL",
+    "station": "DLI",
+    "line": "NL",
+    "direction": "both",
+    "lr": [
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "rl": [
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "into_station": [
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "out_of_station": [
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "matrix": {
+     "1": null,
+     "2": null,
+     "3": "both",
+     "4": "both",
+     "5": "both",
+     "6": "both",
+     "7": "both",
+     "8": "both"
+    }
+   },
+   {
+    "stub": "DLI_SL",
+    "station": "DLI",
+    "line": "SL",
+    "direction": "both",
+    "lr": [
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "rl": [
+     "1",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "into_station": [
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "out_of_station": [
+     "1",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "matrix": {
+     "1": "R-L",
+     "2": "L-R",
+     "3": "both",
+     "4": "both",
+     "5": "both",
+     "6": "both",
+     "7": "both",
+     "8": "both"
+    }
+   },
+   {
+    "stub": "NDLS_5ML",
+    "station": "NDLS",
+    "line": "5ML",
+    "direction": "both",
+    "lr": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "rl": [
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "into_station": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "out_of_station": [
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "matrix": {
+     "1": "L-R",
+     "2": "L-R",
+     "3": "both",
+     "4": "both",
+     "5": "both",
+     "6": "both",
+     "7": "both",
+     "8": "both"
+    }
+   },
+   {
+    "stub": "NDLS_6ML",
+    "station": "NDLS",
+    "line": "6ML",
+    "direction": "both",
+    "lr": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "rl": [
+     "1",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "into_station": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "out_of_station": [
+     "1",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "matrix": {
+     "1": "both",
+     "2": "L-R",
+     "3": "both",
+     "4": "both",
+     "5": "both",
+     "6": "both",
+     "7": "both",
+     "8": "both"
+    }
+   }
+  ],
+  "right": [
+   {
+    "stub": "DBSI_1",
+    "station": "DBSI",
+    "line": "1",
+    "direction": "both",
+    "lr": [
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "rl": [
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "into_station": [
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "out_of_station": [
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "matrix": {
+     "1": null,
+     "2": null,
+     "3": "both",
+     "4": "both",
+     "5": "both",
+     "6": "both",
+     "7": "both",
+     "8": "both"
+    }
+   },
+   {
+    "stub": "PTNR_SOUTH",
+    "station": "PTNR",
+    "line": "SOUTH",
+    "direction": "both",
+    "lr": [
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "rl": [
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "into_station": [
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "out_of_station": [
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "matrix": {
+     "1": null,
+     "2": null,
+     "3": "both",
+     "4": "both",
+     "5": "both",
+     "6": "both",
+     "7": "both",
+     "8": "both"
+    }
+   },
+   {
+    "stub": "PTNR_UP",
+    "station": "PTNR",
+    "line": "UP",
+    "direction": "L-R only",
+    "lr": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "rl": [],
+    "into_station": [],
+    "out_of_station": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "matrix": {
+     "1": "L-R",
+     "2": "L-R",
+     "3": "L-R",
+     "4": "L-R",
+     "5": "L-R",
+     "6": "L-R",
+     "7": "L-R",
+     "8": "L-R"
+    }
+   }
+  ]
+ },
+ "notes": [
+  "UNCERTAIN: the rows for DLI_SL line 1 and NDLS_6ML line 1 were hard to read. DLI_SL is taken as R-L only with line 1 and L-R only with line 2. NDLS_6ML is taken as both ways with line 1 and L-R only into line 2. Please confirm against DEE/02 and 03.",
+  "Lines 1 and 2 are weakly connected: no way to or from DBSI or PTNR_SOUTH; they leave only via PTNR_UP.",
+  "Lines 2, 3 and 6 have no platform."
+ ],
+ "screenshots": [
+  "img/DEE/01_layout.png",
+  "img/DEE/02_left_connections.png",
+  "img/DEE/03_left_connections.png",
+  "img/DEE/04_right_connections.png"
+ ]
+}

@@ -1,0 +1,443 @@
+{
+ "code": "DBSI",
+ "drawn_left_to_right": "L-R = travel from the left neighbours towards the right neighbours; R-L is the reverse.",
+ "neighbours": {
+  "left": [
+   {
+    "station": "ANDI",
+    "lines": [
+     "DNDAL",
+     "UPDAL"
+    ]
+   },
+   {
+    "station": "SSB",
+    "lines": [
+     "DNM-L",
+     "UPM-L"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "station": "DKZ",
+    "lines": [
+     "DNM-L",
+     "UPM-L"
+    ]
+   },
+   {
+    "station": "DEE",
+    "lines": [
+     "1"
+    ]
+   },
+   {
+    "station": "PTNR",
+    "lines": [
+     "UPEMU",
+     "DNEMU",
+     "DNDAL",
+     "UPDAL"
+    ]
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "1",
+   "platforms": [
+    "PF-1"
+   ]
+  },
+  {
+   "id": "2",
+   "platforms": []
+  },
+  {
+   "id": "3",
+   "platforms": []
+  },
+  {
+   "id": "4",
+   "platforms": [
+    "PF-2"
+   ]
+  },
+  {
+   "id": "UPEMU",
+   "platforms": [
+    "PF-3"
+   ]
+  },
+  {
+   "id": "DNEMU",
+   "platforms": [
+    "PF-4"
+   ]
+  },
+  {
+   "id": "DNDAL",
+   "platforms": []
+  },
+  {
+   "id": "UPDAL",
+   "platforms": []
+  }
+ ],
+ "platforms": [
+  {
+   "id": "PF-1",
+   "lines": [
+    "1"
+   ]
+  },
+  {
+   "id": "PF-2",
+   "lines": [
+    "4"
+   ],
+   "note": "Drawn beside line 4 (reading of drawing)."
+  },
+  {
+   "id": "PF-3",
+   "lines": [
+    "UPEMU"
+   ],
+   "note": "Drawn beside UPEMU (reading of drawing)."
+  },
+  {
+   "id": "PF-4",
+   "lines": [
+    "DNEMU"
+   ],
+   "note": "Drawn beside DNEMU (reading of drawing)."
+  }
+ ],
+ "connections": {
+  "left": [
+   {
+    "stub": "ANDI_DNDAL",
+    "station": "ANDI",
+    "line": "DNDAL",
+    "direction": "L-R only",
+    "lr": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "DNDAL"
+    ],
+    "rl": [],
+    "into_station": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "DNDAL"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "1": "L-R",
+     "2": "L-R",
+     "3": "L-R",
+     "4": "L-R",
+     "UPEMU": null,
+     "DNEMU": null,
+     "DNDAL": "L-R",
+     "UPDAL": null
+    }
+   },
+   {
+    "stub": "SSB_DNM-L",
+    "station": "SSB",
+    "line": "DNM-L",
+    "direction": "L-R only",
+    "lr": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "DNDAL"
+    ],
+    "rl": [],
+    "into_station": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "DNDAL"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "1": "L-R",
+     "2": "L-R",
+     "3": "L-R",
+     "4": "L-R",
+     "UPEMU": null,
+     "DNEMU": null,
+     "DNDAL": "L-R",
+     "UPDAL": null
+    }
+   },
+   {
+    "stub": "ANDI_UPDAL",
+    "station": "ANDI",
+    "line": "UPDAL",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "3",
+     "4",
+     "UPDAL"
+    ],
+    "into_station": [],
+    "out_of_station": [
+     "3",
+     "4",
+     "UPDAL"
+    ],
+    "matrix": {
+     "1": null,
+     "2": null,
+     "3": "R-L",
+     "4": "R-L",
+     "UPEMU": null,
+     "DNEMU": null,
+     "DNDAL": null,
+     "UPDAL": "R-L"
+    }
+   },
+   {
+    "stub": "SSB_UPM-L",
+    "station": "SSB",
+    "line": "UPM-L",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "3",
+     "4",
+     "UPDAL"
+    ],
+    "into_station": [],
+    "out_of_station": [
+     "3",
+     "4",
+     "UPDAL"
+    ],
+    "matrix": {
+     "1": null,
+     "2": null,
+     "3": "R-L",
+     "4": "R-L",
+     "UPEMU": null,
+     "DNEMU": null,
+     "DNDAL": null,
+     "UPDAL": "R-L"
+    }
+   }
+  ],
+  "right": [
+   {
+    "stub": "DKZ_DNM-L",
+    "station": "DKZ",
+    "line": "DNM-L",
+    "direction": "L-R only",
+    "lr": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "UPEMU"
+    ],
+    "rl": [],
+    "into_station": [],
+    "out_of_station": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "UPEMU"
+    ],
+    "matrix": {
+     "1": "L-R",
+     "2": "L-R",
+     "3": "L-R",
+     "4": "L-R",
+     "UPEMU": "L-R",
+     "DNEMU": null,
+     "DNDAL": null,
+     "UPDAL": null
+    }
+   },
+   {
+    "stub": "DKZ_UPM-L",
+    "station": "DKZ",
+    "line": "UPM-L",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "3",
+     "4",
+     "DNEMU"
+    ],
+    "into_station": [
+     "3",
+     "4",
+     "DNEMU"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "1": null,
+     "2": null,
+     "3": "R-L",
+     "4": "R-L",
+     "UPEMU": null,
+     "DNEMU": "R-L",
+     "DNDAL": null,
+     "UPDAL": null
+    }
+   },
+   {
+    "stub": "DEE_1",
+    "station": "DEE",
+    "line": "1",
+    "direction": "both",
+    "lr": [
+     "3",
+     "4"
+    ],
+    "rl": [
+     "3",
+     "4"
+    ],
+    "into_station": [
+     "3",
+     "4"
+    ],
+    "out_of_station": [
+     "3",
+     "4"
+    ],
+    "matrix": {
+     "1": null,
+     "2": null,
+     "3": "both",
+     "4": "both",
+     "UPEMU": null,
+     "DNEMU": null,
+     "DNDAL": null,
+     "UPDAL": null
+    }
+   },
+   {
+    "stub": "PTNR_UPEMU",
+    "station": "PTNR",
+    "line": "UPEMU",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "UPEMU"
+    ],
+    "into_station": [
+     "UPEMU"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": null,
+     "UPEMU": "R-L",
+     "DNEMU": null,
+     "DNDAL": null,
+     "UPDAL": null
+    }
+   },
+   {
+    "stub": "PTNR_DNEMU",
+    "station": "PTNR",
+    "line": "DNEMU",
+    "direction": "L-R only",
+    "lr": [
+     "DNEMU"
+    ],
+    "rl": [],
+    "into_station": [],
+    "out_of_station": [
+     "DNEMU"
+    ],
+    "matrix": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": null,
+     "UPEMU": null,
+     "DNEMU": "L-R",
+     "DNDAL": null,
+     "UPDAL": null
+    }
+   },
+   {
+    "stub": "PTNR_DNDAL",
+    "station": "PTNR",
+    "line": "DNDAL",
+    "direction": "L-R only",
+    "lr": [
+     "DNDAL"
+    ],
+    "rl": [],
+    "into_station": [],
+    "out_of_station": [
+     "DNDAL"
+    ],
+    "matrix": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": null,
+     "UPEMU": null,
+     "DNEMU": null,
+     "DNDAL": "L-R",
+     "UPDAL": null
+    }
+   },
+   {
+    "stub": "PTNR_UPDAL",
+    "station": "PTNR",
+    "line": "UPDAL",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "UPDAL"
+    ],
+    "into_station": [
+     "UPDAL"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": null,
+     "UPEMU": null,
+     "DNEMU": null,
+     "DNDAL": null,
+     "UPDAL": "R-L"
+    }
+   }
+  ]
+ },
+ "notes": [
+  "Lines 2, 3, DNDAL and UPDAL have no platform. EMU lines connect only on the right; DAL lines only link ANDI/SSB and PTNR."
+ ],
+ "screenshots": [
+  "img/DBSI/01_layout.png",
+  "img/DBSI/02_left_connections.png",
+  "img/DBSI/03_left_connections.png",
+  "img/DBSI/04_right_connections.png",
+  "img/DBSI/05_right_connections.png",
+  "img/DBSI/06_right_connections.png",
+  "img/DBSI/07_right_connections.png"
+ ]
+}

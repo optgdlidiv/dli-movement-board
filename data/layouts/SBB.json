@@ -1,0 +1,608 @@
+{
+ "code": "SBB",
+ "drawn_left_to_right": "L-R = travel from the left neighbours towards the right neighbours; R-L is the reverse.",
+ "neighbours": {
+  "left": [
+   {
+    "station": "DSAP",
+    "lines": [
+     "1",
+     "2"
+    ]
+   },
+   {
+    "station": "DSBP",
+    "lines": [
+     "1",
+     "2"
+    ]
+   },
+   {
+    "station": "ANVT",
+    "lines": [
+     "1",
+     "2"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "station": "GZB",
+    "lines": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "1",
+   "platforms": []
+  },
+  {
+   "id": "2",
+   "platforms": [
+    "PF-1"
+   ]
+  },
+  {
+   "id": "3",
+   "platforms": []
+  },
+  {
+   "id": "4",
+   "platforms": []
+  },
+  {
+   "id": "5",
+   "platforms": [
+    "PF-2"
+   ]
+  },
+  {
+   "id": "6",
+   "platforms": [
+    "PF-3"
+   ]
+  },
+  {
+   "id": "7",
+   "platforms": []
+  },
+  {
+   "id": "8",
+   "platforms": [
+    "PF-5"
+   ]
+  }
+ ],
+ "platforms": [
+  {
+   "id": "PF-1",
+   "lines": [
+    "2"
+   ]
+  },
+  {
+   "id": "PF-2",
+   "lines": [
+    "5"
+   ]
+  },
+  {
+   "id": "PF-3",
+   "lines": [
+    "6"
+   ]
+  },
+  {
+   "id": "PF-5",
+   "lines": [
+    "8"
+   ]
+  }
+ ],
+ "connections": {
+  "left": [
+   {
+    "stub": "DSAP_1",
+    "station": "DSAP",
+    "line": "1",
+    "direction": "both",
+    "lr": [
+     "1",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "rl": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "into_station": [
+     "1",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "out_of_station": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "matrix": {
+     "1": "both",
+     "2": "R-L",
+     "3": "both",
+     "4": "both",
+     "5": "both",
+     "6": "both",
+     "7": "both",
+     "8": "both"
+    }
+   },
+   {
+    "stub": "DSAP_2",
+    "station": "DSAP",
+    "line": "2",
+    "direction": "both",
+    "lr": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "rl": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "into_station": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "out_of_station": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "matrix": {
+     "1": "both",
+     "2": "both",
+     "3": "both",
+     "4": "both",
+     "5": "both",
+     "6": "both",
+     "7": "both",
+     "8": "both"
+    }
+   },
+   {
+    "stub": "DSBP_1",
+    "station": "DSBP",
+    "line": "1",
+    "direction": "L-R only",
+    "lr": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "rl": [],
+    "into_station": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "1": "L-R",
+     "2": "L-R",
+     "3": "L-R",
+     "4": "L-R",
+     "5": "L-R",
+     "6": "L-R",
+     "7": "L-R",
+     "8": "L-R"
+    }
+   },
+   {
+    "stub": "DSBP_2",
+    "station": "DSBP",
+    "line": "2",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "into_station": [],
+    "out_of_station": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "matrix": {
+     "1": "R-L",
+     "2": "R-L",
+     "3": "R-L",
+     "4": "R-L",
+     "5": "R-L",
+     "6": "R-L",
+     "7": "R-L",
+     "8": null
+    }
+   },
+   {
+    "stub": "ANVT_1",
+    "station": "ANVT",
+    "line": "1",
+    "direction": "L-R only",
+    "lr": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "rl": [],
+    "into_station": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "1": "L-R",
+     "2": "L-R",
+     "3": "L-R",
+     "4": "L-R",
+     "5": "L-R",
+     "6": "L-R",
+     "7": "L-R",
+     "8": "L-R"
+    }
+   },
+   {
+    "stub": "ANVT_2",
+    "station": "ANVT",
+    "line": "2",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "into_station": [],
+    "out_of_station": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "matrix": {
+     "1": "R-L",
+     "2": "R-L",
+     "3": "R-L",
+     "4": "R-L",
+     "5": "R-L",
+     "6": "R-L",
+     "7": "R-L",
+     "8": "R-L"
+    }
+   }
+  ],
+  "right": [
+   {
+    "stub": "GZB_1",
+    "station": "GZB",
+    "line": "1",
+    "direction": "both",
+    "lr": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "rl": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "into_station": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "out_of_station": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "matrix": {
+     "1": "both",
+     "2": "both",
+     "3": "both",
+     "4": "both",
+     "5": "both",
+     "6": "both",
+     "7": "both",
+     "8": "both"
+    }
+   },
+   {
+    "stub": "GZB_2",
+    "station": "GZB",
+    "line": "2",
+    "direction": "both",
+    "lr": [
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "rl": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "into_station": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "out_of_station": [
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "matrix": {
+     "1": "R-L",
+     "2": "both",
+     "3": "both",
+     "4": "both",
+     "5": "both",
+     "6": "both",
+     "7": "both",
+     "8": "both"
+    }
+   },
+   {
+    "stub": "GZB_3",
+    "station": "GZB",
+    "line": "3",
+    "direction": "both",
+    "lr": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "rl": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "into_station": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "out_of_station": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "matrix": {
+     "1": "both",
+     "2": "both",
+     "3": "both",
+     "4": "both",
+     "5": "both",
+     "6": "both",
+     "7": "both",
+     "8": "both"
+    }
+   },
+   {
+    "stub": "GZB_4",
+    "station": "GZB",
+    "line": "4",
+    "direction": "both",
+    "lr": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "rl": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "into_station": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "out_of_station": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "matrix": {
+     "1": "both",
+     "2": "both",
+     "3": "both",
+     "4": "both",
+     "5": "both",
+     "6": "both",
+     "7": "both",
+     "8": "both"
+    }
+   }
+  ]
+ },
+ "notes": [
+  "Lines 1, 3, 4 and 7 have no platform drawn. No platform PF-4 was drawn.",
+  "SBB_1 L-R to GZB_2 is unticked in the table. GZB's own table lets every SBB stub reach every GZB line except ML-7, so the two tables are not directly comparable (different line naming)."
+ ],
+ "screenshots": [
+  "img/SBB/01_layout.png",
+  "img/SBB/02_left_connections.png",
+  "img/SBB/03_left_connections.png",
+  "img/SBB/04_left_connections.png",
+  "img/SBB/05_right_connections.png",
+  "img/SBB/06_right_connections.png"
+ ]
+}

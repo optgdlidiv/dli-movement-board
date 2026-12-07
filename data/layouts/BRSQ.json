@@ -1,0 +1,166 @@
+{
+ "code": "BRSQ",
+ "drawn_left_to_right": "L-R = travel from the left neighbours towards the right neighbours; R-L is the reverse.",
+ "neighbours": {
+  "left": [
+   {
+    "station": "DSJ",
+    "lines": [
+     "1",
+     "2"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "station": "PTNR",
+    "lines": [
+     "UPDAL",
+     "DNDAL"
+    ]
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "1",
+   "platforms": [
+    "PF-1"
+   ]
+  },
+  {
+   "id": "2",
+   "platforms": []
+  },
+  {
+   "id": "3",
+   "platforms": []
+  },
+  {
+   "id": "4",
+   "platforms": [
+    "PF-2"
+   ]
+  }
+ ],
+ "platforms": [
+  {
+   "id": "PF-1",
+   "lines": [
+    "1"
+   ]
+  },
+  {
+   "id": "PF-2",
+   "lines": [
+    "4"
+   ]
+  }
+ ],
+ "connections": {
+  "left": [
+   {
+    "stub": "DSJ_1",
+    "station": "DSJ",
+    "line": "1",
+    "direction": "L-R only",
+    "lr": [
+     "1",
+     "2",
+     "4"
+    ],
+    "rl": [],
+    "into_station": [
+     "1",
+     "2",
+     "4"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "1": "L-R",
+     "2": "L-R",
+     "3": null,
+     "4": "L-R"
+    }
+   },
+   {
+    "stub": "DSJ_2",
+    "station": "DSJ",
+    "line": "2",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "3",
+     "4"
+    ],
+    "into_station": [],
+    "out_of_station": [
+     "3",
+     "4"
+    ],
+    "matrix": {
+     "1": null,
+     "2": null,
+     "3": "R-L",
+     "4": "R-L"
+    }
+   }
+  ],
+  "right": [
+   {
+    "stub": "PTNR_UPDAL",
+    "station": "PTNR",
+    "line": "UPDAL",
+    "direction": "L-R only",
+    "lr": [
+     "1",
+     "2",
+     "4"
+    ],
+    "rl": [],
+    "into_station": [],
+    "out_of_station": [
+     "1",
+     "2",
+     "4"
+    ],
+    "matrix": {
+     "1": "L-R",
+     "2": "L-R",
+     "3": null,
+     "4": "L-R"
+    }
+   },
+   {
+    "stub": "PTNR_DNDAL",
+    "station": "PTNR",
+    "line": "DNDAL",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "3",
+     "4"
+    ],
+    "into_station": [
+     "3",
+     "4"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "1": null,
+     "2": null,
+     "3": "R-L",
+     "4": "R-L"
+    }
+   }
+  ]
+ },
+ "notes": [
+  "Up trains (towards PTNR) use lines 1, 2, 4. Down trains use 3, 4. Line 4 is shared. Lines 2 and 3 have no platform."
+ ],
+ "screenshots": [
+  "img/BRSQ/01_layout.png",
+  "img/BRSQ/02_left_connections.png",
+  "img/BRSQ/03_right_connections.png"
+ ]
+}

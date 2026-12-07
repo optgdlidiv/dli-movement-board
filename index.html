@@ -149,7 +149,7 @@ textarea{width:100%;min-height:240px;font-size:14px;font-family:ui-monospace,Con
 <main class="wrap">
 <section class="view" id="v-home">
 <h2>Choose a station</h2>
-<p class="lead"><a href="#journey" style="font-weight:700">Follow one train from origin to any station</a>. Or pick a station. Each station opens on its own screen: where trains enter and leave, and the station's own lines and platforms, with every train shown by its number.</p>
+<p class="lead"><a href="#journey" style="font-weight:700">Follow one train from origin to any station</a>. <a href="#layouts" style="font-weight:700">Browse the station layouts</a>. Or pick a station. Each station opens on its own screen: where trains enter and leave, and the station's own lines and platforms, with every train shown by its number.</p>
 <div class="cards" id="cards"></div>
 </section>
 
@@ -211,6 +211,13 @@ textarea{width:100%;min-height:240px;font-size:14px;font-family:ui-monospace,Con
 <button class="btn" id="jrun" type="button">Run along the clock</button>
 </div>
 <div id="jout" style="margin-top:16px"></div>
+</section>
+
+<section class="view" id="v-layouts">
+<h2>Station layouts</h2>
+<p class="lead">Lines, platforms, neighbours and connection tables for every station, as loaded from <code>data/layouts/</code>. Data only, nothing is analysed here.</p>
+<label class="m" for="lysel">Station</label> <select id="lysel"></select> <a class="m" href="data/layouts/all.json">all.json</a>
+<div id="lybody"></div>
 </section>
 
 <section class="view" id="v-data">
@@ -655,9 +662,25 @@ function loop(now){const dt=(now-last)/1000;last=now;if(playing){T+=dt*(+$('#spe
 $('#play').addEventListener('click',()=>{playing=!playing;$('#play').textContent=playing?'Pause':'Play'});
 $('#play').textContent=playing?'Pause':'Play';
 function route(){const h=location.hash.slice(1),m=h.match(/^stn-([A-Z]+)(?:-([a-z]+))?$/);let v='home';
- if(m&&ST[m[1]]&&CN[m[1]]){v='station';if(STN!=m[1])SELX=null;STN=m[1];TAB=TABS.some(t=>t[0]==m[2])?m[2]:'live'}else if(h=='data')v='data';else if(h=='journey')v='journey';else STN=null;
- ['home','station','data','journey'].forEach(k=>$('#v-'+k).classList.toggle('on',k==v));if(v=='journey')renderJourney();
+ if(m&&ST[m[1]]&&CN[m[1]]){v='station';if(STN!=m[1])SELX=null;STN=m[1];TAB=TABS.some(t=>t[0]==m[2])?m[2]:'live'}else if(h=='data')v='data';else if(h=='layouts'){v='layouts';renderLayouts()}else if(h=='journey')v='journey';else STN=null;
+ ['home','station','data','journey','layouts'].forEach(k=>$('#v-'+k).classList.toggle('on',k==v));if(v=='journey')renderJourney();
  if(v=='station')renderStation();else markNav();drawDay();scrollTo(0,0)}
+
+// ---- Station layouts (data only; see data/layouts/ and tools/build_layouts.py)
+let LAYOUTS=null;
+function loadLayouts(){return fetch('data/layouts/all.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{LAYOUTS=j;window.LAYOUTS=j;$('#lysel').innerHTML=Object.keys(j).map(k=>`<option>${k}</option>`).join('');if(location.hash=='#layouts')renderLayouts()}).catch(()=>{})}
+function renderLayouts(){const b=$('#lybody');if(!LAYOUTS){b.innerHTML='<p class="note">Loading layouts… (needs the site served from GitHub Pages or a local web server)</p>';return}
+ const d=LAYOUTS[$('#lysel').value||Object.keys(LAYOUTS)[0]];if(!d)return;
+ const nb=a=>a.length?a.map(x=>`<b>${esc(x.station)}</b> (${x.lines.map(esc).join(', ')})`).join('; '):'none';
+ let h=`<div class="panel"><h3>${esc(d.code)}</h3><p style="margin:0">Left: ${nb(d.neighbours.left)}<br>Right: ${nb(d.neighbours.right)}</p></div>`;
+ h+=`<div class="panel"><h3>Lines and platforms (${d.lines.length} lines)</h3><p style="margin:0">${d.lines.map(l=>`<b>${esc(l.id)}</b>${l.platforms.length?' ('+l.platforms.map(esc).join(', ')+')':''}`).join(' · ')}</p></div>`;
+ for(const sd of ['left','right']){const cs=d.connections[sd];if(!cs.length)continue;
+  h+=`<div class="panel scroll"><h3>${sd=='left'?'Left':'Right'} connections</h3><table style="border-collapse:collapse;font-size:13px"><tr><th style="text-align:left;padding:2px 8px">Stub</th><th style="padding:2px 8px">Dir</th>${d.lines.map(l=>`<th style="padding:2px 5px">${esc(l.id)}</th>`).join('')}</tr>`+
+  cs.map(c=>`<tr><td style="padding:2px 8px;white-space:nowrap">${esc(c.stub)}</td><td style="padding:2px 8px;white-space:nowrap">${esc(c.direction)}</td>${d.lines.map(l=>{const v=c.matrix[l.id];return`<td style="text-align:center;padding:2px 5px">${v=='both'?'↔':v||'·'}</td>`}).join('')}</tr>`).join('')+`</table><p class="note" style="margin:8px 0 0">L-R: from the left neighbour towards the right. ↔ = both ways, · = no route.</p></div>`}
+ if(d.notes.length)h+=`<div class="panel"><h3>Notes</h3><ul class="list">${d.notes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul></div>`;
+ h+=`<div class="panel"><h3>Screenshots</h3>${d.screenshots?d.screenshots.map(x=>`<a href="data/layouts/${x}" style="margin-right:10px">${esc(x.split('/')[2])}</a>`).join(''):'<span class="note">Not in the project folder yet.</span>'}</div>`;
+ b.innerHTML=h}
+$('#lysel').addEventListener('change',renderLayouts);
 addEventListener('hashchange',route);
 let rz;new ResizeObserver(()=>{clearTimeout(rz);rz=setTimeout(()=>{if(STN&&TAB=='live'){drawStatic();drawDyn()}drawDay()},120)}).observe(document.body);
 $('#load').addEventListener('click',()=>{load($('#csv').value,'own');$('#msg').textContent=`Loaded ${TR.length} trains.${BAD.length?` Skipped rows ${BAD.slice(0,8).join(', ')}${BAD.length>8?'…':''} (unknown station or no time).`:''}`});
@@ -666,7 +689,7 @@ const REAL='data/movements_2026-12-04.csv';
 function loadReal(){return fetch(REAL).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{$('#csv').value=t;load(t,'real');$('#msg').textContent=`Loaded ${TR.length} train runs from the 04 Dec registers.`;return 1})}
 $('#real').addEventListener('click',()=>loadReal().catch(()=>{$('#msg').textContent='The 04 Dec file could not be read here. Open the site from GitHub Pages.'}));
 $('#csv').value=sample();load($('#csv').value,'sample');route();requestAnimationFrame(loop);
-loadReal().catch(()=>{});loadNames();
+loadReal().catch(()=>{});loadNames();loadLayouts();
 
 }
 </script>

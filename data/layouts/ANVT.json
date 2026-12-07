@@ -1,0 +1,262 @@
+{
+ "code": "ANVT",
+ "drawn_left_to_right": "L-R = travel from the left neighbours towards the right neighbours; R-L is the reverse.",
+ "neighbours": {
+  "left": [],
+  "right": [
+   {
+    "station": "SBB",
+    "lines": [
+     "1",
+     "2"
+    ]
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "1",
+   "platforms": [
+    "PF-1"
+   ]
+  },
+  {
+   "id": "1A",
+   "platforms": []
+  },
+  {
+   "id": "2",
+   "platforms": [
+    "PF-2"
+   ]
+  },
+  {
+   "id": "3",
+   "platforms": [
+    "PF-3"
+   ]
+  },
+  {
+   "id": "3A",
+   "platforms": []
+  },
+  {
+   "id": "4",
+   "platforms": [
+    "PF-4"
+   ]
+  },
+  {
+   "id": "5",
+   "platforms": [
+    "PF-5"
+   ]
+  },
+  {
+   "id": "5A",
+   "platforms": []
+  },
+  {
+   "id": "6",
+   "platforms": [
+    "PF-6"
+   ]
+  },
+  {
+   "id": "7",
+   "platforms": [
+    "PF-7"
+   ]
+  },
+  {
+   "id": "8",
+   "platforms": [
+    "PF-9"
+   ]
+  },
+  {
+   "id": "9",
+   "platforms": []
+  },
+  {
+   "id": "10",
+   "platforms": [
+    "PF-8"
+   ]
+  }
+ ],
+ "platforms": [
+  {
+   "id": "PF-1",
+   "lines": [
+    "1"
+   ]
+  },
+  {
+   "id": "PF-2",
+   "lines": [
+    "2"
+   ]
+  },
+  {
+   "id": "PF-3",
+   "lines": [
+    "3"
+   ]
+  },
+  {
+   "id": "PF-4",
+   "lines": [
+    "4"
+   ]
+  },
+  {
+   "id": "PF-5",
+   "lines": [
+    "5"
+   ]
+  },
+  {
+   "id": "PF-6",
+   "lines": [
+    "6"
+   ]
+  },
+  {
+   "id": "PF-7",
+   "lines": [
+    "7"
+   ]
+  },
+  {
+   "id": "PF-9",
+   "lines": [
+    "8"
+   ]
+  },
+  {
+   "id": "PF-8",
+   "lines": [
+    "10"
+   ]
+  }
+ ],
+ "connections": {
+  "left": [],
+  "right": [
+   {
+    "stub": "SBB_1",
+    "station": "SBB",
+    "line": "1",
+    "direction": "L-R only",
+    "lr": [
+     "1",
+     "1A",
+     "2",
+     "3",
+     "3A",
+     "4",
+     "5",
+     "5A",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10"
+    ],
+    "rl": [],
+    "into_station": [],
+    "out_of_station": [
+     "1",
+     "1A",
+     "2",
+     "3",
+     "3A",
+     "4",
+     "5",
+     "5A",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10"
+    ],
+    "matrix": {
+     "1": "L-R",
+     "1A": "L-R",
+     "2": "L-R",
+     "3": "L-R",
+     "3A": "L-R",
+     "4": "L-R",
+     "5": "L-R",
+     "5A": "L-R",
+     "6": "L-R",
+     "7": "L-R",
+     "8": "L-R",
+     "9": "L-R",
+     "10": "L-R"
+    }
+   },
+   {
+    "stub": "SBB_2",
+    "station": "SBB",
+    "line": "2",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "1",
+     "1A",
+     "2",
+     "3",
+     "3A",
+     "4",
+     "5",
+     "5A",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10"
+    ],
+    "into_station": [
+     "1",
+     "1A",
+     "2",
+     "3",
+     "3A",
+     "4",
+     "5",
+     "5A",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "1": "R-L",
+     "1A": "R-L",
+     "2": "R-L",
+     "3": "R-L",
+     "3A": "R-L",
+     "4": "R-L",
+     "5": "R-L",
+     "5A": "R-L",
+     "6": "R-L",
+     "7": "R-L",
+     "8": "R-L",
+     "9": "R-L",
+     "10": "R-L"
+    }
+   }
+  ]
+ },
+ "notes": [
+  "Terminal style: no connections on the left. Lines 1A, 3A, 5A and 9 have no platform. Line 8 is PF-9 and line 10 is PF-8."
+ ],
+ "screenshots": [
+  "img/ANVT/01_layout.png",
+  "img/ANVT/02_connections.png"
+ ]
+}

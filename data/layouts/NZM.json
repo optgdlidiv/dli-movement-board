@@ -1,0 +1,706 @@
+{
+ "code": "NZM",
+ "drawn_left_to_right": "L-R = travel from the left neighbours towards the right neighbours; R-L is the reverse.",
+ "neighbours": {
+  "left": [
+   {
+    "station": "TKJ",
+    "lines": [
+     "3RDLINE",
+     "EASTLINE",
+     "WESTLINE",
+     "EMULINE",
+     "DNGAL",
+     "UPGAL"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "station": "OKA",
+    "lines": [
+     "UPML",
+     "DNML",
+     "UPGAL",
+     "DNGAL"
+    ]
+   },
+   {
+    "station": "LPNR",
+    "lines": [
+     "UPDAL",
+     "DNDAL"
+    ]
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "11",
+   "platforms": []
+  },
+  {
+   "id": "10",
+   "platforms": [
+    "PF-8"
+   ]
+  },
+  {
+   "id": "9",
+   "platforms": [
+    "PF-7",
+    "PF-6"
+   ]
+  },
+  {
+   "id": "8",
+   "platforms": [
+    "PF-7",
+    "PF-6"
+   ]
+  },
+  {
+   "id": "7",
+   "platforms": [
+    "PF-5",
+    "PF-4"
+   ]
+  },
+  {
+   "id": "6",
+   "platforms": [
+    "PF-5",
+    "PF-4"
+   ]
+  },
+  {
+   "id": "5",
+   "platforms": []
+  },
+  {
+   "id": "4",
+   "platforms": []
+  },
+  {
+   "id": "3",
+   "platforms": [
+    "PF-3",
+    "PF-2"
+   ]
+  },
+  {
+   "id": "2A",
+   "platforms": [
+    "PF-3",
+    "PF-2"
+   ]
+  },
+  {
+   "id": "2",
+   "platforms": []
+  },
+  {
+   "id": "1",
+   "platforms": []
+  },
+  {
+   "id": "1A",
+   "platforms": [
+    "PF-1"
+   ]
+  }
+ ],
+ "platforms": [
+  {
+   "id": "PF-8",
+   "lines": [
+    "10"
+   ]
+  },
+  {
+   "id": "PF-7",
+   "lines": [
+    "9",
+    "8"
+   ],
+   "note": "One platform beside lines 9 and 8 (reading of drawing). PF-7 and PF-6 are its two halves.",
+   "half": "left"
+  },
+  {
+   "id": "PF-6",
+   "lines": [
+    "9",
+    "8"
+   ],
+   "note": "See PF-7.",
+   "half": "right"
+  },
+  {
+   "id": "PF-5",
+   "lines": [
+    "7",
+    "6"
+   ],
+   "note": "PF-5 and PF-4 are two halves of one platform beside lines 7 and 6.",
+   "half": "left"
+  },
+  {
+   "id": "PF-4",
+   "lines": [
+    "7",
+    "6"
+   ],
+   "note": "See PF-5.",
+   "half": "right"
+  },
+  {
+   "id": "PF-3",
+   "lines": [
+    "3",
+    "2A"
+   ],
+   "note": "PF-3 and PF-2 are two halves of one platform beside lines 3 and 2A.",
+   "half": "left"
+  },
+  {
+   "id": "PF-2",
+   "lines": [
+    "3",
+    "2A"
+   ],
+   "note": "See PF-3.",
+   "half": "right"
+  },
+  {
+   "id": "PF-1",
+   "lines": [
+    "1A"
+   ],
+   "note": "Beside line 1A (reading of drawing)."
+  }
+ ],
+ "connections": {
+  "left": [
+   {
+    "stub": "TKJ_3RDLINE",
+    "station": "TKJ",
+    "line": "3RDLINE",
+    "direction": "both",
+    "lr": [
+     "9",
+     "8",
+     "7",
+     "6",
+     "3",
+     "2A",
+     "5"
+    ],
+    "rl": [
+     "9",
+     "8",
+     "7",
+     "6",
+     "3",
+     "2A",
+     "4"
+    ],
+    "into_station": [
+     "9",
+     "8",
+     "7",
+     "6",
+     "3",
+     "2A",
+     "5"
+    ],
+    "out_of_station": [
+     "9",
+     "8",
+     "7",
+     "6",
+     "3",
+     "2A",
+     "4"
+    ],
+    "matrix": {
+     "11": null,
+     "10": null,
+     "9": "both",
+     "8": "both",
+     "7": "both",
+     "6": "both",
+     "5": "L-R",
+     "4": "R-L",
+     "3": "both",
+     "2A": "both",
+     "2": null,
+     "1": null,
+     "1A": null
+    }
+   },
+   {
+    "stub": "TKJ_EASTLINE",
+    "station": "TKJ",
+    "line": "EASTLINE",
+    "direction": "both",
+    "lr": [
+     "9",
+     "8",
+     "7",
+     "6",
+     "3",
+     "2A",
+     "5"
+    ],
+    "rl": [
+     "9",
+     "8",
+     "7",
+     "6",
+     "3",
+     "2A",
+     "4"
+    ],
+    "into_station": [
+     "9",
+     "8",
+     "7",
+     "6",
+     "3",
+     "2A",
+     "5"
+    ],
+    "out_of_station": [
+     "9",
+     "8",
+     "7",
+     "6",
+     "3",
+     "2A",
+     "4"
+    ],
+    "matrix": {
+     "11": null,
+     "10": null,
+     "9": "both",
+     "8": "both",
+     "7": "both",
+     "6": "both",
+     "5": "L-R",
+     "4": "R-L",
+     "3": "both",
+     "2A": "both",
+     "2": null,
+     "1": null,
+     "1A": null
+    }
+   },
+   {
+    "stub": "TKJ_WESTLINE",
+    "station": "TKJ",
+    "line": "WESTLINE",
+    "direction": "both",
+    "lr": [
+     "9",
+     "8",
+     "7",
+     "6",
+     "3",
+     "2A",
+     "5"
+    ],
+    "rl": [
+     "9",
+     "8",
+     "7",
+     "6",
+     "3",
+     "2A",
+     "4"
+    ],
+    "into_station": [
+     "9",
+     "8",
+     "7",
+     "6",
+     "3",
+     "2A",
+     "5"
+    ],
+    "out_of_station": [
+     "9",
+     "8",
+     "7",
+     "6",
+     "3",
+     "2A",
+     "4"
+    ],
+    "matrix": {
+     "11": null,
+     "10": null,
+     "9": "both",
+     "8": "both",
+     "7": "both",
+     "6": "both",
+     "5": "L-R",
+     "4": "R-L",
+     "3": "both",
+     "2A": "both",
+     "2": null,
+     "1": null,
+     "1A": null
+    }
+   },
+   {
+    "stub": "TKJ_EMULINE",
+    "station": "TKJ",
+    "line": "EMULINE",
+    "direction": "both",
+    "lr": [
+     "2A",
+     "1A",
+     "2"
+    ],
+    "rl": [
+     "2A",
+     "1A",
+     "1"
+    ],
+    "into_station": [
+     "2A",
+     "1A",
+     "2"
+    ],
+    "out_of_station": [
+     "2A",
+     "1A",
+     "1"
+    ],
+    "matrix": {
+     "11": null,
+     "10": null,
+     "9": null,
+     "8": null,
+     "7": null,
+     "6": null,
+     "5": null,
+     "4": null,
+     "3": null,
+     "2A": "both",
+     "2": "L-R",
+     "1": "R-L",
+     "1A": "both"
+    }
+   },
+   {
+    "stub": "TKJ_DNGAL",
+    "station": "TKJ",
+    "line": "DNGAL",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "2A",
+     "1",
+     "1A"
+    ],
+    "into_station": [],
+    "out_of_station": [
+     "2A",
+     "1",
+     "1A"
+    ],
+    "matrix": {
+     "11": null,
+     "10": null,
+     "9": null,
+     "8": null,
+     "7": null,
+     "6": null,
+     "5": null,
+     "4": null,
+     "3": null,
+     "2A": "R-L",
+     "2": null,
+     "1": "R-L",
+     "1A": "R-L"
+    }
+   },
+   {
+    "stub": "TKJ_UPGAL",
+    "station": "TKJ",
+    "line": "UPGAL",
+    "direction": "L-R only",
+    "lr": [
+     "2A",
+     "2",
+     "1A"
+    ],
+    "rl": [],
+    "into_station": [
+     "2A",
+     "2",
+     "1A"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "11": null,
+     "10": null,
+     "9": null,
+     "8": null,
+     "7": null,
+     "6": null,
+     "5": null,
+     "4": null,
+     "3": null,
+     "2A": "L-R",
+     "2": "L-R",
+     "1": null,
+     "1A": "L-R"
+    }
+   }
+  ],
+  "right": [
+   {
+    "stub": "OKA_UPML",
+    "station": "OKA",
+    "line": "UPML",
+    "direction": "L-R only",
+    "lr": [
+     "10",
+     "9",
+     "8",
+     "7",
+     "6",
+     "5",
+     "3",
+     "2A"
+    ],
+    "rl": [],
+    "into_station": [],
+    "out_of_station": [
+     "10",
+     "9",
+     "8",
+     "7",
+     "6",
+     "5",
+     "3",
+     "2A"
+    ],
+    "matrix": {
+     "11": null,
+     "10": "L-R",
+     "9": "L-R",
+     "8": "L-R",
+     "7": "L-R",
+     "6": "L-R",
+     "5": "L-R",
+     "4": null,
+     "3": "L-R",
+     "2A": "L-R",
+     "2": null,
+     "1": null,
+     "1A": null
+    }
+   },
+   {
+    "stub": "OKA_DNML",
+    "station": "OKA",
+    "line": "DNML",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "10",
+     "9",
+     "8",
+     "7",
+     "6",
+     "4",
+     "3",
+     "2A"
+    ],
+    "into_station": [
+     "10",
+     "9",
+     "8",
+     "7",
+     "6",
+     "4",
+     "3",
+     "2A"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "11": null,
+     "10": "R-L",
+     "9": "R-L",
+     "8": "R-L",
+     "7": "R-L",
+     "6": "R-L",
+     "5": null,
+     "4": "R-L",
+     "3": "R-L",
+     "2A": "R-L",
+     "2": null,
+     "1": null,
+     "1A": null
+    }
+   },
+   {
+    "stub": "OKA_UPGAL",
+    "station": "OKA",
+    "line": "UPGAL",
+    "direction": "L-R only",
+    "lr": [
+     "2A",
+     "2",
+     "1A"
+    ],
+    "rl": [],
+    "into_station": [],
+    "out_of_station": [
+     "2A",
+     "2",
+     "1A"
+    ],
+    "matrix": {
+     "11": null,
+     "10": null,
+     "9": null,
+     "8": null,
+     "7": null,
+     "6": null,
+     "5": null,
+     "4": null,
+     "3": null,
+     "2A": "L-R",
+     "2": "L-R",
+     "1": null,
+     "1A": "L-R"
+    }
+   },
+   {
+    "stub": "OKA_DNGAL",
+    "station": "OKA",
+    "line": "DNGAL",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "2A",
+     "1",
+     "1A"
+    ],
+    "into_station": [
+     "2A",
+     "1",
+     "1A"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "11": null,
+     "10": null,
+     "9": null,
+     "8": null,
+     "7": null,
+     "6": null,
+     "5": null,
+     "4": null,
+     "3": null,
+     "2A": "R-L",
+     "2": null,
+     "1": "R-L",
+     "1A": "R-L"
+    }
+   },
+   {
+    "stub": "LPNR_UPDAL",
+    "station": "LPNR",
+    "line": "UPDAL",
+    "direction": "L-R only",
+    "lr": [
+     "7",
+     "6",
+     "5",
+     "3",
+     "2A",
+     "2",
+     "1A"
+    ],
+    "rl": [],
+    "into_station": [],
+    "out_of_station": [
+     "7",
+     "6",
+     "5",
+     "3",
+     "2A",
+     "2",
+     "1A"
+    ],
+    "matrix": {
+     "11": null,
+     "10": null,
+     "9": null,
+     "8": null,
+     "7": "L-R",
+     "6": "L-R",
+     "5": "L-R",
+     "4": null,
+     "3": "L-R",
+     "2A": "L-R",
+     "2": "L-R",
+     "1": null,
+     "1A": "L-R"
+    }
+   },
+   {
+    "stub": "LPNR_DNDAL",
+    "station": "LPNR",
+    "line": "DNDAL",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "7",
+     "6",
+     "4",
+     "3",
+     "2A",
+     "1",
+     "1A"
+    ],
+    "into_station": [
+     "7",
+     "6",
+     "4",
+     "3",
+     "2A",
+     "1",
+     "1A"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "11": null,
+     "10": null,
+     "9": null,
+     "8": null,
+     "7": "R-L",
+     "6": "R-L",
+     "5": null,
+     "4": "R-L",
+     "3": "R-L",
+     "2A": "R-L",
+     "2": null,
+     "1": "R-L",
+     "1A": "R-L"
+    }
+   }
+  ]
+ },
+ "notes": [
+  "Line 11 has no link at all. Line 5 is L-R only and line 4 is R-L only. Lines 1A and 2A are the busiest links.",
+  "SOURCE: the NZM screenshots are not in the project folder. This station was written from the project notes only, so it was not re-checked against the images.",
+  "Platform positions are a reading of the drawing. Lines 11, 5, 4, 2 and 1 have no platform."
+ ],
+ "screenshots": null
+}

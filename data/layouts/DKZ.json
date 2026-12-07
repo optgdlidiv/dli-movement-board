@@ -1,0 +1,365 @@
+{
+ "code": "DKZ",
+ "drawn_left_to_right": "L-R = travel from the left neighbours towards the right neighbours; R-L is the reverse.",
+ "neighbours": {
+  "left": [
+   {
+    "station": "DBSI",
+    "lines": [
+     "DNM-L",
+     "UPM-L"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "station": "DLI",
+    "lines": [
+     "DN",
+     "UP",
+     "SL",
+     "NL"
+    ]
+   },
+   {
+    "station": "NDLS",
+    "lines": [
+     "3A",
+     "4A",
+     "3B",
+     "4B"
+    ]
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "6",
+   "platforms": []
+  },
+  {
+   "id": "5",
+   "platforms": []
+  },
+  {
+   "id": "4",
+   "platforms": [
+    "PF-1",
+    "PF-2"
+   ]
+  },
+  {
+   "id": "3",
+   "platforms": [
+    "PF-1",
+    "PF-2"
+   ]
+  },
+  {
+   "id": "2",
+   "platforms": []
+  },
+  {
+   "id": "1",
+   "platforms": []
+  }
+ ],
+ "platforms": [
+  {
+   "id": "PF-1",
+   "lines": [
+    "4",
+    "3"
+   ],
+   "note": "Split platform drawn across lines 4 and 3. Which PF is on which line is not recorded."
+  },
+  {
+   "id": "PF-2",
+   "lines": [
+    "4",
+    "3"
+   ],
+   "note": "See PF-1."
+  }
+ ],
+ "connections": {
+  "left": [
+   {
+    "stub": "DBSI_DNM-L",
+    "station": "DBSI",
+    "line": "DNM-L",
+    "direction": "L-R only",
+    "lr": [
+     "5",
+     "4"
+    ],
+    "rl": [],
+    "into_station": [
+     "5",
+     "4"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "6": null,
+     "5": "L-R",
+     "4": "L-R",
+     "3": null,
+     "2": null,
+     "1": null
+    }
+   },
+   {
+    "stub": "DBSI_UPM-L",
+    "station": "DBSI",
+    "line": "UPM-L",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "3",
+     "2",
+     "1"
+    ],
+    "into_station": [],
+    "out_of_station": [
+     "3",
+     "2",
+     "1"
+    ],
+    "matrix": {
+     "6": null,
+     "5": null,
+     "4": null,
+     "3": "R-L",
+     "2": "R-L",
+     "1": "R-L"
+    }
+   }
+  ],
+  "right": [
+   {
+    "stub": "DLI_DN",
+    "station": "DLI",
+    "line": "DN",
+    "direction": "L-R only",
+    "lr": [
+     "5",
+     "4"
+    ],
+    "rl": [],
+    "into_station": [],
+    "out_of_station": [
+     "5",
+     "4"
+    ],
+    "matrix": {
+     "6": null,
+     "5": "L-R",
+     "4": "L-R",
+     "3": null,
+     "2": null,
+     "1": null
+    }
+   },
+   {
+    "stub": "DLI_SL",
+    "station": "DLI",
+    "line": "SL",
+    "direction": "L-R only",
+    "lr": [
+     "5",
+     "4"
+    ],
+    "rl": [],
+    "into_station": [],
+    "out_of_station": [
+     "5",
+     "4"
+    ],
+    "matrix": {
+     "6": null,
+     "5": "L-R",
+     "4": "L-R",
+     "3": null,
+     "2": null,
+     "1": null
+    }
+   },
+   {
+    "stub": "DLI_UP",
+    "station": "DLI",
+    "line": "UP",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "3",
+     "2",
+     "1"
+    ],
+    "into_station": [
+     "3",
+     "2",
+     "1"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "6": null,
+     "5": null,
+     "4": null,
+     "3": "R-L",
+     "2": "R-L",
+     "1": "R-L"
+    }
+   },
+   {
+    "stub": "DLI_NL",
+    "station": "DLI",
+    "line": "NL",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "3",
+     "2",
+     "1"
+    ],
+    "into_station": [
+     "3",
+     "2",
+     "1"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "6": null,
+     "5": null,
+     "4": null,
+     "3": "R-L",
+     "2": "R-L",
+     "1": "R-L"
+    }
+   },
+   {
+    "stub": "NDLS_3A",
+    "station": "NDLS",
+    "line": "3A",
+    "direction": "L-R only",
+    "lr": [
+     "5",
+     "4"
+    ],
+    "rl": [],
+    "into_station": [],
+    "out_of_station": [
+     "5",
+     "4"
+    ],
+    "matrix": {
+     "6": null,
+     "5": "L-R",
+     "4": "L-R",
+     "3": null,
+     "2": null,
+     "1": null
+    }
+   },
+   {
+    "stub": "NDLS_4A",
+    "station": "NDLS",
+    "line": "4A",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "3",
+     "2",
+     "1"
+    ],
+    "into_station": [
+     "3",
+     "2",
+     "1"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "6": null,
+     "5": null,
+     "4": null,
+     "3": "R-L",
+     "2": "R-L",
+     "1": "R-L"
+    }
+   },
+   {
+    "stub": "NDLS_3B",
+    "station": "NDLS",
+    "line": "3B",
+    "direction": "both",
+    "lr": [
+     "5",
+     "4"
+    ],
+    "rl": [
+     "3",
+     "2",
+     "1"
+    ],
+    "into_station": [
+     "3",
+     "2",
+     "1"
+    ],
+    "out_of_station": [
+     "5",
+     "4"
+    ],
+    "matrix": {
+     "6": null,
+     "5": "L-R",
+     "4": "L-R",
+     "3": "R-L",
+     "2": "R-L",
+     "1": "R-L"
+    }
+   },
+   {
+    "stub": "NDLS_4B",
+    "station": "NDLS",
+    "line": "4B",
+    "direction": "both",
+    "lr": [
+     "5",
+     "4"
+    ],
+    "rl": [
+     "3",
+     "2",
+     "1"
+    ],
+    "into_station": [
+     "3",
+     "2",
+     "1"
+    ],
+    "out_of_station": [
+     "5",
+     "4"
+    ],
+    "matrix": {
+     "6": null,
+     "5": "L-R",
+     "4": "L-R",
+     "3": "R-L",
+     "2": "R-L",
+     "1": "R-L"
+    }
+   }
+  ]
+ },
+ "notes": [
+  "Line 6 has no link on either side. Lines 5 and 4 are the L-R (down) lines, 3, 2 and 1 the R-L lines.",
+  "UNCERTAIN: the left connection table was captured on one page; more rows may have been scrolled off."
+ ],
+ "screenshots": [
+  "img/DKZ/01_layout.png",
+  "img/DKZ/02_left_connections.png",
+  "img/DKZ/03_right_connections.png",
+  "img/DKZ/04_right_connections.png"
+ ]
+}
