@@ -420,6 +420,22 @@ function load(txt,ds){const p=parse(txt);TR=p.trains;BAD=p.bad;DS=ds||DS;TR.forE
  $('#tagl').textContent=DS=='real'?'04 Dec 2026':DS=='own'?'Your data':'Sample';
  renderHome();if(STN)renderStation();fillJList();if(location.hash=='#journey')renderJourney();drawDay();tick(true)}
 
+
+// ---- Stations built from data/layouts (no register data for these yet)
+const NEWST=['DKZ','DBSI','DEE','PTNR','BRSQ','DSJ','LPNR','NZM'];
+function applyLayouts(j){
+ const sk=k=>k.replace(/^(\d?[A-Z]+?)LINE$/,'$1');
+ for(const k of NEWST){const d=j[k];if(!d||CN[k])continue;const ids=d.lines.map(l=>l.id);
+  const set=a=>!a.length?0:a.length==ids.length?A:only(...a);
+  const mk=c=>E(c.station,sk(c.line),set(c.lr),set(c.rl));
+  CN[k]={L:d.connections.left.map(mk),R:d.connections.right.map(mk)};
+  const all=[...CN[k].L,...CN[k].R];
+  const lines=d.lines.map(l=>{const pf=l.platforms.map((p,i)=>i?p.replace('PF-',''):p).join('/');
+   const lr=all.some(e=>reach(e.lr,l.id)),rl=all.some(e=>reach(e.rl,l.id));
+   return L(l.id,pf,!lr&&!rl?'No link':'',lr&&!rl?'LR':rl&&!lr?'RL':'')});
+  const old=ST[k]||{};ST[k]={x:old.x??.5,y:old.y??.5,info:d.notes.filter(n=>!/^SOURCE/.test(n)).join(' ')+(d.screenshots?'':' (Layout built from notes; screenshots not yet added.)'),lines};
+ }
+ NEWST.forEach(k=>{if(CN[k]&&!MAIN.includes(k))MAIN.push(k)});renderHome();route()}
 // ---------- home ----------
 function stats(st){let now=0,tot=0;for(const t of TR)for(const s of t.S)if(s.s==st&&!s.est&&s.l){tot++;if(T>=s.oa&&T<=s.od)now++}return{now,tot,iss:ISS.filter(i=>i.st==st).length}}
 function renderHome(){
@@ -668,7 +684,7 @@ function route(){const h=location.hash.slice(1),m=h.match(/^stn-([A-Z]+)(?:-([a-
 
 // ---- Station layouts (data only; see data/layouts/ and tools/build_layouts.py)
 let LAYOUTS=null;
-function loadLayouts(){return fetch('data/layouts/all.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{LAYOUTS=j;window.LAYOUTS=j;$('#lysel').innerHTML=Object.keys(j).map(k=>`<option>${k}</option>`).join('');if(location.hash=='#layouts')renderLayouts()}).catch(()=>{})}
+function loadLayouts(){return fetch('data/layouts/all.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{LAYOUTS=j;window.LAYOUTS=j;applyLayouts(j);$('#lysel').innerHTML=Object.keys(j).map(k=>`<option>${k}</option>`).join('');if(location.hash=='#layouts')renderLayouts()}).catch(()=>{})}
 function renderLayouts(){const b=$('#lybody');if(!LAYOUTS){b.innerHTML='<p class="note">Loading layouts… (needs the site served from GitHub Pages or a local web server)</p>';return}
  const d=LAYOUTS[$('#lysel').value||Object.keys(LAYOUTS)[0]];if(!d)return;
  const nb=a=>a.length?a.map(x=>`<b>${esc(x.station)}</b> (${x.lines.map(esc).join(', ')})`).join('; '):'none';
