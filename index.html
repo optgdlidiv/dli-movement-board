@@ -149,7 +149,7 @@ textarea{width:100%;min-height:240px;font-size:14px;font-family:ui-monospace,Con
 <main class="wrap">
 <section class="view" id="v-home">
 <h2>Choose a station</h2>
-<p class="lead"><a href="#journey" style="font-weight:700">Follow one train from origin to any station</a>. <a href="#layouts" style="font-weight:700">Browse the station layouts</a>. Or pick a station. Each station opens on its own screen: where trains enter and leave, and the station's own lines and platforms, with every train shown by its number.</p>
+<p class="lead"><a href="#journey" style="font-weight:700">Follow one train from origin to any station</a>. <a href="#layouts" style="font-weight:700">Browse the station layouts</a>. <a href="#ptnr" style="font-weight:700">PTNR register on the layout</a>. Or pick a station. Each station opens on its own screen: where trains enter and leave, and the station's own lines and platforms, with every train shown by its number.</p>
 <div class="cards" id="cards"></div>
 </section>
 
@@ -211,6 +211,21 @@ textarea{width:100%;min-height:240px;font-size:14px;font-family:ui-monospace,Con
 <button class="btn" id="jrun" type="button">Run along the clock</button>
 </div>
 <div id="jout" style="margin-top:16px"></div>
+</section>
+
+<section class="view" id="v-ptnr">
+<h2>PTNR register, 05 Dec 2026</h2>
+<p class="lead">Hand-written PTNR double line train register (14 scanned pages), read into <code>data/ptnr_register_2026-12-05.csv</code> and drawn on the 12 PTNR lines. Dashed outline = reading is uncertain, please verify. Up = from BRSQ/DEC towards DBSI/DEE (L-R). Down = the reverse (R-L).</p>
+<div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-bottom:10px">
+<label class="m" for="pd">Day</label><select id="pd"></select>
+<label class="m"><input type="checkbox" id="pup" checked> Up</label><label class="m"><input type="checkbox" id="pdn" checked> Down</label>
+<label class="m"><input type="checkbox" id="pvo"> Only uncertain rows</label><span id="pmsg" class="m"></span></div>
+<div class="panel scroll" id="pplot"></div>
+<div class="panel" id="pdet"><span class="note">Click a bar to see the register row.</span></div>
+<div class="panel" id="psum"></div>
+<div class="panel" id="pchk"></div>
+<div class="panel" id="pwork"></div>
+<div class="panel scroll" id="ptab"></div>
 </section>
 
 <section class="view" id="v-layouts">
@@ -425,7 +440,7 @@ function stats(st){let now=0,tot=0;for(const t of TR)for(const s of t.S)if(s.s==
 function renderHome(){
  $('#cards').innerHTML=MAIN.map(k=>{const sd=ST[k],cn=CN[k],q=stats(k),pf=sd.lines.filter(l=>l.pf).length;
   return `<a class="card" href="#stn-${k}-live"><b>${k}</b><span class="m">${sd.lines.length} lines, ${pf} with platforms · ${cn.L.length} entry/exit on the left, ${cn.R.length} on the right</span><div class="row2"><span><span class="big" data-now="${k}">${q.now}</span><span class="m">on station</span></span><span><span class="big">${q.tot}</span><span class="m">trains today</span></span><span><span class="big${q.iss?' flag':''}">${q.iss}</span><span class="m">lapses</span></span></div><span class="badge${q.tot?' on':''}">${q.tot?'Register data':'No register data'}</span></a>`}).join('');
- $('#stnav').innerHTML='<a href="#home">All stations</a><a href="#journey">Full journey</a>'+MAIN.map(k=>`<a href="#stn-${k}-live" data-k="${k}">${k}</a>`).join('')+'<a href="#data">Your data</a>';
+ $('#stnav').innerHTML='<a href="#home">All stations</a><a href="#journey">Full journey</a>'+MAIN.map(k=>`<a href="#stn-${k}-live" data-k="${k}">${k}</a>`).join('')+'<a href="#ptnr">PTNR register</a><a href="#data">Your data</a>';
  markNav();
 }
 function markNav(){const h=location.hash.slice(1);document.querySelectorAll('#stnav a').forEach(a=>{const v=a.getAttribute('href').slice(1);const on=v==h||(STN&&h.startsWith('stn-')&&a.dataset.k==STN);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')})}
@@ -662,8 +677,8 @@ function loop(now){const dt=(now-last)/1000;last=now;if(playing){T+=dt*(+$('#spe
 $('#play').addEventListener('click',()=>{playing=!playing;$('#play').textContent=playing?'Pause':'Play'});
 $('#play').textContent=playing?'Pause':'Play';
 function route(){const h=location.hash.slice(1),m=h.match(/^stn-([A-Z]+)(?:-([a-z]+))?$/);let v='home';
- if(m&&ST[m[1]]&&CN[m[1]]){v='station';if(STN!=m[1])SELX=null;STN=m[1];TAB=TABS.some(t=>t[0]==m[2])?m[2]:'live'}else if(h=='data')v='data';else if(h=='layouts'){v='layouts';renderLayouts()}else if(h=='journey')v='journey';else STN=null;
- ['home','station','data','journey','layouts'].forEach(k=>$('#v-'+k).classList.toggle('on',k==v));if(v=='journey')renderJourney();
+ if(m&&ST[m[1]]&&CN[m[1]]){v='station';if(STN!=m[1])SELX=null;STN=m[1];TAB=TABS.some(t=>t[0]==m[2])?m[2]:'live'}else if(h=='data')v='data';else if(h=='layouts'){v='layouts';renderLayouts()}else if(h=='ptnr'){v='ptnr';renderPtnr()}else if(h=='journey')v='journey';else STN=null;
+ ['home','station','data','journey','layouts','ptnr'].forEach(k=>$('#v-'+k).classList.toggle('on',k==v));if(v=='journey')renderJourney();
  if(v=='station')renderStation();else markNav();drawDay();scrollTo(0,0)}
 
 // ---- Station layouts (data only; see data/layouts/ and tools/build_layouts.py)
@@ -689,7 +704,41 @@ const REAL='data/movements_2026-12-04.csv';
 function loadReal(){return fetch(REAL).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{$('#csv').value=t;load(t,'real');$('#msg').textContent=`Loaded ${TR.length} train runs from the 04 Dec registers.`;return 1})}
 $('#real').addEventListener('click',()=>loadReal().catch(()=>{$('#msg').textContent='The 04 Dec file could not be read here. Open the site from GitHub Pages.'}));
 $('#csv').value=sample();load($('#csv').value,'sample');route();requestAnimationFrame(loop);
-loadReal().catch(()=>{});loadNames();loadLayouts();
+
+// ---- PTNR register view (data: data/ptnr_register_2026-12-05.csv, data/ptnr_work_items_2026-12-05.csv; see tools/build_ptnr_register.py)
+var PR=null,PW=null;
+function parseCsv(t){const r=[];let f='',row=[],q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else q=false}else f+=c}else if(c=='"')q=true;else if(c==','){row.push(f);f=''}else if(c=='\n'){row.push(f);r.push(row);row=[];f=''}else if(c!='\r')f+=c}if(f||row.length){row.push(f);r.push(row)}const h=r.shift();return r.filter(x=>x.length>1).map(x=>Object.fromEntries(h.map((k,i)=>[k,x[i]||''])))}
+function loadPtnr(){return Promise.all([fetch('data/ptnr_register_2026-12-05.csv').then(r=>{if(!r.ok)throw 0;return r.text()}),fetch('data/ptnr_work_items_2026-12-05.csv').then(r=>r.ok?r.text():'')]).then(([a,b])=>{PR=parseCsv(a);PW=b?parseCsv(b):[];const days=[...new Set(PR.map(x=>x.date))].sort();$('#pd').innerHTML=days.map(d=>`<option value="${d}">${d}</option>`).join('');renderPtnr()}).catch(()=>{PR=null;$('#pplot').innerHTML='<p class="note">The register file could not be read here. Open the site from GitHub Pages or a local web server.</p>'})}
+const pm=t=>t?(+t.slice(0,2))*60+(+t.slice(3,5)):null,PCOL={'Coaching':'var(--c)','Goods':'var(--g)','Loco/light':'#b79cff','Unknown':'var(--mut)'};
+// register codes -> PTNR stub names (assumption, see note under the check)
+const PIN={Up:{SL:'DEC_SOUTH',NL:'DEC_NORTH',DAL:'BRSQ_UPDAL'},Down:{UNL:'DEE_UP',SL:'DEE_SOUTH',DAL:'DBSI_DNDAL',EMU:'DBSI_DNEMU',Emu:'DBSI_DNEMU'}};
+const POUT={Up:{SL:'DEE_SOUTH',DAL:'DBSI_UPDAL',EMU:'DBSI_UPEMU'},Down:{UNL:'DEC_UP',SL:'DEC_SOUTH',NL:'DEC_NORTH',DAL:'BRSQ_DNDAL'}};
+function pstub(side,sheet,code){const L=window.LAYOUTS&&window.LAYOUTS.PTNR;if(!L)return null;const nm=(side?POUT:PIN)[sheet][code];if(!nm)return null;return [...L.connections.left,...L.connections.right].find(c=>c.stub==nm)||null}
+function pok(x,out){const c=pstub(out,x.sheet,out?x.sent_to:x.came_by);if(!c||!x.line)return null;const v=c.matrix[x.line],need=x.sheet=='Up'?'L-R':'R-L';return{stub:c.stub,ok:v=='both'||v==need,v}}
+function renderPtnr(){if(!PR){if(location.hash=='#ptnr')loadPtnr();return}
+ const day=$('#pd').value||PR[0].date,up=$('#pup').checked,dn=$('#pdn').checked,vo=$('#pvo').checked;
+ const rows=PR.filter(x=>x.date==day&&((x.sheet=='Up'&&up)||(x.sheet=='Down'&&dn))&&(!vo||x.verify));
+ $('#pmsg').textContent=`${rows.length} rows, ${rows.filter(x=>x.verify).length} uncertain`;
+ const W=1000,LM=92,H=26,TOP=26,lines=window.LAYOUTS&&window.LAYOUTS.PTNR?window.LAYOUTS.PTNR.lines:[...Array(12)].map((_,i)=>({id:''+(i+1),platforms:[]}));
+ const X=m=>LM+(W-LM-8)*m/1440;let g=`<svg viewBox="0 0 ${W} ${TOP+lines.length*H+8}" style="width:100%;min-width:760px;display:block" role="img" aria-label="PTNR lines against time of day">`;
+ for(let h=0;h<=24;h+=2)g+=`<line x1="${X(h*60)}" x2="${X(h*60)}" y1="${TOP-4}" y2="${TOP+lines.length*H}" stroke="var(--rule)"/><text x="${X(h*60)}" y="14" fill="var(--mut)" font-size="11" text-anchor="middle">${String(h).padStart(2,'0')}</text>`;
+ lines.forEach((l,i)=>{const y=TOP+i*H;g+=`<rect x="${LM}" y="${y+3}" width="${W-LM-8}" height="${H-6}" fill="var(--pan2)" opacity=".55"/><text x="${LM-8}" y="${y+H/2+4}" fill="var(--ink)" font-size="12" text-anchor="end" font-weight="700">L${esc(l.id)}${l.platforms.length?'<tspan fill="var(--mut)" font-weight="400"> '+l.platforms.map(esc).join('/')+'</tspan>':''}</text>`});
+ const idx={};lines.forEach((l,i)=>idx[l.id]=i);
+ rows.forEach((x,n)=>{const i=idx[x.line];if(i==null)return;let a=pm(x.arrive),d=pm(x.depart);if(d!=null&&x.depart_date&&x.depart_date>x.date)d=1440;if(a==null)a=Math.max(0,d-3);if(d==null)d=Math.min(1440,a+3);if(d<a)d=a+2;if(d-a<3)d=a+3;
+  const y=TOP+i*H+5,col=PCOL[x.type]||'var(--mut)';g+=`<g class="pb" data-n="${PR.indexOf(x)}" tabindex="0" style="cursor:pointer"><rect x="${X(a)}" y="${y}" width="${Math.max(3,X(d)-X(a))}" height="${H-10}" rx="3" fill="${col}" fill-opacity="${x.verify?.35:.85}" stroke="${col}" stroke-width="1.5"${x.verify?' stroke-dasharray="3 2"':''}><title>${esc((x.train||'no no.')+' '+x.description+' | '+x.sheet+' | line '+x.line+' | '+(x.arrive||'start')+' to '+(x.depart||'?'))}</title></rect><text x="${X(a)+2}" y="${y+10}" fill="#04121f" font-size="9" pointer-events="none">${x.sheet=='Up'?'▶':'◀'}${esc(x.train)}</text></g>`});
+ g+='</svg>';
+ $('#pplot').innerHTML=g+`<p class="note" style="margin:6px 0 0">Bar = arrival to departure. Blue coaching, amber goods, violet loco or light engine, grey unknown (types are my guess from the description). ▶ Up, ◀ Down. A train that starts at PTNR has only a departure time, shown as a short bar. Lines 1 to 12 and the platform labels come from <code>data/layouts/PTNR.json</code>.</p>`;
+ $('#pplot').querySelectorAll('.pb').forEach(el=>{const f=()=>{const x=PR[+el.dataset.n];$('#pdet').innerHTML=`<b>${esc(x.train||'(no number read)')}</b> ${esc(x.description)}<br>${esc(x.sheet)} sheet, register page ${esc(x.page)} · line <b>${esc(x.line)}</b>${x.platform?' ('+esc(x.platform)+')':''} · came by ${esc(x.came_by||'-')} · arrive ${esc(x.arrive||'-')} · depart ${esc(x.depart||'-')} · sent to ${esc(x.sent_to||'-')}${x.remark?'<br>Remark: '+esc(x.remark):''}${x.verify?'<br><span style="color:var(--g)">Uncertain reading, please verify against the scan.</span>':''}`};el.addEventListener('click',f);el.addEventListener('keydown',e=>{if(e.key=='Enter')f()})});
+ // per line summary
+ const S=lines.map(l=>{const r=rows.filter(x=>x.line==l.id);const busy=r.reduce((s,x)=>{let a=pm(x.arrive),d=pm(x.depart);if(a==null||d==null||d<a)return s;return s+d-a},0);return`<tr><td style="padding:2px 10px"><b>L${esc(l.id)}</b> ${l.platforms.map(esc).join('/')}</td><td style="padding:2px 10px;text-align:right">${r.length}</td><td style="padding:2px 10px;text-align:right">${r.filter(x=>x.type=='Coaching').length}</td><td style="padding:2px 10px;text-align:right">${r.filter(x=>x.type=='Goods').length}</td><td style="padding:2px 10px;text-align:right">${busy}</td></tr>`}).join('');
+ $('#psum').innerHTML=`<h3>Use of each line</h3><table style="border-collapse:collapse;font-size:14px"><tr><th style="text-align:left;padding:2px 10px">Line</th><th style="padding:2px 10px">Trains</th><th style="padding:2px 10px">Coaching</th><th style="padding:2px 10px">Goods</th><th style="padding:2px 10px">Minutes occupied</th></tr>${S}</table><p class="note" style="margin:8px 0 0">Minutes occupied adds up arrival to departure of rows that have both times. Rows with a missing time are counted as trains but not as minutes.</p>`;
+ // check against connection table
+ const bad=[];let n=0;rows.forEach(x=>{for(const out of[0,1]){const r=pok(x,out);if(r){n++;if(!r.ok)bad.push(`<li>${esc(x.train||x.description)} (${esc(x.sheet)}) ${out?'leaves':'enters'} on line ${esc(x.line)} via ${esc(r.stub)}, table says ${esc(r.v||'no route')}${x.verify?' (uncertain row)':''}</li>`)}}});
+ $('#pchk').innerHTML=`<h3>Check against the PTNR connection tables</h3>${window.LAYOUTS?`<p style="margin:0 0 6px">${n} entries and exits checked, ${bad.length} do not match a ticked route.</p>${bad.length?`<ul class="list">${bad.join('')}</ul>`:''}<p class="note" style="margin:6px 0 0">Assumed code meaning, please confirm: Up sheet SL = DEC SOUTH, NL = DEC NORTH, DAL = BRSQ UPDAL (entering) and DBSI UPDAL/UPEMU or DEE SOUTH (leaving). Down sheet UNL = DEE UP, SL = DEE SOUTH, DAL = DBSI DNDAL, EMU = DBSI DNEMU (entering) and DEC UP/SOUTH/NORTH or BRSQ DNDAL (leaving). A mismatch can also be a misread line number.</p>`:'<span class="note">Layouts not loaded.</span>'}`;
+ $('#pwork').innerHTML=`<h3>Work items and remarks in the register</h3><ul class="list">${(PW||[]).map(w=>`<li><b>${esc(w.item)}</b>${w.from?' '+esc(w.from)+(w.to?' to '+esc(w.to):''):''}: ${esc(w.detail)} <span class="note">(page ${esc(w.register_page)}${w.verify?', unclear':''})</span></li>`).join('')||'<li>None.</li>'}</ul>`;
+ $('#ptab').innerHTML=`<h3>All rows</h3><table style="border-collapse:collapse;font-size:13px"><tr>${['Sheet','Train','Description','Line','Came by','Arrive','Depart','Sent to','Remark','Page'].map(h=>`<th style="text-align:left;padding:2px 8px">${h}</th>`).join('')}</tr>`+rows.map(x=>`<tr style="${x.verify?'opacity:.7':''}">${[x.sheet,x.train,x.description,x.line,x.came_by,x.arrive,x.depart,x.sent_to,x.remark,x.page].map(v=>`<td style="padding:2px 8px;white-space:nowrap">${esc(v)}</td>`).join('')}</tr>`).join('')+'</table>'}
+['pd','pup','pdn','pvo'].forEach(i=>$('#'+i).addEventListener('change',renderPtnr));
+loadReal().catch(()=>{});loadNames();loadLayouts().then(()=>{if(PR)renderPtnr()});loadPtnr();
 
 }
 </script>
