@@ -1,0 +1,771 @@
+{
+ "code": "GZB",
+ "drawn_left_to_right": "L-R = travel from the left neighbours towards the right neighbours; R-L is the reverse.",
+ "neighbours": {
+  "left": [
+   {
+    "station": "SBB",
+    "lines": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "station": "GUH",
+    "lines": [
+     "1UP",
+     "2DN"
+    ]
+   },
+   {
+    "station": "MFH",
+    "lines": [
+     "DN",
+     "UP"
+    ]
+   },
+   {
+    "station": "CYZ",
+    "lines": [
+     "DN",
+     "UP",
+     "3RD"
+    ]
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "CHG-12",
+   "platforms": []
+  },
+  {
+   "id": "CHG-11",
+   "platforms": []
+  },
+  {
+   "id": "PF-1",
+   "platforms": [
+    "PF-1"
+   ]
+  },
+  {
+   "id": "PF-2",
+   "platforms": [
+    "PF-2"
+   ]
+  },
+  {
+   "id": "ML-8",
+   "platforms": []
+  },
+  {
+   "id": "ML-7",
+   "platforms": []
+  },
+  {
+   "id": "PF-3",
+   "platforms": [
+    "PF-3"
+   ]
+  },
+  {
+   "id": "PF-4",
+   "platforms": [
+    "PF-4"
+   ]
+  },
+  {
+   "id": "PF-5",
+   "platforms": [
+    "PF-5"
+   ]
+  },
+  {
+   "id": "PF-6",
+   "platforms": [
+    "PF-6"
+   ]
+  },
+  {
+   "id": "CHG-2",
+   "platforms": []
+  },
+  {
+   "id": "CHG-1",
+   "platforms": []
+  }
+ ],
+ "platforms": [
+  {
+   "id": "PF-1",
+   "lines": [
+    "PF-1"
+   ]
+  },
+  {
+   "id": "PF-2",
+   "lines": [
+    "PF-2"
+   ]
+  },
+  {
+   "id": "PF-3",
+   "lines": [
+    "PF-3"
+   ]
+  },
+  {
+   "id": "PF-4",
+   "lines": [
+    "PF-4"
+   ]
+  },
+  {
+   "id": "PF-5",
+   "lines": [
+    "PF-5"
+   ]
+  },
+  {
+   "id": "PF-6",
+   "lines": [
+    "PF-6"
+   ]
+  }
+ ],
+ "connections": {
+  "left": [
+   {
+    "stub": "SBB_1",
+    "station": "SBB",
+    "line": "1",
+    "direction": "both",
+    "lr": [
+     "CHG-12",
+     "CHG-11",
+     "PF-1",
+     "PF-2",
+     "ML-8",
+     "PF-3",
+     "PF-4",
+     "PF-5",
+     "PF-6",
+     "CHG-2",
+     "CHG-1"
+    ],
+    "rl": [
+     "CHG-12",
+     "CHG-11",
+     "PF-1",
+     "PF-2",
+     "ML-7",
+     "PF-3",
+     "PF-4",
+     "PF-5",
+     "PF-6",
+     "CHG-2",
+     "CHG-1"
+    ],
+    "into_station": [
+     "CHG-12",
+     "CHG-11",
+     "PF-1",
+     "PF-2",
+     "ML-8",
+     "PF-3",
+     "PF-4",
+     "PF-5",
+     "PF-6",
+     "CHG-2",
+     "CHG-1"
+    ],
+    "out_of_station": [
+     "CHG-12",
+     "CHG-11",
+     "PF-1",
+     "PF-2",
+     "ML-7",
+     "PF-3",
+     "PF-4",
+     "PF-5",
+     "PF-6",
+     "CHG-2",
+     "CHG-1"
+    ],
+    "matrix": {
+     "CHG-12": "both",
+     "CHG-11": "both",
+     "PF-1": "both",
+     "PF-2": "both",
+     "ML-8": "L-R",
+     "ML-7": "R-L",
+     "PF-3": "both",
+     "PF-4": "both",
+     "PF-5": "both",
+     "PF-6": "both",
+     "CHG-2": "both",
+     "CHG-1": "both"
+    }
+   },
+   {
+    "stub": "SBB_2",
+    "station": "SBB",
+    "line": "2",
+    "direction": "both",
+    "lr": [
+     "CHG-12",
+     "CHG-11",
+     "PF-1",
+     "PF-2",
+     "ML-8",
+     "PF-3",
+     "PF-4",
+     "PF-5",
+     "PF-6",
+     "CHG-2",
+     "CHG-1"
+    ],
+    "rl": [
+     "CHG-12",
+     "CHG-11",
+     "PF-1",
+     "PF-2",
+     "ML-7",
+     "PF-3",
+     "PF-4",
+     "PF-5",
+     "PF-6",
+     "CHG-2",
+     "CHG-1"
+    ],
+    "into_station": [
+     "CHG-12",
+     "CHG-11",
+     "PF-1",
+     "PF-2",
+     "ML-8",
+     "PF-3",
+     "PF-4",
+     "PF-5",
+     "PF-6",
+     "CHG-2",
+     "CHG-1"
+    ],
+    "out_of_station": [
+     "CHG-12",
+     "CHG-11",
+     "PF-1",
+     "PF-2",
+     "ML-7",
+     "PF-3",
+     "PF-4",
+     "PF-5",
+     "PF-6",
+     "CHG-2",
+     "CHG-1"
+    ],
+    "matrix": {
+     "CHG-12": "both",
+     "CHG-11": "both",
+     "PF-1": "both",
+     "PF-2": "both",
+     "ML-8": "L-R",
+     "ML-7": "R-L",
+     "PF-3": "both",
+     "PF-4": "both",
+     "PF-5": "both",
+     "PF-6": "both",
+     "CHG-2": "both",
+     "CHG-1": "both"
+    }
+   },
+   {
+    "stub": "SBB_3",
+    "station": "SBB",
+    "line": "3",
+    "direction": "both",
+    "lr": [
+     "CHG-12",
+     "CHG-11",
+     "PF-1",
+     "PF-2",
+     "ML-8",
+     "PF-3",
+     "PF-4",
+     "PF-5",
+     "PF-6",
+     "CHG-2",
+     "CHG-1"
+    ],
+    "rl": [
+     "CHG-12",
+     "CHG-11",
+     "PF-1",
+     "PF-2",
+     "ML-7",
+     "PF-3",
+     "PF-4",
+     "PF-5",
+     "PF-6",
+     "CHG-2",
+     "CHG-1"
+    ],
+    "into_station": [
+     "CHG-12",
+     "CHG-11",
+     "PF-1",
+     "PF-2",
+     "ML-8",
+     "PF-3",
+     "PF-4",
+     "PF-5",
+     "PF-6",
+     "CHG-2",
+     "CHG-1"
+    ],
+    "out_of_station": [
+     "CHG-12",
+     "CHG-11",
+     "PF-1",
+     "PF-2",
+     "ML-7",
+     "PF-3",
+     "PF-4",
+     "PF-5",
+     "PF-6",
+     "CHG-2",
+     "CHG-1"
+    ],
+    "matrix": {
+     "CHG-12": "both",
+     "CHG-11": "both",
+     "PF-1": "both",
+     "PF-2": "both",
+     "ML-8": "L-R",
+     "ML-7": "R-L",
+     "PF-3": "both",
+     "PF-4": "both",
+     "PF-5": "both",
+     "PF-6": "both",
+     "CHG-2": "both",
+     "CHG-1": "both"
+    }
+   },
+   {
+    "stub": "SBB_4",
+    "station": "SBB",
+    "line": "4",
+    "direction": "both",
+    "lr": [
+     "CHG-12",
+     "CHG-11",
+     "PF-1",
+     "PF-2",
+     "ML-8",
+     "PF-3",
+     "PF-4",
+     "PF-5",
+     "PF-6",
+     "CHG-2",
+     "CHG-1"
+    ],
+    "rl": [
+     "CHG-12",
+     "CHG-11",
+     "PF-1",
+     "PF-2",
+     "ML-7",
+     "PF-3",
+     "PF-4",
+     "PF-5",
+     "PF-6",
+     "CHG-2",
+     "CHG-1"
+    ],
+    "into_station": [
+     "CHG-12",
+     "CHG-11",
+     "PF-1",
+     "PF-2",
+     "ML-8",
+     "PF-3",
+     "PF-4",
+     "PF-5",
+     "PF-6",
+     "CHG-2",
+     "CHG-1"
+    ],
+    "out_of_station": [
+     "CHG-12",
+     "CHG-11",
+     "PF-1",
+     "PF-2",
+     "ML-7",
+     "PF-3",
+     "PF-4",
+     "PF-5",
+     "PF-6",
+     "CHG-2",
+     "CHG-1"
+    ],
+    "matrix": {
+     "CHG-12": "both",
+     "CHG-11": "both",
+     "PF-1": "both",
+     "PF-2": "both",
+     "ML-8": "L-R",
+     "ML-7": "R-L",
+     "PF-3": "both",
+     "PF-4": "both",
+     "PF-5": "both",
+     "PF-6": "both",
+     "CHG-2": "both",
+     "CHG-1": "both"
+    }
+   }
+  ],
+  "right": [
+   {
+    "stub": "GUH_1UP",
+    "station": "GUH",
+    "line": "1UP",
+    "direction": "L-R only",
+    "lr": [
+     "CHG-12",
+     "CHG-11",
+     "PF-1",
+     "PF-2",
+     "ML-8",
+     "PF-3",
+     "PF-4",
+     "PF-5",
+     "CHG-2",
+     "CHG-1"
+    ],
+    "rl": [],
+    "into_station": [],
+    "out_of_station": [
+     "CHG-12",
+     "CHG-11",
+     "PF-1",
+     "PF-2",
+     "ML-8",
+     "PF-3",
+     "PF-4",
+     "PF-5",
+     "CHG-2",
+     "CHG-1"
+    ],
+    "matrix": {
+     "CHG-12": "L-R",
+     "CHG-11": "L-R",
+     "PF-1": "L-R",
+     "PF-2": "L-R",
+     "ML-8": "L-R",
+     "ML-7": null,
+     "PF-3": "L-R",
+     "PF-4": "L-R",
+     "PF-5": "L-R",
+     "PF-6": null,
+     "CHG-2": "L-R",
+     "CHG-1": "L-R"
+    }
+   },
+   {
+    "stub": "GUH_2DN",
+    "station": "GUH",
+    "line": "2DN",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "CHG-12",
+     "CHG-11",
+     "PF-1",
+     "PF-2",
+     "ML-7",
+     "PF-3",
+     "PF-4",
+     "PF-5",
+     "CHG-2",
+     "CHG-1"
+    ],
+    "into_station": [
+     "CHG-12",
+     "CHG-11",
+     "PF-1",
+     "PF-2",
+     "ML-7",
+     "PF-3",
+     "PF-4",
+     "PF-5",
+     "CHG-2",
+     "CHG-1"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "CHG-12": "R-L",
+     "CHG-11": "R-L",
+     "PF-1": "R-L",
+     "PF-2": "R-L",
+     "ML-8": null,
+     "ML-7": "R-L",
+     "PF-3": "R-L",
+     "PF-4": "R-L",
+     "PF-5": "R-L",
+     "PF-6": null,
+     "CHG-2": "R-L",
+     "CHG-1": "R-L"
+    }
+   },
+   {
+    "stub": "MFH_DN",
+    "station": "MFH",
+    "line": "DN",
+    "direction": "L-R only",
+    "lr": [
+     "CHG-12",
+     "CHG-11",
+     "PF-1",
+     "PF-2",
+     "ML-8",
+     "PF-3",
+     "PF-4",
+     "PF-5",
+     "CHG-2",
+     "CHG-1"
+    ],
+    "rl": [],
+    "into_station": [],
+    "out_of_station": [
+     "CHG-12",
+     "CHG-11",
+     "PF-1",
+     "PF-2",
+     "ML-8",
+     "PF-3",
+     "PF-4",
+     "PF-5",
+     "CHG-2",
+     "CHG-1"
+    ],
+    "matrix": {
+     "CHG-12": "L-R",
+     "CHG-11": "L-R",
+     "PF-1": "L-R",
+     "PF-2": "L-R",
+     "ML-8": "L-R",
+     "ML-7": null,
+     "PF-3": "L-R",
+     "PF-4": "L-R",
+     "PF-5": "L-R",
+     "PF-6": null,
+     "CHG-2": "L-R",
+     "CHG-1": "L-R"
+    }
+   },
+   {
+    "stub": "MFH_UP",
+    "station": "MFH",
+    "line": "UP",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "CHG-12",
+     "CHG-11",
+     "PF-1",
+     "PF-2",
+     "ML-7",
+     "PF-3",
+     "PF-4",
+     "PF-5",
+     "CHG-2",
+     "CHG-1"
+    ],
+    "into_station": [
+     "CHG-12",
+     "CHG-11",
+     "PF-1",
+     "PF-2",
+     "ML-7",
+     "PF-3",
+     "PF-4",
+     "PF-5",
+     "CHG-2",
+     "CHG-1"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "CHG-12": "R-L",
+     "CHG-11": "R-L",
+     "PF-1": "R-L",
+     "PF-2": "R-L",
+     "ML-8": null,
+     "ML-7": "R-L",
+     "PF-3": "R-L",
+     "PF-4": "R-L",
+     "PF-5": "R-L",
+     "PF-6": null,
+     "CHG-2": "R-L",
+     "CHG-1": "R-L"
+    }
+   },
+   {
+    "stub": "CYZ_DN",
+    "station": "CYZ",
+    "line": "DN",
+    "direction": "L-R only",
+    "lr": [
+     "CHG-12",
+     "CHG-11",
+     "PF-1",
+     "PF-2",
+     "ML-8",
+     "PF-3",
+     "PF-4",
+     "PF-5",
+     "PF-6",
+     "CHG-2",
+     "CHG-1"
+    ],
+    "rl": [],
+    "into_station": [],
+    "out_of_station": [
+     "CHG-12",
+     "CHG-11",
+     "PF-1",
+     "PF-2",
+     "ML-8",
+     "PF-3",
+     "PF-4",
+     "PF-5",
+     "PF-6",
+     "CHG-2",
+     "CHG-1"
+    ],
+    "matrix": {
+     "CHG-12": "L-R",
+     "CHG-11": "L-R",
+     "PF-1": "L-R",
+     "PF-2": "L-R",
+     "ML-8": "L-R",
+     "ML-7": null,
+     "PF-3": "L-R",
+     "PF-4": "L-R",
+     "PF-5": "L-R",
+     "PF-6": "L-R",
+     "CHG-2": "L-R",
+     "CHG-1": "L-R"
+    }
+   },
+   {
+    "stub": "CYZ_UP",
+    "station": "CYZ",
+    "line": "UP",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "CHG-12",
+     "CHG-11",
+     "PF-1",
+     "PF-2",
+     "ML-7",
+     "PF-3",
+     "PF-4",
+     "PF-5",
+     "PF-6",
+     "CHG-2",
+     "CHG-1"
+    ],
+    "into_station": [
+     "CHG-12",
+     "CHG-11",
+     "PF-1",
+     "PF-2",
+     "ML-7",
+     "PF-3",
+     "PF-4",
+     "PF-5",
+     "PF-6",
+     "CHG-2",
+     "CHG-1"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "CHG-12": "R-L",
+     "CHG-11": "R-L",
+     "PF-1": "R-L",
+     "PF-2": "R-L",
+     "ML-8": null,
+     "ML-7": "R-L",
+     "PF-3": "R-L",
+     "PF-4": "R-L",
+     "PF-5": "R-L",
+     "PF-6": "R-L",
+     "CHG-2": "R-L",
+     "CHG-1": "R-L"
+    }
+   },
+   {
+    "stub": "CYZ_3RD",
+    "station": "CYZ",
+    "line": "3RD",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "CHG-12",
+     "CHG-11",
+     "PF-1",
+     "PF-2",
+     "PF-3",
+     "PF-4",
+     "PF-5",
+     "PF-6",
+     "ML-7"
+    ],
+    "into_station": [
+     "CHG-12",
+     "CHG-11",
+     "PF-1",
+     "PF-2",
+     "PF-3",
+     "PF-4",
+     "PF-5",
+     "PF-6",
+     "ML-7"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "CHG-12": "R-L",
+     "CHG-11": "R-L",
+     "PF-1": "R-L",
+     "PF-2": "R-L",
+     "ML-8": null,
+     "ML-7": "R-L",
+     "PF-3": "R-L",
+     "PF-4": "R-L",
+     "PF-5": "R-L",
+     "PF-6": "R-L",
+     "CHG-2": null,
+     "CHG-1": null
+    }
+   }
+  ]
+ },
+ "notes": [
+  "Lines are listed top to bottom as drawn. A line named PF-n is the line serving platform n; NTES writes platforms as PF-XX(A/B/C/D).",
+  "ML-8 is L-R only and ML-7 is R-L only. GZB PF-6 has no route to or from GUH and MFH."
+ ],
+ "screenshots": [
+  "img/GZB/01_layout.png",
+  "img/GZB/02_connections.png",
+  "img/GZB/03_connections.png",
+  "img/GZB/04_connections.png",
+  "img/GZB/05_connections.png",
+  "img/GZB/06_connections.png"
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "code": "DSBP",
+ "drawn_left_to_right": "L-R = travel from the left neighbours towards the right neighbours; R-L is the reverse.",
+ "neighbours": {
+  "left": [
+   {
+    "station": "TKJ",
+    "lines": [
+     "DGL",
+     "UGL"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "station": "DSAP",
+    "lines": [
+     "1"
+    ]
+   },
+   {
+    "station": "SBB",
+    "lines": [
+     "1",
+     "2"
+    ]
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "1",
+   "platforms": []
+  },
+  {
+   "id": "2",
+   "platforms": []
+  }
+ ],
+ "platforms": [],
+ "connections": {
+  "left": [
+   {
+    "stub": "TKJ_DGL",
+    "station": "TKJ",
+    "line": "DGL",
+    "direction": "L-R only",
+    "lr": [
+     "1"
+    ],
+    "rl": [],
+    "into_station": [
+     "1"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "1": "L-R",
+     "2": null
+    }
+   },
+   {
+    "stub": "TKJ_UGL",
+    "station": "TKJ",
+    "line": "UGL",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "2"
+    ],
+    "into_station": [],
+    "out_of_station": [
+     "2"
+    ],
+    "matrix": {
+     "1": null,
+     "2": "R-L"
+    }
+   }
+  ],
+  "right": [
+   {
+    "stub": "DSAP_1",
+    "station": "DSAP",
+    "line": "1",
+    "direction": "both",
+    "lr": [
+     "1"
+    ],
+    "rl": [
+     "2"
+    ],
+    "into_station": [
+     "2"
+    ],
+    "out_of_station": [
+     "1"
+    ],
+    "matrix": {
+     "1": "L-R",
+     "2": "R-L"
+    }
+   },
+   {
+    "stub": "SBB_1",
+    "station": "SBB",
+    "line": "1",
+    "direction": "L-R only",
+    "lr": [
+     "1"
+    ],
+    "rl": [],
+    "into_station": [],
+    "out_of_station": [
+     "1"
+    ],
+    "matrix": {
+     "1": "L-R",
+     "2": null
+    }
+   },
+   {
+    "stub": "SBB_2",
+    "station": "SBB",
+    "line": "2",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "2"
+    ],
+    "into_station": [
+     "2"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "1": null,
+     "2": "R-L"
+    }
+   }
+  ]
+ },
+ "notes": [
+  "Line 1 is L-R only and line 2 is R-L only. No platforms drawn.",
+  "Routes: TKJ DGL > DSBP 1 > DSAP 1 or SBB 1. SBB 2 or DSAP 1 > DSBP 2 > TKJ UGL.",
+  "The memory notes record DSBP's right stub as DSAP_1 with line 1 outbound and line 2 inbound; confirm against DSBP/02_connections.png."
+ ],
+ "screenshots": [
+  "img/DSBP/01_layout.png",
+  "img/DSBP/02_connections.png"
+ ]
+}

@@ -1,0 +1,348 @@
+{
+ "about": "Station layouts for the DLI area. Load all.json for everything, or <CODE>.json per station. See tools/build_layouts.py for the conventions.",
+ "stations": [
+  {
+   "code": "GZB",
+   "file": "GZB.json",
+   "lines": 12,
+   "platforms": 6,
+   "left": [
+    "SBB"
+   ],
+   "right": [
+    "GUH",
+    "MFH",
+    "CYZ"
+   ],
+   "uncertain": false,
+   "screenshots": [
+    "img/GZB/01_layout.png",
+    "img/GZB/02_connections.png",
+    "img/GZB/03_connections.png",
+    "img/GZB/04_connections.png",
+    "img/GZB/05_connections.png",
+    "img/GZB/06_connections.png"
+   ]
+  },
+  {
+   "code": "SBB",
+   "file": "SBB.json",
+   "lines": 8,
+   "platforms": 4,
+   "left": [
+    "DSAP",
+    "DSBP",
+    "ANVT"
+   ],
+   "right": [
+    "GZB"
+   ],
+   "uncertain": false,
+   "screenshots": [
+    "img/SBB/01_layout.png",
+    "img/SBB/02_left_connections.png",
+    "img/SBB/03_left_connections.png",
+    "img/SBB/04_left_connections.png",
+    "img/SBB/05_right_connections.png",
+    "img/SBB/06_right_connections.png"
+   ]
+  },
+  {
+   "code": "ANVT",
+   "file": "ANVT.json",
+   "lines": 13,
+   "platforms": 9,
+   "left": [],
+   "right": [
+    "SBB"
+   ],
+   "uncertain": false,
+   "screenshots": [
+    "img/ANVT/01_layout.png",
+    "img/ANVT/02_connections.png"
+   ]
+  },
+  {
+   "code": "DSBP",
+   "file": "DSBP.json",
+   "lines": 2,
+   "platforms": 0,
+   "left": [
+    "TKJ"
+   ],
+   "right": [
+    "DSAP",
+    "SBB"
+   ],
+   "uncertain": false,
+   "screenshots": [
+    "img/DSBP/01_layout.png",
+    "img/DSBP/02_connections.png"
+   ]
+  },
+  {
+   "code": "DSAP",
+   "file": "DSAP.json",
+   "lines": 3,
+   "platforms": 0,
+   "left": [
+    "DSBC",
+    "DSA"
+   ],
+   "right": [
+    "SBB",
+    "DSBP"
+   ],
+   "uncertain": false,
+   "screenshots": [
+    "img/DSAP/01_layout.png",
+    "img/DSAP/02_left_connections.png",
+    "img/DSAP/03_right_connections.png"
+   ]
+  },
+  {
+   "code": "TKJ",
+   "file": "TKJ.json",
+   "lines": 7,
+   "platforms": 7,
+   "left": [
+    "NDLS"
+   ],
+   "right": [
+    "DSBP",
+    "NZM"
+   ],
+   "uncertain": true,
+   "screenshots": [
+    "img/TKJ/01_layout.png",
+    "img/TKJ/02_left_connections.png",
+    "img/TKJ/03_left_connections.png",
+    "img/TKJ/04_right_connections.png",
+    "img/TKJ/05_right_connections.png",
+    "img/TKJ/06_right_connections.png"
+   ]
+  },
+  {
+   "code": "NDLS",
+   "file": "NDLS.json",
+   "lines": 20,
+   "platforms": 16,
+   "left": [
+    "DLI",
+    "SZM",
+    "DKZ",
+    "DEE"
+   ],
+   "right": [
+    "TKJ"
+   ],
+   "uncertain": false,
+   "screenshots": [
+    "img/NDLS/01_layout.png",
+    "img/NDLS/02_layout_lower.png",
+    "img/NDLS/03_left_connections.png",
+    "img/NDLS/04_left_connections.png",
+    "img/NDLS/05_left_connections.png",
+    "img/NDLS/06_left_connections.png",
+    "img/NDLS/07_left_connections.png",
+    "img/NDLS/08_left_connections.png",
+    "img/NDLS/09_left_connections.png",
+    "img/NDLS/10_left_connections.png",
+    "img/NDLS/11_right_connections.png",
+    "img/NDLS/12_right_connections.png",
+    "img/NDLS/13_right_connections.png",
+    "img/NDLS/14_right_connections.png",
+    "img/NDLS/15_right_connections.png"
+   ]
+  },
+  {
+   "code": "DLI",
+   "file": "DLI.json",
+   "lines": 21,
+   "platforms": 16,
+   "left": [
+    "DKZ",
+    "DEE"
+   ],
+   "right": [
+    "SZM",
+    "DSA",
+    "NDLS"
+   ],
+   "uncertain": false,
+   "screenshots": [
+    "img/DLI/01_layout.png",
+    "img/DLI/02_layout_lower.png",
+    "img/DLI/03_left_connections.png",
+    "img/DLI/04_left_connections.png",
+    "img/DLI/05_left_connections.png",
+    "img/DLI/06_left_connections.png",
+    "img/DLI/07_left_connections.png",
+    "img/DLI/08_right_connections.png",
+    "img/DLI/09_right_connections.png",
+    "img/DLI/10_right_connections.png",
+    "img/DLI/11_right_connections.png",
+    "img/DLI/12_right_connections.png"
+   ]
+  },
+  {
+   "code": "DKZ",
+   "file": "DKZ.json",
+   "lines": 6,
+   "platforms": 2,
+   "left": [
+    "DBSI"
+   ],
+   "right": [
+    "DLI",
+    "NDLS"
+   ],
+   "uncertain": true,
+   "screenshots": [
+    "img/DKZ/01_layout.png",
+    "img/DKZ/02_left_connections.png",
+    "img/DKZ/03_right_connections.png",
+    "img/DKZ/04_right_connections.png"
+   ]
+  },
+  {
+   "code": "DBSI",
+   "file": "DBSI.json",
+   "lines": 8,
+   "platforms": 4,
+   "left": [
+    "ANDI",
+    "SSB"
+   ],
+   "right": [
+    "DKZ",
+    "DEE",
+    "PTNR"
+   ],
+   "uncertain": false,
+   "screenshots": [
+    "img/DBSI/01_layout.png",
+    "img/DBSI/02_left_connections.png",
+    "img/DBSI/03_left_connections.png",
+    "img/DBSI/04_right_connections.png",
+    "img/DBSI/05_right_connections.png",
+    "img/DBSI/06_right_connections.png",
+    "img/DBSI/07_right_connections.png"
+   ]
+  },
+  {
+   "code": "DEE",
+   "file": "DEE.json",
+   "lines": 8,
+   "platforms": 5,
+   "left": [
+    "DLI",
+    "NDLS"
+   ],
+   "right": [
+    "DBSI",
+    "PTNR"
+   ],
+   "uncertain": true,
+   "screenshots": [
+    "img/DEE/01_layout.png",
+    "img/DEE/02_left_connections.png",
+    "img/DEE/03_left_connections.png",
+    "img/DEE/04_right_connections.png"
+   ]
+  },
+  {
+   "code": "PTNR",
+   "file": "PTNR.json",
+   "lines": 12,
+   "platforms": 7,
+   "left": [
+    "DEC",
+    "BRSQ"
+   ],
+   "right": [
+    "DBSI",
+    "DEE"
+   ],
+   "uncertain": false,
+   "screenshots": [
+    "img/PTNR/01_layout.png",
+    "img/PTNR/02_left_connections.png",
+    "img/PTNR/03_left_connections.png",
+    "img/PTNR/04_right_connections.png",
+    "img/PTNR/05_right_connections.png",
+    "img/PTNR/06_right_connections.png"
+   ]
+  },
+  {
+   "code": "BRSQ",
+   "file": "BRSQ.json",
+   "lines": 4,
+   "platforms": 2,
+   "left": [
+    "DSJ"
+   ],
+   "right": [
+    "PTNR"
+   ],
+   "uncertain": false,
+   "screenshots": [
+    "img/BRSQ/01_layout.png",
+    "img/BRSQ/02_left_connections.png",
+    "img/BRSQ/03_right_connections.png"
+   ]
+  },
+  {
+   "code": "DSJ",
+   "file": "DSJ.json",
+   "lines": 8,
+   "platforms": 3,
+   "left": [
+    "LPNR"
+   ],
+   "right": [
+    "BRSQ"
+   ],
+   "uncertain": false,
+   "screenshots": [
+    "img/DSJ/01_layout.png",
+    "img/DSJ/02_left_connections.png",
+    "img/DSJ/03_right_connections.png"
+   ]
+  },
+  {
+   "code": "LPNR",
+   "file": "LPNR.json",
+   "lines": 4,
+   "platforms": 4,
+   "left": [
+    "OKA",
+    "NZM"
+   ],
+   "right": [
+    "DSJ"
+   ],
+   "uncertain": false,
+   "screenshots": [
+    "img/LPNR/01_layout.png",
+    "img/LPNR/02_left_connections.png",
+    "img/LPNR/03_right_connections.png"
+   ]
+  },
+  {
+   "code": "NZM",
+   "file": "NZM.json",
+   "lines": 13,
+   "platforms": 8,
+   "left": [
+    "TKJ"
+   ],
+   "right": [
+    "OKA",
+    "LPNR"
+   ],
+   "uncertain": true,
+   "screenshots": null
+  }
+ ]
+}

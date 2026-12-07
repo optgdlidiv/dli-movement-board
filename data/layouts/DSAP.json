@@ -1,0 +1,229 @@
+{
+ "code": "DSAP",
+ "drawn_left_to_right": "L-R = travel from the left neighbours towards the right neighbours; R-L is the reverse.",
+ "neighbours": {
+  "left": [
+   {
+    "station": "DSBC",
+    "lines": [
+     "1"
+    ]
+   },
+   {
+    "station": "DSA",
+    "lines": [
+     "1",
+     "2"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "station": "SBB",
+    "lines": [
+     "1",
+     "2"
+    ]
+   },
+   {
+    "station": "DSBP",
+    "lines": [
+     "1"
+    ]
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "1",
+   "platforms": []
+  },
+  {
+   "id": "2",
+   "platforms": []
+  },
+  {
+   "id": "3",
+   "platforms": []
+  }
+ ],
+ "platforms": [],
+ "connections": {
+  "left": [
+   {
+    "stub": "DSBC_1",
+    "station": "DSBC",
+    "line": "1",
+    "direction": "both",
+    "lr": [
+     "1",
+     "2"
+    ],
+    "rl": [
+     "1",
+     "2"
+    ],
+    "into_station": [
+     "1",
+     "2"
+    ],
+    "out_of_station": [
+     "1",
+     "2"
+    ],
+    "matrix": {
+     "1": "both",
+     "2": "both",
+     "3": null
+    }
+   },
+   {
+    "stub": "DSA_1",
+    "station": "DSA",
+    "line": "1",
+    "direction": "both",
+    "lr": [
+     "1",
+     "2"
+    ],
+    "rl": [
+     "1"
+    ],
+    "into_station": [
+     "1",
+     "2"
+    ],
+    "out_of_station": [
+     "1"
+    ],
+    "matrix": {
+     "1": "both",
+     "2": "L-R",
+     "3": null
+    }
+   },
+   {
+    "stub": "DSA_2",
+    "station": "DSA",
+    "line": "2",
+    "direction": "both",
+    "lr": [
+     "1",
+     "2",
+     "3"
+    ],
+    "rl": [
+     "1",
+     "2",
+     "3"
+    ],
+    "into_station": [
+     "1",
+     "2",
+     "3"
+    ],
+    "out_of_station": [
+     "1",
+     "2",
+     "3"
+    ],
+    "matrix": {
+     "1": "both",
+     "2": "both",
+     "3": "both"
+    }
+   }
+  ],
+  "right": [
+   {
+    "stub": "SBB_1",
+    "station": "SBB",
+    "line": "1",
+    "direction": "both",
+    "lr": [
+     "1",
+     "2"
+    ],
+    "rl": [
+     "1",
+     "2"
+    ],
+    "into_station": [
+     "1",
+     "2"
+    ],
+    "out_of_station": [
+     "1",
+     "2"
+    ],
+    "matrix": {
+     "1": "both",
+     "2": "both",
+     "3": null
+    }
+   },
+   {
+    "stub": "SBB_2",
+    "station": "SBB",
+    "line": "2",
+    "direction": "both",
+    "lr": [
+     "2",
+     "3"
+    ],
+    "rl": [
+     "2",
+     "3"
+    ],
+    "into_station": [
+     "2",
+     "3"
+    ],
+    "out_of_station": [
+     "2",
+     "3"
+    ],
+    "matrix": {
+     "1": null,
+     "2": "both",
+     "3": "both"
+    }
+   },
+   {
+    "stub": "DSBP_1",
+    "station": "DSBP",
+    "line": "1",
+    "direction": "both",
+    "lr": [
+     "2",
+     "3"
+    ],
+    "rl": [
+     "2",
+     "3"
+    ],
+    "into_station": [
+     "2",
+     "3"
+    ],
+    "out_of_station": [
+     "2",
+     "3"
+    ],
+    "matrix": {
+     "1": null,
+     "2": "both",
+     "3": "both"
+    }
+   }
+  ]
+ },
+ "notes": [
+  "3 lines, all two-way, no platforms drawn."
+ ],
+ "screenshots": [
+  "img/DSAP/01_layout.png",
+  "img/DSAP/02_left_connections.png",
+  "img/DSAP/03_right_connections.png"
+ ]
+}

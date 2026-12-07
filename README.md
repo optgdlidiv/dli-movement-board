@@ -27,6 +27,15 @@ The board works one station at a time. Open a station from the home screen or th
 | depart | 06:30 | HH:MM, empty at the last station |
 | came_by | 2 | section line used to arrive (e.g. DGL, 5TH, 1UP) |
 
+## Station layouts
+`data/layouts/` holds the layout of all 16 stations (GZB, SBB, ANVT, DSBP, DSAP, TKJ, NDLS, DLI, DKZ, DBSI, DEE, PTNR, BRSQ, DSJ, LPNR, NZM): lines, platforms and which line each sits on, neighbours on each side, and the full connection matrix.
+- `index.json` lists the stations. `all.json` has everything in one file. `<CODE>.json` is one station.
+- `img/<CODE>/` has the layout and connection-table screenshots (NZM has none yet).
+- Per stub (for example `SBB_1`): `lr` and `rl` list the station lines usable for L-R and R-L travel. `into_station` and `out_of_station` give the same thing by side, and `matrix` gives it per line.
+- A `notes` list on each station carries uncertain readings (marked UNCERTAIN or SOURCE).
+- `tools/build_layouts.py` is the source the JSON is built from. Edit it and run `python3 tools/build_layouts.py`; it also cross-checks neighbouring stations.
+- The dashboard shows the data on the `#layouts` page (a link on the home screen).
+
 ## Hosting
 Plain static site (`index.html`), ready for GitHub Pages: Settings > Pages > Deploy from branch `main`, folder `/`.
 

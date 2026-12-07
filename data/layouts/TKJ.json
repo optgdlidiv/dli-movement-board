@@ -1,0 +1,603 @@
+{
+ "code": "TKJ",
+ "drawn_left_to_right": "L-R = travel from the left neighbours towards the right neighbours; R-L is the reverse.",
+ "neighbours": {
+  "left": [
+   {
+    "station": "NDLS",
+    "lines": [
+     "6THLINE",
+     "UPGAL",
+     "DNGAL",
+     "EASTLINE",
+     "WESTLINE",
+     "5THLINE"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "station": "DSBP",
+    "lines": [
+     "DGL",
+     "UGL"
+    ]
+   },
+   {
+    "station": "NZM",
+    "lines": [
+     "3RDLINE",
+     "EASTLINE",
+     "WESTLINE",
+     "EMULINE",
+     "DNGAL",
+     "UPGAL"
+    ]
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "7",
+   "platforms": [
+    "PF-7"
+   ]
+  },
+  {
+   "id": "6",
+   "platforms": [
+    "PF-6"
+   ]
+  },
+  {
+   "id": "4",
+   "platforms": [
+    "PF-5"
+   ]
+  },
+  {
+   "id": "3",
+   "platforms": [
+    "PF-4"
+   ]
+  },
+  {
+   "id": "2",
+   "platforms": [
+    "PF-3"
+   ]
+  },
+  {
+   "id": "1",
+   "platforms": [
+    "PF-2"
+   ]
+  },
+  {
+   "id": "5",
+   "platforms": [
+    "PF-1"
+   ]
+  }
+ ],
+ "platforms": [
+  {
+   "id": "PF-7",
+   "lines": [
+    "7"
+   ]
+  },
+  {
+   "id": "PF-6",
+   "lines": [
+    "6"
+   ]
+  },
+  {
+   "id": "PF-5",
+   "lines": [
+    "4"
+   ]
+  },
+  {
+   "id": "PF-4",
+   "lines": [
+    "3"
+   ]
+  },
+  {
+   "id": "PF-3",
+   "lines": [
+    "2"
+   ]
+  },
+  {
+   "id": "PF-2",
+   "lines": [
+    "1"
+   ]
+  },
+  {
+   "id": "PF-1",
+   "lines": [
+    "5"
+   ]
+  }
+ ],
+ "connections": {
+  "left": [
+   {
+    "stub": "NDLS_6THLINE",
+    "station": "NDLS",
+    "line": "6THLINE",
+    "direction": "both",
+    "lr": [
+     "7",
+     "6"
+    ],
+    "rl": [
+     "7",
+     "6"
+    ],
+    "into_station": [
+     "7",
+     "6"
+    ],
+    "out_of_station": [
+     "7",
+     "6"
+    ],
+    "matrix": {
+     "7": "both",
+     "6": "both",
+     "4": null,
+     "3": null,
+     "2": null,
+     "1": null,
+     "5": null
+    }
+   },
+   {
+    "stub": "NDLS_UPGAL",
+    "station": "NDLS",
+    "line": "UPGAL",
+    "direction": "L-R only",
+    "lr": [
+     "4"
+    ],
+    "rl": [],
+    "into_station": [
+     "4"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "7": null,
+     "6": null,
+     "4": "L-R",
+     "3": null,
+     "2": null,
+     "1": null,
+     "5": null
+    }
+   },
+   {
+    "stub": "NDLS_DNGAL",
+    "station": "NDLS",
+    "line": "DNGAL",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "3"
+    ],
+    "into_station": [],
+    "out_of_station": [
+     "3"
+    ],
+    "matrix": {
+     "7": null,
+     "6": null,
+     "4": null,
+     "3": "R-L",
+     "2": null,
+     "1": null,
+     "5": null
+    }
+   },
+   {
+    "stub": "NDLS_EASTLINE",
+    "station": "NDLS",
+    "line": "EASTLINE",
+    "direction": "both",
+    "lr": [
+     "2"
+    ],
+    "rl": [
+     "2"
+    ],
+    "into_station": [
+     "2"
+    ],
+    "out_of_station": [
+     "2"
+    ],
+    "matrix": {
+     "7": null,
+     "6": null,
+     "4": null,
+     "3": null,
+     "2": "both",
+     "1": null,
+     "5": null
+    }
+   },
+   {
+    "stub": "NDLS_WESTLINE",
+    "station": "NDLS",
+    "line": "WESTLINE",
+    "direction": "both",
+    "lr": [
+     "1"
+    ],
+    "rl": [
+     "1"
+    ],
+    "into_station": [
+     "1"
+    ],
+    "out_of_station": [
+     "1"
+    ],
+    "matrix": {
+     "7": null,
+     "6": null,
+     "4": null,
+     "3": null,
+     "2": null,
+     "1": "both",
+     "5": null
+    }
+   },
+   {
+    "stub": "NDLS_5THLINE",
+    "station": "NDLS",
+    "line": "5THLINE",
+    "direction": "both",
+    "lr": [
+     "5"
+    ],
+    "rl": [
+     "5"
+    ],
+    "into_station": [
+     "5"
+    ],
+    "out_of_station": [
+     "5"
+    ],
+    "matrix": {
+     "7": null,
+     "6": null,
+     "4": null,
+     "3": null,
+     "2": null,
+     "1": null,
+     "5": "both"
+    }
+   }
+  ],
+  "right": [
+   {
+    "stub": "DSBP_DGL",
+    "station": "DSBP",
+    "line": "DGL",
+    "direction": "L-R only",
+    "lr": [
+     "7",
+     "6",
+     "4",
+     "2",
+     "1",
+     "5"
+    ],
+    "rl": [],
+    "into_station": [],
+    "out_of_station": [
+     "7",
+     "6",
+     "4",
+     "2",
+     "1",
+     "5"
+    ],
+    "matrix": {
+     "7": "L-R",
+     "6": "L-R",
+     "4": "L-R",
+     "3": null,
+     "2": "L-R",
+     "1": "L-R",
+     "5": "L-R"
+    }
+   },
+   {
+    "stub": "DSBP_UGL",
+    "station": "DSBP",
+    "line": "UGL",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "7",
+     "6",
+     "3",
+     "2",
+     "1",
+     "5"
+    ],
+    "into_station": [
+     "7",
+     "6",
+     "3",
+     "2",
+     "1",
+     "5"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "7": "R-L",
+     "6": "R-L",
+     "4": null,
+     "3": "R-L",
+     "2": "R-L",
+     "1": "R-L",
+     "5": "R-L"
+    }
+   },
+   {
+    "stub": "NZM_3RDLINE",
+    "station": "NZM",
+    "line": "3RDLINE",
+    "direction": "both",
+    "lr": [
+     "7",
+     "6",
+     "4",
+     "2",
+     "1",
+     "5"
+    ],
+    "rl": [
+     "7",
+     "6",
+     "3",
+     "2",
+     "1",
+     "5"
+    ],
+    "into_station": [
+     "7",
+     "6",
+     "3",
+     "2",
+     "1",
+     "5"
+    ],
+    "out_of_station": [
+     "7",
+     "6",
+     "4",
+     "2",
+     "1",
+     "5"
+    ],
+    "matrix": {
+     "7": "both",
+     "6": "both",
+     "4": "L-R",
+     "3": "R-L",
+     "2": "both",
+     "1": "both",
+     "5": "both"
+    }
+   },
+   {
+    "stub": "NZM_EASTLINE",
+    "station": "NZM",
+    "line": "EASTLINE",
+    "direction": "both",
+    "lr": [
+     "7",
+     "6",
+     "4",
+     "2",
+     "1",
+     "5"
+    ],
+    "rl": [
+     "7",
+     "6",
+     "3",
+     "2",
+     "1",
+     "5"
+    ],
+    "into_station": [
+     "7",
+     "6",
+     "3",
+     "2",
+     "1",
+     "5"
+    ],
+    "out_of_station": [
+     "7",
+     "6",
+     "4",
+     "2",
+     "1",
+     "5"
+    ],
+    "matrix": {
+     "7": "both",
+     "6": "both",
+     "4": "L-R",
+     "3": "R-L",
+     "2": "both",
+     "1": "both",
+     "5": "both"
+    }
+   },
+   {
+    "stub": "NZM_WESTLINE",
+    "station": "NZM",
+    "line": "WESTLINE",
+    "direction": "both",
+    "lr": [
+     "7",
+     "6",
+     "4",
+     "2",
+     "1",
+     "5"
+    ],
+    "rl": [
+     "7",
+     "6",
+     "3",
+     "2",
+     "1",
+     "5"
+    ],
+    "into_station": [
+     "7",
+     "6",
+     "3",
+     "2",
+     "1",
+     "5"
+    ],
+    "out_of_station": [
+     "7",
+     "6",
+     "4",
+     "2",
+     "1",
+     "5"
+    ],
+    "matrix": {
+     "7": "both",
+     "6": "both",
+     "4": "L-R",
+     "3": "R-L",
+     "2": "both",
+     "1": "both",
+     "5": "both"
+    }
+   },
+   {
+    "stub": "NZM_EMULINE",
+    "station": "NZM",
+    "line": "EMULINE",
+    "direction": "both",
+    "lr": [
+     "7",
+     "6",
+     "4",
+     "2",
+     "1",
+     "5"
+    ],
+    "rl": [
+     "7",
+     "6",
+     "3",
+     "2",
+     "1",
+     "5"
+    ],
+    "into_station": [
+     "7",
+     "6",
+     "3",
+     "2",
+     "1",
+     "5"
+    ],
+    "out_of_station": [
+     "7",
+     "6",
+     "4",
+     "2",
+     "1",
+     "5"
+    ],
+    "matrix": {
+     "7": "both",
+     "6": "both",
+     "4": "L-R",
+     "3": "R-L",
+     "2": "both",
+     "1": "both",
+     "5": "both"
+    }
+   },
+   {
+    "stub": "NZM_DNGAL",
+    "station": "NZM",
+    "line": "DNGAL",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "7"
+    ],
+    "into_station": [
+     "7"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "7": "R-L",
+     "6": null,
+     "4": null,
+     "3": null,
+     "2": null,
+     "1": null,
+     "5": null
+    }
+   },
+   {
+    "stub": "NZM_UPGAL",
+    "station": "NZM",
+    "line": "UPGAL",
+    "direction": "L-R only",
+    "lr": [
+     "3"
+    ],
+    "rl": [],
+    "into_station": [],
+    "out_of_station": [
+     "3"
+    ],
+    "matrix": {
+     "7": null,
+     "6": null,
+     "4": null,
+     "3": "L-R",
+     "2": null,
+     "1": null,
+     "5": null
+    }
+   }
+  ]
+ },
+ "notes": [
+  "Line 4 is L-R only and line 3 is R-L only on both sides.",
+  "UNCERTAIN: NZM_UPGAL is L-R only from line 3 in the table. That breaks the line-3 R-L-only rule. The user was asked to confirm; unanswered."
+ ],
+ "screenshots": [
+  "img/TKJ/01_layout.png",
+  "img/TKJ/02_left_connections.png",
+  "img/TKJ/03_left_connections.png",
+  "img/TKJ/04_right_connections.png",
+  "img/TKJ/05_right_connections.png",
+  "img/TKJ/06_right_connections.png"
+ ]
+}

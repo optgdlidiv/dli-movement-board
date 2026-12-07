@@ -1,0 +1,230 @@
+{
+ "code": "LPNR",
+ "drawn_left_to_right": "L-R = travel from the left neighbours towards the right neighbours; R-L is the reverse.",
+ "neighbours": {
+  "left": [
+   {
+    "station": "OKA",
+    "lines": [
+     "UPDAL",
+     "DNDAL"
+    ]
+   },
+   {
+    "station": "NZM",
+    "lines": [
+     "UPDAL",
+     "DNDAL"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "station": "DSJ",
+    "lines": [
+     "1",
+     "2"
+    ]
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "1",
+   "platforms": [
+    "PF-1"
+   ]
+  },
+  {
+   "id": "2",
+   "platforms": [
+    "PF-2",
+    "PF-3"
+   ]
+  },
+  {
+   "id": "3",
+   "platforms": [
+    "PF-2",
+    "PF-3"
+   ]
+  },
+  {
+   "id": "4",
+   "platforms": [
+    "PF-4"
+   ]
+  }
+ ],
+ "platforms": [
+  {
+   "id": "PF-1",
+   "lines": [
+    "1"
+   ]
+  },
+  {
+   "id": "PF-2",
+   "lines": [
+    "2",
+    "3"
+   ],
+   "note": "One platform between lines 2 and 3 (reading of drawing). PF-2 left half.",
+   "half": "left"
+  },
+  {
+   "id": "PF-3",
+   "lines": [
+    "2",
+    "3"
+   ],
+   "note": "Right half.",
+   "half": "right"
+  },
+  {
+   "id": "PF-4",
+   "lines": [
+    "4"
+   ],
+   "note": "Beside line 4 (reading of drawing)."
+  }
+ ],
+ "connections": {
+  "left": [
+   {
+    "stub": "OKA_UPDAL",
+    "station": "OKA",
+    "line": "UPDAL",
+    "direction": "L-R only",
+    "lr": [
+     "1"
+    ],
+    "rl": [],
+    "into_station": [
+     "1"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "1": "L-R",
+     "2": null,
+     "3": null,
+     "4": null
+    }
+   },
+   {
+    "stub": "OKA_DNDAL",
+    "station": "OKA",
+    "line": "DNDAL",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "2"
+    ],
+    "into_station": [],
+    "out_of_station": [
+     "2"
+    ],
+    "matrix": {
+     "1": null,
+     "2": "R-L",
+     "3": null,
+     "4": null
+    }
+   },
+   {
+    "stub": "NZM_UPDAL",
+    "station": "NZM",
+    "line": "UPDAL",
+    "direction": "L-R only",
+    "lr": [
+     "3"
+    ],
+    "rl": [],
+    "into_station": [
+     "3"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "1": null,
+     "2": null,
+     "3": "L-R",
+     "4": null
+    }
+   },
+   {
+    "stub": "NZM_DNDAL",
+    "station": "NZM",
+    "line": "DNDAL",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "4"
+    ],
+    "into_station": [],
+    "out_of_station": [
+     "4"
+    ],
+    "matrix": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": "R-L"
+    }
+   }
+  ],
+  "right": [
+   {
+    "stub": "DSJ_1",
+    "station": "DSJ",
+    "line": "1",
+    "direction": "L-R only",
+    "lr": [
+     "1",
+     "3"
+    ],
+    "rl": [],
+    "into_station": [],
+    "out_of_station": [
+     "1",
+     "3"
+    ],
+    "matrix": {
+     "1": "L-R",
+     "2": null,
+     "3": "L-R",
+     "4": null
+    }
+   },
+   {
+    "stub": "DSJ_2",
+    "station": "DSJ",
+    "line": "2",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "2",
+     "4"
+    ],
+    "into_station": [
+     "2",
+     "4"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "1": null,
+     "2": "R-L",
+     "3": null,
+     "4": "R-L"
+    }
+   }
+  ]
+ },
+ "notes": [
+  "Every line is one-way: lines 1 and 3 go L-R, lines 2 and 4 go R-L. OKA takes lines 1 and 2, NZM takes lines 3 and 4."
+ ],
+ "screenshots": [
+  "img/LPNR/01_layout.png",
+  "img/LPNR/02_left_connections.png",
+  "img/LPNR/03_right_connections.png"
+ ]
+}
