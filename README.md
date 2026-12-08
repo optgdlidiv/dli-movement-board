@@ -36,6 +36,9 @@ The board works one station at a time. Open a station from the home screen or th
 - `tools/build_layouts.py` is the source the JSON is built from. Edit it and run `python3 tools/build_layouts.py`; it also cross-checks neighbouring stations.
 - The dashboard shows the data on the `#layouts` page (a link on the home screen).
 
+## Network map
+The `#map` page ("Network map" in the top bar) is a bird's-eye schematic of all stations, drawn from `data/layouts/all.json`. Node positions are fixed in `MAPPOS` in `index.html` (edit there to move a node). Links come from each station's neighbours; thickness and brightness show how many lines connect. Click a node to open the station. Dimmed dashed nodes are neighbours with no layout yet (GUH, MFH, CYZ, DSBC, ANDI, SSB, TKD, PM). Movement overlays are not built yet.
+
 ## Hosting
 Plain static site (`index.html`), ready for GitHub Pages: Settings > Pages > Deploy from branch `main`, folder `/`.
 
