@@ -704,7 +704,7 @@ function route(){const h=location.hash.slice(1),m=h.match(/^stn-([A-Z]+)(?:-([a-
  if(v=='station')renderStation();else markNav();drawDay();scrollTo(0,0)}
 
 // ---- Network map (fixed schematic positions; links and line counts come from data/layouts/all.json)
-const MAPPOS={NDLS:[640,400],TKJ:[800,420],NZM:[900,540],OKA:[1010,640],TKD:[1130,720],LPNR:[760,700],DSJ:[610,730],BRSQ:[450,690],PTNR:[330,560],DEC:[190,650],PM:[90,735],DBSI:[330,400],SSB:[190,280],ANDI:[320,160],DEE:[520,470],DKZ:[450,350],DLI:[540,260],SZM:[470,170],DSA:[680,230],DSBC:[740,130],DSAP:[800,250],DSBP:[890,330],SBB:[1010,310],ANVT:[1010,200],GZB:[1150,290],GUH:[1290,200],MFH:[1290,290],CYZ:[1290,380]};
+const MAPPOS={NDLS:[640,400],TKJ:[800,420],NZM:[900,540],OKA:[1010,640],TKD:[1130,720],LPNR:[760,700],DSJ:[610,730],BRSQ:[450,690],PTNR:[330,560],DEC:[190,650],PM:[90,735],DBSI:[330,400],SSB:[190,280],ANDI:[320,160],DEE:[520,470],DKZ:[450,350],DLI:[540,260],SZM:[470,170],DSA:[680,230],DSBC:[740,130],DSAP:[800,250],DSBP:[890,330],SBB:[1010,310],ANVT:[1010,420],GZB:[1150,290],GUH:[1290,200],MFH:[1290,290],CYZ:[1290,380]};
 function renderMap(){const b=$('#mapbox');if(!LAYOUTS){b.innerHTML='<p class="note">Loading layouts… (needs the site served from GitHub Pages or a local web server)</p>';return}
  const E={};for(const k in LAYOUTS)for(const sd of ['left','right'])for(const n of LAYOUTS[k].neighbours[sd]){const key=[k,n.station].sort().join('-');E[key]=Math.max(E[key]||0,n.lines.length)}
  const have=k=>!!LAYOUTS[k],mx=Math.max(...Object.values(E));let g='';
