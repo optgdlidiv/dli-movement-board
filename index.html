@@ -430,8 +430,8 @@ let T=380,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches,STN=nu
 const hms=m=>hm(m);
 const where=(t,m)=>{const S=t.S;for(let i=0;i<S.length;i++){const s=S[i];if(m>=s.oa&&m<=s.od)return{at:s.s,s}}return null};
 let DS='sample';
-function load(txt,ds){const p=parse(txt);TR=p.trains;BAD=p.bad;DS=ds||DS;TR.forEach(t=>t.S.forEach(s=>s.x=0));analyse();
- $('#src').textContent=DS=='real'?'DLI and NDLS registers for 04.12.2026 (NDLS covers 00:00 to about 16:00). Other stations have no register yet.':DS=='own'?'Rows you pasted.':'Sample data, made up to show how the screens work.';
+function load(txt,ds){const p=parse(txt);TR=p.trains;if(ds=='real'||(ds==null&&DS=='real'))addPtnr();BAD=p.bad;DS=ds||DS;TR.forEach(t=>t.S.forEach(s=>s.x=0));analyse();
+ $('#src').textContent=DS=='real'?'DLI and NDLS registers for 04.12.2026 (NDLS covers 00:00 to about 16:00) and the PTNR register for 05.12.2026. Other stations have no register yet.':DS=='own'?'Rows you pasted.':'Sample data, made up to show how the screens work.';
  $('#tagl').textContent=DS=='real'?'04 Dec 2026':DS=='own'?'Your data':'Sample';
  renderHome();if(STN)renderStation();fillJList();if(location.hash=='#journey')renderJourney();drawDay();tick(true)}
 
@@ -724,12 +724,21 @@ $('#csv').value=sample();load($('#csv').value,'sample');route();requestAnimation
 // ---- PTNR register view (data: data/ptnr_register_2026-12-05.csv, data/ptnr_work_items_2026-12-05.csv; see tools/build_ptnr_register.py)
 var PR=null,PW=null;
 function parseCsv(t){const r=[];let f='',row=[],q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else q=false}else f+=c}else if(c=='"')q=true;else if(c==','){row.push(f);f=''}else if(c=='\n'){row.push(f);r.push(row);row=[];f=''}else if(c!='\r')f+=c}if(f||row.length){row.push(f);r.push(row)}const h=r.shift();return r.filter(x=>x.length>1).map(x=>Object.fromEntries(h.map((k,i)=>[k,x[i]||''])))}
-function loadPtnr(){return Promise.all([fetch('data/ptnr_register_2026-12-05.csv').then(r=>{if(!r.ok)throw 0;return r.text()}),fetch('data/ptnr_work_items_2026-12-05.csv').then(r=>r.ok?r.text():'')]).then(([a,b])=>{PR=parseCsv(a);PW=b?parseCsv(b):[];const days=[...new Set(PR.map(x=>x.date))].sort();$('#pd').innerHTML=days.map(d=>`<option value="${d}">${d}</option>`).join('');renderPtnr()}).catch(()=>{PR=null;$('#pplot').innerHTML='<p class="note">The register file could not be read here. Open the site from GitHub Pages or a local web server.</p>'})}
+function loadPtnr(){return Promise.all([fetch('data/ptnr_register_2026-12-05.csv').then(r=>{if(!r.ok)throw 0;return r.text()}),fetch('data/ptnr_work_items_2026-12-05.csv').then(r=>r.ok?r.text():'')]).then(([a,b])=>{PR=parseCsv(a);PW=b?parseCsv(b):[];if(DS=='real'&&$('#csv').value)load($('#csv').value,'real');const days=[...new Set(PR.map(x=>x.date))].sort();$('#pd').innerHTML=days.map(d=>`<option value="${d}">${d}</option>`).join('');renderPtnr()}).catch(()=>{PR=null;$('#pplot').innerHTML='<p class="note">The register file could not be read here. Open the site from GitHub Pages or a local web server.</p>'})}
 const pm=t=>t?(+t.slice(0,2))*60+(+t.slice(3,5)):null,PCOL={'Coaching':'var(--c)','Goods':'var(--g)','Loco/light':'#b79cff','Unknown':'var(--mut)'};
 // register codes -> PTNR stub names (assumption, see note under the check)
 const PIN={Up:{SL:'DEC_SOUTH',NL:'DEC_NORTH',DAL:'BRSQ_UPDAL'},Down:{UNL:'DEE_UP',SL:'DEE_SOUTH',DAL:'DBSI_DNDAL',EMU:'DBSI_DNEMU',Emu:'DBSI_DNEMU'}};
 const POUT={Up:{SL:'DEE_SOUTH',DAL:'DBSI_UPDAL',EMU:'DBSI_UPEMU'},Down:{UNL:'DEC_UP',SL:'DEC_SOUTH',NL:'DEC_NORTH',DAL:'BRSQ_DNDAL'}};
 function pstub(side,sheet,code){const L=window.LAYOUTS&&window.LAYOUTS.PTNR;if(!L)return null;const nm=(side?POUT:PIN)[sheet][code];if(!nm)return null;return [...L.connections.left,...L.connections.right].find(c=>c.stub==nm)||null}
+// PTNR register rows become train runs at PTNR so the station screen, home card and analysis show them
+function addPtnr(){if(!PR)return;const out=[];
+ for(const x of PR){const a=mm(x.arrive),d0=mm(x.depart);if(!x.train||(a==null&&d0==null))continue;
+  let d=d0;if(a!=null&&d!=null&&d<a)d=Math.min(a+2,1439);
+  const sg={s:'PTNR',l:x.line||'',pf:'',a,d,via:x.came_by||'',est:false,v:!!x.verify};
+  const t={id:x.train,ty:/^g/i.test(x.type)?'G':'C',S:[sg],dir:x.sheet=='Up'?'LR':'RL',v:!!x.verify,pt:1};
+  sg.oa=a??d-15;sg.od=d??a+15;if(!sg.l){sg.oa=a??d;sg.od=d??a}
+  out.push(t)}
+ TR.push(...out)}
 function pok(x,out){const c=pstub(out,x.sheet,out?x.sent_to:x.came_by);if(!c||!x.line)return null;const v=c.matrix[x.line],need=x.sheet=='Up'?'L-R':'R-L';return{stub:c.stub,ok:v=='both'||v==need,v}}
 function renderPtnr(){if(!PR){if(location.hash=='#ptnr')loadPtnr();return}
  const day=$('#pd').value||PR[0].date,up=$('#pup').checked,dn=$('#pdn').checked,vo=$('#pvo').checked;
