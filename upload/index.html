@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Station register upload</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:520px;margin:0 auto;padding:16px;background:#f5f6f8;color:#1b2430}
+h1{font-size:1.3rem}label{display:block;margin-top:14px;font-weight:600}
+select,input{width:100%;padding:10px;font-size:1rem;margin-top:4px;box-sizing:border-box;border:1px solid #b8c0cc;border-radius:6px;background:#fff}
+button{margin-top:18px;width:100%;padding:12px;font-size:1.05rem;background:#0b5cad;color:#fff;border:0;border-radius:6px}
+button:disabled{opacity:.5}.note{background:#fff7d6;border:1px solid #e6d27a;padding:10px;border-radius:6px;margin-top:12px;font-size:.92rem}
+#msg{margin-top:14px;padding:10px;border-radius:6px;display:none;white-space:pre-line}
+.ok{background:#dff5e3;border:1px solid #7cc58a}.err{background:#fde2e2;border:1px solid #e08a8a}
+</style></head><body>
+<h1>Train register (TSR) upload</h1>
+<form id="f">
+<label>Station<select id="station" required><option value="">Choose…</option><option>ANVT</option><option>BRSQ</option><option>DBSI</option><option>DEC</option><option>DEE</option><option>DKZ</option><option>DLI</option><option>DSA</option><option>DSAP</option><option>DSBP</option><option>DSJ</option><option>GZB</option><option>LPNR</option><option>NDLS</option><option>NZM</option><option>OKA</option><option>PTNR</option><option>SBB</option><option>SZM</option><option>TKJ</option></select></label>
+<label>Shift<select id="shift" required><option value="">Choose…</option><option>00-08</option><option>08-16</option><option>16-00</option></select></label>
+<label>Date of register<input type="date" id="date" required></label>
+<label>PIN<input type="password" id="pin" autocomplete="off" required></label>
+<label>Photos or PDF<input type="file" id="files" accept="application/pdf,image/*" multiple required></label>
+<div class="note">Photos: lay the page flat, good light, whole page in frame, text sharp, no shadows. One photo per page. Max 12 files, PDF up to 8 MB each.</div>
+<button id="go" type="submit">Upload</button>
+</form>
+<div id="msg"></div>
+<script src="config.js"></script>
+<script>
+const $=id=>document.getElementById(id), msg=$("msg");
+const today=new Date(Date.now()+5.5*3600e3).toISOString().slice(0,10); $("date").value=today;
+function show(t,ok){msg.textContent=t;msg.className=ok?"ok":"err";msg.style.display="block";}
+function b64(blob){return new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>res(r.result.split(",")[1]);r.onerror=rej;r.readAsDataURL(blob);});}
+async function shrink(file){
+  if(!file.type.startsWith("image/")||file.type==="image/heic") return file;
+  const bmp=await createImageBitmap(file).catch(()=>null); if(!bmp) return file;
+  const s=Math.min(1,2200/Math.max(bmp.width,bmp.height));
+  const c=document.createElement("canvas"); c.width=Math.round(bmp.width*s); c.height=Math.round(bmp.height*s);
+  c.getContext("2d").drawImage(bmp,0,0,c.width,c.height);
+  const blob=await new Promise(r=>c.toBlob(r,"image/jpeg",0.85));
+  return new File([blob],file.name.replace(/\.\w+$/,"")+".jpg",{type:"image/jpeg"});
+}
+$("f").addEventListener("submit",async e=>{
+  e.preventDefault();
+  if(!window.UPLOAD_URL){show("Upload is not switched on yet (no server address set).",false);return;}
+  const files=[...$("files").files];
+  if(files.length>12){show("Please choose at most 12 files.",false);return;}
+  $("go").disabled=true; let done=0, fails=[];
+  for(const f0 of files){
+    show("Uploading "+(done+1)+" of "+files.length+"…",true);
+    try{
+      if(!(f0.type.startsWith("image/")||f0.type==="application/pdf")) throw new Error("Only PDF or photos allowed");
+      const f=await shrink(f0);
+      if(f.size>8*1024*1024) throw new Error("File too large (max 8 MB)");
+      const body=JSON.stringify({station:$("station").value,shift:$("shift").value,date:$("date").value,pin:$("pin").value,name:f.name,mime:f.type,data:await b64(f)});
+      const r=await fetch(window.UPLOAD_URL,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body});
+      const j=await r.json(); if(!j.ok) throw new Error(j.error);
+      done++;
+    }catch(err){fails.push(f0.name+": "+err.message); if(/PIN/.test(err.message)) break;}
+  }
+  $("go").disabled=false;
+  if(fails.length) show("Uploaded "+done+" of "+files.length+".\nProblems:\n"+fails.join("\n"),false);
+  else {show("Done. "+done+" file(s) uploaded for "+$("station").value+", shift "+$("shift").value+". Thank you.",true);$("f").reset();$("date").value=today;}
+});
+</script></body></html>
