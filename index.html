@@ -149,7 +149,7 @@ textarea{width:100%;min-height:240px;font-size:14px;font-family:ui-monospace,Con
 <main class="wrap">
 <section class="view" id="v-home">
 <h2>Choose a station</h2>
-<p class="lead"><a href="#journey" style="font-weight:700">Follow one train from origin to any station</a>. <a href="#layouts" style="font-weight:700">Browse the station layouts</a>. <a href="#ptnr" style="font-weight:700">PTNR register on the layout</a>. Or pick a station. Each station opens on its own screen: where trains enter and leave, and the station's own lines and platforms, with every train shown by its number.</p>
+<p class="lead"><a href="#map" style="font-weight:700">See the whole network map</a>. <a href="#journey" style="font-weight:700">Follow one train from origin to any station</a>. <a href="#layouts" style="font-weight:700">Browse the station layouts</a>. <a href="#ptnr" style="font-weight:700">PTNR register on the layout</a>. Or pick a station. Each station opens on its own screen: where trains enter and leave, and the station's own lines and platforms, with every train shown by its number.</p>
 <div class="cards" id="cards"></div>
 </section>
 
@@ -226,6 +226,12 @@ textarea{width:100%;min-height:240px;font-size:14px;font-family:ui-monospace,Con
 <div class="panel" id="pchk"></div>
 <div class="panel" id="pwork"></div>
 <div class="panel scroll" id="ptab"></div>
+</section>
+
+<section class="view" id="v-map">
+<h2>Network map</h2>
+<p class="lead">Bird's-eye view of the Delhi Area: every station with a layout is a bright node, joined to its neighbours. Click a bright node to open that station. Dimmed nodes are neighbours still missing a layout. Thicker, brighter links carry more lines. Schematic positions, not to scale.</p>
+<div class="panel"><div id="mapbox"></div></div>
 </section>
 
 <section class="view" id="v-layouts">
@@ -456,7 +462,7 @@ function stats(st){let now=0,tot=0;for(const t of TR)for(const s of t.S)if(s.s==
 function renderHome(){
  $('#cards').innerHTML=MAIN.map(k=>{const sd=ST[k],cn=CN[k],q=stats(k),pf=sd.lines.filter(l=>l.pf).length;
   return `<a class="card" href="#stn-${k}-live"><b>${k}</b><span class="m">${sd.lines.length} lines, ${pf} with platforms · ${cn.L.length} entry/exit on the left, ${cn.R.length} on the right</span><div class="row2"><span><span class="big" data-now="${k}">${q.now}</span><span class="m">on station</span></span><span><span class="big">${q.tot}</span><span class="m">trains today</span></span><span><span class="big${q.iss?' flag':''}">${q.iss}</span><span class="m">lapses</span></span></div><span class="badge${q.tot?' on':''}">${q.tot?'Register data':'No register data'}</span></a>`}).join('');
- $('#stnav').innerHTML='<a href="#home">All stations</a><a href="#journey">Full journey</a>'+MAIN.map(k=>`<a href="#stn-${k}-live" data-k="${k}">${k}</a>`).join('')+'<a href="#ptnr">PTNR register</a><a href="#data">Your data</a>';
+ $('#stnav').innerHTML='<a href="#home">All stations</a><a href="#map">Network map</a><a href="#journey">Full journey</a>'+MAIN.map(k=>`<a href="#stn-${k}-live" data-k="${k}">${k}</a>`).join('')+'<a href="#ptnr">PTNR register</a><a href="#data">Your data</a>';
  markNav();
 }
 function markNav(){const h=location.hash.slice(1);document.querySelectorAll('#stnav a').forEach(a=>{const v=a.getAttribute('href').slice(1);const on=v==h||(STN&&h.startsWith('stn-')&&a.dataset.k==STN);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')})}
@@ -693,13 +699,26 @@ function loop(now){const dt=(now-last)/1000;last=now;if(playing){T+=dt*(+$('#spe
 $('#play').addEventListener('click',()=>{playing=!playing;$('#play').textContent=playing?'Pause':'Play'});
 $('#play').textContent=playing?'Pause':'Play';
 function route(){const h=location.hash.slice(1),m=h.match(/^stn-([A-Z]+)(?:-([a-z]+))?$/);let v='home';
- if(m&&ST[m[1]]&&CN[m[1]]){v='station';if(STN!=m[1])SELX=null;STN=m[1];TAB=TABS.some(t=>t[0]==m[2])?m[2]:'live'}else if(h=='data')v='data';else if(h=='layouts'){v='layouts';renderLayouts()}else if(h=='ptnr'){v='ptnr';renderPtnr()}else if(h=='journey')v='journey';else STN=null;
- ['home','station','data','journey','layouts','ptnr'].forEach(k=>$('#v-'+k).classList.toggle('on',k==v));if(v=='journey')renderJourney();
+ if(m&&ST[m[1]]&&CN[m[1]]){v='station';if(STN!=m[1])SELX=null;STN=m[1];TAB=TABS.some(t=>t[0]==m[2])?m[2]:'live'}else if(h=='data')v='data';else if(h=='layouts'){v='layouts';renderLayouts()}else if(h=='map'){v='map';renderMap()}else if(h=='ptnr'){v='ptnr';renderPtnr()}else if(h=='journey')v='journey';else STN=null;
+ ['home','station','data','journey','layouts','ptnr','map'].forEach(k=>$('#v-'+k).classList.toggle('on',k==v));if(v=='journey')renderJourney();
  if(v=='station')renderStation();else markNav();drawDay();scrollTo(0,0)}
 
+// ---- Network map (fixed schematic positions; links and line counts come from data/layouts/all.json)
+const MAPPOS={NDLS:[640,400],TKJ:[800,420],NZM:[900,540],OKA:[1010,640],TKD:[1130,720],LPNR:[760,700],DSJ:[610,730],BRSQ:[450,690],PTNR:[330,560],DEC:[190,650],PM:[90,735],DBSI:[330,400],SSB:[190,280],ANDI:[320,160],DEE:[520,470],DKZ:[450,350],DLI:[540,260],SZM:[470,170],DSA:[680,230],DSBC:[740,130],DSAP:[800,250],DSBP:[890,330],SBB:[1010,310],ANVT:[1010,200],GZB:[1150,290],GUH:[1290,200],MFH:[1290,290],CYZ:[1290,380]};
+function renderMap(){const b=$('#mapbox');if(!LAYOUTS){b.innerHTML='<p class="note">Loading layouts… (needs the site served from GitHub Pages or a local web server)</p>';return}
+ const E={};for(const k in LAYOUTS)for(const sd of ['left','right'])for(const n of LAYOUTS[k].neighbours[sd]){const key=[k,n.station].sort().join('-');E[key]=Math.max(E[key]||0,n.lines.length)}
+ const have=k=>!!LAYOUTS[k],mx=Math.max(...Object.values(E));let g='';
+ for(const key in E){const[a,c]=key.split('-');if(!MAPPOS[a]||!MAPPOS[c])continue;const n=E[key],dim=!(have(a)&&have(c));
+  g+=`<line x1="${MAPPOS[a][0]}" y1="${MAPPOS[a][1]}" x2="${MAPPOS[c][0]}" y2="${MAPPOS[c][1]}" stroke="${dim?'#3a4656':'#5aa9ff'}" stroke-width="${1.5+n*1.6}" stroke-opacity="${dim?.5:.35+.65*n/mx}" stroke-linecap="round" stroke-dasharray="${dim?'6 5':''}"><title>${a} to ${c}: ${n} line${n>1?'s':''}</title></line>`}
+ const all=new Set(Object.keys(MAPPOS));for(const k of Object.keys(LAYOUTS))all.add(k);
+ for(const k of all){const p=MAPPOS[k];if(!p)continue;const h=have(k);
+  g+=h?`<a href="#stn-${k}-live" class="mn" aria-label="Open ${k}"><circle cx="${p[0]}" cy="${p[1]}" r="26" fill="#162030" stroke="#5aa9ff" stroke-width="2.5"/><text x="${p[0]}" y="${p[1]+5}" text-anchor="middle" fill="#e8edf3" font-weight="800" font-size="14">${k}</text><title>${k}: open station</title></a>`
+  :`<g opacity=".55"><circle cx="${p[0]}" cy="${p[1]}" r="20" fill="#0a0e13" stroke="#5b6b80" stroke-dasharray="4 3"/><text x="${p[0]}" y="${p[1]+4}" text-anchor="middle" fill="#9aa8b8" font-size="12">${k}</text><title>${k}: layout not added yet</title></g>`}
+ g+=`<text x="40" y="60" fill="#9aa8b8" font-size="13">to Ambala (BHD) ↖</text><text x="40" y="790" fill="#9aa8b8" font-size="13">↙ to Rewari</text><text x="1180" y="790" fill="#9aa8b8" font-size="13">to Mathura ↘</text><text x="1190" y="120" fill="#9aa8b8" font-size="13">to Ghaziabad side ↗</text>`;
+ b.innerHTML=`<svg viewBox="0 0 1400 800" style="width:100%;height:auto;display:block" role="img" aria-label="Schematic map of Delhi Area stations">${g}</svg><p class="note" style="margin:8px 0 0">Dashed grey links go to stations with no layout yet. Link weight = number of lines connecting the two stations.</p>`}
 // ---- Station layouts (data only; see data/layouts/ and tools/build_layouts.py)
 let LAYOUTS=null;
-function loadLayouts(){return fetch('data/layouts/all.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{LAYOUTS=j;window.LAYOUTS=j;applyLayouts(j);$('#lysel').innerHTML=Object.keys(j).map(k=>`<option>${k}</option>`).join('');if(location.hash=='#layouts')renderLayouts()}).catch(()=>{})}
+function loadLayouts(){return fetch('data/layouts/all.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{LAYOUTS=j;window.LAYOUTS=j;applyLayouts(j);$('#lysel').innerHTML=Object.keys(j).map(k=>`<option>${k}</option>`).join('');if(location.hash=='#layouts')renderLayouts();if(location.hash=='#map')renderMap()}).catch(()=>{})}
 function renderLayouts(){const b=$('#lybody');if(!LAYOUTS){b.innerHTML='<p class="note">Loading layouts… (needs the site served from GitHub Pages or a local web server)</p>';return}
  const d=LAYOUTS[$('#lysel').value||Object.keys(LAYOUTS)[0]];if(!d)return;
  const nb=a=>a.length?a.map(x=>`<b>${esc(x.station)}</b> (${x.lines.map(esc).join(', ')})`).join('; '):'none';
