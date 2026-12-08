@@ -1,0 +1,383 @@
+{
+ "code": "DEC",
+ "drawn_left_to_right": "L-R = travel from the left neighbours towards the right neighbours; R-L is the reverse.",
+ "neighbours": {
+  "left": [
+   {
+    "station": "PTNR",
+    "lines": [
+     "UP",
+     "SOUTH",
+     "NORTH"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "station": "PM",
+    "lines": [
+     "UP",
+     "DN"
+    ]
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "1",
+   "platforms": [
+    "PF-1"
+   ]
+  },
+  {
+   "id": "2",
+   "platforms": []
+  },
+  {
+   "id": "3",
+   "platforms": [
+    "PF-2",
+    "PF-3"
+   ]
+  },
+  {
+   "id": "4",
+   "platforms": [
+    "PF-2",
+    "PF-3"
+   ]
+  },
+  {
+   "id": "5",
+   "platforms": []
+  },
+  {
+   "id": "6",
+   "platforms": []
+  },
+  {
+   "id": "7",
+   "platforms": [
+    "PF-4",
+    "PF-5"
+   ]
+  },
+  {
+   "id": "8",
+   "platforms": [
+    "PF-4",
+    "PF-5"
+   ]
+  },
+  {
+   "id": "9",
+   "platforms": []
+  },
+  {
+   "id": "10",
+   "platforms": []
+  },
+  {
+   "id": "11",
+   "platforms": []
+  },
+  {
+   "id": "12",
+   "platforms": []
+  }
+ ],
+ "platforms": [
+  {
+   "id": "PF-1",
+   "lines": [
+    "1"
+   ]
+  },
+  {
+   "id": "PF-2",
+   "lines": [
+    "3",
+    "4"
+   ],
+   "note": "One platform between lines 3 and 4 (reading of drawing). PF-2 and PF-3 are its two halves.",
+   "half": "left"
+  },
+  {
+   "id": "PF-3",
+   "lines": [
+    "3",
+    "4"
+   ],
+   "note": "See PF-2.",
+   "half": "right"
+  },
+  {
+   "id": "PF-4",
+   "lines": [
+    "7",
+    "8"
+   ],
+   "note": "One platform between lines 7 and 8 (reading). PF-4 and PF-5 are its two halves.",
+   "half": "left"
+  },
+  {
+   "id": "PF-5",
+   "lines": [
+    "7",
+    "8"
+   ],
+   "note": "See PF-4.",
+   "half": "right"
+  }
+ ],
+ "connections": {
+  "left": [
+   {
+    "stub": "PTNR_UP",
+    "station": "PTNR",
+    "line": "UP",
+    "direction": "L-R only",
+    "lr": [
+     "1",
+     "2"
+    ],
+    "rl": [],
+    "into_station": [
+     "1",
+     "2"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "1": "L-R",
+     "2": "L-R",
+     "3": null,
+     "4": null,
+     "5": null,
+     "6": null,
+     "7": null,
+     "8": null,
+     "9": null,
+     "10": null,
+     "11": null,
+     "12": null
+    }
+   },
+   {
+    "stub": "PTNR_SOUTH",
+    "station": "PTNR",
+    "line": "SOUTH",
+    "direction": "both",
+    "lr": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    "rl": [
+     "3",
+     "4",
+     "5",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    "into_station": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    "out_of_station": [
+     "3",
+     "4",
+     "5",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    "matrix": {
+     "1": "L-R",
+     "2": "L-R",
+     "3": "both",
+     "4": "both",
+     "5": "both",
+     "6": "L-R",
+     "7": "R-L",
+     "8": "both",
+     "9": "both",
+     "10": "both",
+     "11": "both",
+     "12": "both"
+    }
+   },
+   {
+    "stub": "PTNR_NORTH",
+    "station": "PTNR",
+    "line": "NORTH",
+    "direction": "both",
+    "lr": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    "rl": [
+     "3",
+     "4",
+     "5",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    "into_station": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    "out_of_station": [
+     "3",
+     "4",
+     "5",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    "matrix": {
+     "1": "L-R",
+     "2": "L-R",
+     "3": "both",
+     "4": "both",
+     "5": "both",
+     "6": "L-R",
+     "7": "R-L",
+     "8": "both",
+     "9": "both",
+     "10": "both",
+     "11": "both",
+     "12": "both"
+    }
+   }
+  ],
+  "right": [
+   {
+    "stub": "PM_UP",
+    "station": "PM",
+    "line": "UP",
+    "direction": "L-R only",
+    "lr": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "rl": [],
+    "into_station": [],
+    "out_of_station": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "matrix": {
+     "1": "L-R",
+     "2": "L-R",
+     "3": "L-R",
+     "4": "L-R",
+     "5": "L-R",
+     "6": "L-R",
+     "7": null,
+     "8": null,
+     "9": null,
+     "10": null,
+     "11": null,
+     "12": null
+    }
+   },
+   {
+    "stub": "PM_DN",
+    "station": "PM",
+    "line": "DN",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "3",
+     "4",
+     "5",
+     "7"
+    ],
+    "into_station": [
+     "3",
+     "4",
+     "5",
+     "7"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "1": null,
+     "2": null,
+     "3": "R-L",
+     "4": "R-L",
+     "5": "R-L",
+     "6": null,
+     "7": "R-L",
+     "8": null,
+     "9": null,
+     "10": null,
+     "11": null,
+     "12": null
+    }
+   }
+  ]
+ },
+ "notes": [
+  "Lines 1, 2 and 6 are L-R only, line 7 is R-L only. Lines 8 to 12 link only PTNR SOUTH and NORTH (no PM link).",
+  "UNCERTAIN: this table differs from PTNR's own left table, which has DEC_UP R-L from every line except 8, line 7 R-L only and line 8 L-R only. Not resolved; PTNR was left unchanged. Please confirm which is right.",
+  "SOURCE: built from the table readings the user attached in chat. Screenshots are not in the repo yet."
+ ],
+ "screenshots": null
+}

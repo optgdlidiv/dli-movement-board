@@ -343,6 +343,65 @@
    ],
    "uncertain": true,
    "screenshots": null
+  },
+  {
+   "code": "OKA",
+   "file": "OKA.json",
+   "lines": 7,
+   "platforms": 5,
+   "left": [
+    "NZM",
+    "LPNR"
+   ],
+   "right": [
+    "TKD"
+   ],
+   "uncertain": true,
+   "screenshots": null
+  },
+  {
+   "code": "SZM",
+   "file": "SZM.json",
+   "lines": 4,
+   "platforms": 2,
+   "left": [
+    "ANDI"
+   ],
+   "right": [
+    "DLI",
+    "NDLS"
+   ],
+   "uncertain": true,
+   "screenshots": null
+  },
+  {
+   "code": "DEC",
+   "file": "DEC.json",
+   "lines": 12,
+   "platforms": 5,
+   "left": [
+    "PTNR"
+   ],
+   "right": [
+    "PM"
+   ],
+   "uncertain": true,
+   "screenshots": null
+  },
+  {
+   "code": "DSA",
+   "file": "DSA.json",
+   "lines": 6,
+   "platforms": 4,
+   "left": [
+    "DLI"
+   ],
+   "right": [
+    "DSBC",
+    "DSAP"
+   ],
+   "uncertain": true,
+   "screenshots": null
   }
  ]
 }

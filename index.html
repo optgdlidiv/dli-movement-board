@@ -264,7 +264,7 @@ NDLS:{x:.27,y:.5,info:'Left: DLI, SZM, DKZ and DEE. Right: six section lines to 
  lines:['16','15','14','13A','13','12','11','10','9','8','7A','7','6','5A','5','4','3','2','1A','1'].map(l=>L(l,/A/.test(l)?'':'PF-'+l,(+l>8||l=='13A')?'No TKJ 5th line':''))},
 TKJ:{x:.40,y:.5,info:'Left: NDLS. Right: DSBP (DGL, UGL) and NZM. Line 4 is L-R only and line 3 is R-L only. DSBP DGL leaves from every line except 3.',
  lines:[L('7','PF-7'),L('6','PF-6'),L('4','PF-5','','LR'),L('3','PF-4','','RL'),L('2','PF-3'),L('1','PF-2'),L('5','PF-1')]},
-NZM:{x:.47,y:.1,ext:1},DKZ:{x:0,y:.2,ext:1},DEE:{x:0,y:.8,ext:1},SZM:{x:.18,y:.1,ext:1},DSA:{x:.18,y:.9,ext:1},
+NZM:{x:.47,y:.1,ext:1},DKZ:{x:0,y:.2,ext:1},DEE:{x:0,y:.8,ext:1},SZM:{x:.18,y:.1,ext:1},DSA:{x:.18,y:.9,ext:1},OKA:{x:.58,y:.1,ext:1},DEC:{x:0,y:.5,ext:1},
 DSBP:{x:.53,y:.5,info:'One path each way. Line 1 is L-R only (TKJ DGL to SBB 1 or DSAP 1). Line 2 is R-L only. Every NDLS to GZB train uses line 1.',
  lines:[L('1','','Only L-R path','LR'),L('2','','Only R-L path','RL')]},
 ANVT:{x:.63,y:.16,info:'Terminal. Every line leaves L-R on SBB section line 1 and arrives R-L from SBB section line 2.',
@@ -437,7 +437,7 @@ function load(txt,ds){const p=parse(txt);TR=p.trains;if(ds=='real'||(ds==null&&D
 
 
 // ---- Stations built from data/layouts (no register data for these yet)
-const NEWST=['DKZ','DBSI','DEE','PTNR','BRSQ','DSJ','LPNR','NZM'];
+const NEWST=['DKZ','DBSI','DEE','PTNR','BRSQ','DSJ','LPNR','NZM','OKA','SZM','DEC','DSA'];
 function applyLayouts(j){
  const sk=k=>k.replace(/^(\d?[A-Z]+?)LINE$/,'$1');
  for(const k of NEWST){const d=j[k];if(!d||CN[k])continue;const ids=d.lines.map(l=>l.id);

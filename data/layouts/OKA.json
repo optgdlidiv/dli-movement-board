@@ -1,0 +1,410 @@
+{
+ "code": "OKA",
+ "drawn_left_to_right": "L-R = travel from the left neighbours towards the right neighbours; R-L is the reverse.",
+ "neighbours": {
+  "left": [
+   {
+    "station": "NZM",
+    "lines": [
+     "UPML",
+     "DNML",
+     "UPGAL",
+     "DNGAL"
+    ]
+   },
+   {
+    "station": "LPNR",
+    "lines": [
+     "UPDAL",
+     "DNDAL"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "station": "TKD",
+    "lines": [
+     "UPML",
+     "DNML",
+     "UPGAL",
+     "DNGAL"
+    ]
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "7",
+   "platforms": []
+  },
+  {
+   "id": "6",
+   "platforms": [
+    "PF-4",
+    "PF-3"
+   ]
+  },
+  {
+   "id": "5",
+   "platforms": [
+    "PF-4",
+    "PF-3"
+   ]
+  },
+  {
+   "id": "4",
+   "platforms": [
+    "PF-2",
+    "PF-1"
+   ]
+  },
+  {
+   "id": "3",
+   "platforms": [
+    "PF-2",
+    "PF-1"
+   ]
+  },
+  {
+   "id": "2",
+   "platforms": []
+  },
+  {
+   "id": "1",
+   "platforms": [
+    "PF-1A"
+   ]
+  }
+ ],
+ "platforms": [
+  {
+   "id": "PF-4",
+   "lines": [
+    "6",
+    "5"
+   ],
+   "note": "One platform between lines 6 and 5 (reading of drawing). PF-4 and PF-3 are its two halves.",
+   "half": "left"
+  },
+  {
+   "id": "PF-3",
+   "lines": [
+    "6",
+    "5"
+   ],
+   "note": "See PF-4.",
+   "half": "right"
+  },
+  {
+   "id": "PF-2",
+   "lines": [
+    "4",
+    "3"
+   ],
+   "note": "One platform between lines 4 and 3 (reading). PF-2 and PF-1 are its two halves.",
+   "half": "left"
+  },
+  {
+   "id": "PF-1",
+   "lines": [
+    "4",
+    "3"
+   ],
+   "note": "See PF-2.",
+   "half": "right"
+  },
+  {
+   "id": "PF-1A",
+   "lines": [
+    "1"
+   ],
+   "note": "Beside line 1 (reading of drawing)."
+  }
+ ],
+ "connections": {
+  "left": [
+   {
+    "stub": "NZM_UPML",
+    "station": "NZM",
+    "line": "UPML",
+    "direction": "L-R only",
+    "lr": [
+     "7",
+     "6",
+     "5"
+    ],
+    "rl": [],
+    "into_station": [
+     "7",
+     "6",
+     "5"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "7": "L-R",
+     "6": "L-R",
+     "5": "L-R",
+     "4": null,
+     "3": null,
+     "2": null,
+     "1": null
+    }
+   },
+   {
+    "stub": "NZM_DNML",
+    "station": "NZM",
+    "line": "DNML",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "7",
+     "6",
+     "4"
+    ],
+    "into_station": [],
+    "out_of_station": [
+     "7",
+     "6",
+     "4"
+    ],
+    "matrix": {
+     "7": "R-L",
+     "6": "R-L",
+     "5": null,
+     "4": "R-L",
+     "3": null,
+     "2": null,
+     "1": null
+    }
+   },
+   {
+    "stub": "NZM_UPGAL",
+    "station": "NZM",
+    "line": "UPGAL",
+    "direction": "L-R only",
+    "lr": [
+     "6",
+     "5",
+     "3",
+     "2"
+    ],
+    "rl": [],
+    "into_station": [
+     "6",
+     "5",
+     "3",
+     "2"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "7": null,
+     "6": "L-R",
+     "5": "L-R",
+     "4": null,
+     "3": "L-R",
+     "2": "L-R",
+     "1": null
+    }
+   },
+   {
+    "stub": "NZM_DNGAL",
+    "station": "NZM",
+    "line": "DNGAL",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "6",
+     "4",
+     "3",
+     "1"
+    ],
+    "into_station": [],
+    "out_of_station": [
+     "6",
+     "4",
+     "3",
+     "1"
+    ],
+    "matrix": {
+     "7": null,
+     "6": "R-L",
+     "5": null,
+     "4": "R-L",
+     "3": "R-L",
+     "2": null,
+     "1": "R-L"
+    }
+   },
+   {
+    "stub": "LPNR_UPDAL",
+    "station": "LPNR",
+    "line": "UPDAL",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "6",
+     "4",
+     "3",
+     "1"
+    ],
+    "into_station": [],
+    "out_of_station": [
+     "6",
+     "4",
+     "3",
+     "1"
+    ],
+    "matrix": {
+     "7": null,
+     "6": "R-L",
+     "5": null,
+     "4": "R-L",
+     "3": "R-L",
+     "2": null,
+     "1": "R-L"
+    }
+   },
+   {
+    "stub": "LPNR_DNDAL",
+    "station": "LPNR",
+    "line": "DNDAL",
+    "direction": "L-R only",
+    "lr": [
+     "6",
+     "5",
+     "3",
+     "2"
+    ],
+    "rl": [],
+    "into_station": [
+     "6",
+     "5",
+     "3",
+     "2"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "7": null,
+     "6": "L-R",
+     "5": "L-R",
+     "4": null,
+     "3": "L-R",
+     "2": "L-R",
+     "1": null
+    }
+   }
+  ],
+  "right": [
+   {
+    "stub": "TKD_UPML",
+    "station": "TKD",
+    "line": "UPML",
+    "direction": "L-R only",
+    "lr": [
+     "7",
+     "6",
+     "5"
+    ],
+    "rl": [],
+    "into_station": [],
+    "out_of_station": [
+     "7",
+     "6",
+     "5"
+    ],
+    "matrix": {
+     "7": "L-R",
+     "6": "L-R",
+     "5": "L-R",
+     "4": null,
+     "3": null,
+     "2": null,
+     "1": null
+    }
+   },
+   {
+    "stub": "TKD_DNML",
+    "station": "TKD",
+    "line": "DNML",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "7",
+     "6",
+     "4"
+    ],
+    "into_station": [
+     "7",
+     "6",
+     "4"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "7": "R-L",
+     "6": "R-L",
+     "5": null,
+     "4": "R-L",
+     "3": null,
+     "2": null,
+     "1": null
+    }
+   },
+   {
+    "stub": "TKD_UPGAL",
+    "station": "TKD",
+    "line": "UPGAL",
+    "direction": "L-R only",
+    "lr": [
+     "3",
+     "2"
+    ],
+    "rl": [],
+    "into_station": [],
+    "out_of_station": [
+     "3",
+     "2"
+    ],
+    "matrix": {
+     "7": null,
+     "6": null,
+     "5": null,
+     "4": null,
+     "3": "L-R",
+     "2": "L-R",
+     "1": null
+    }
+   },
+   {
+    "stub": "TKD_DNGAL",
+    "station": "TKD",
+    "line": "DNGAL",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "3",
+     "1"
+    ],
+    "into_station": [
+     "3",
+     "1"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "7": null,
+     "6": null,
+     "5": null,
+     "4": null,
+     "3": "R-L",
+     "2": null,
+     "1": "R-L"
+    }
+   }
+  ]
+ },
+ "notes": [
+  "Line 7 is ML only. Lines 2 and 1 are GAL/DAL only. Lines 7 and 2 have no platform.",
+  "UNCERTAIN: LPNR_UPDAL is R-L (from lines 6, 4, 3, 1) here, but LPNR's own table has OKA_UPDAL as L-R. The naming may be from opposite ends; please confirm.",
+  "SOURCE: built from the table readings the user attached in chat. Screenshots are not in the repo yet."
+ ],
+ "screenshots": null
+}
