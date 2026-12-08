@@ -1,0 +1,222 @@
+{
+ "code": "SZM",
+ "drawn_left_to_right": "L-R = travel from the left neighbours towards the right neighbours; R-L is the reverse.",
+ "neighbours": {
+  "left": [
+   {
+    "station": "ANDI",
+    "lines": [
+     "1",
+     "2"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "station": "DLI",
+    "lines": [
+     "DN",
+     "UP"
+    ]
+   },
+   {
+    "station": "NDLS",
+    "lines": [
+     "3ML",
+     "4ML"
+    ]
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "4",
+   "platforms": []
+  },
+  {
+   "id": "3",
+   "platforms": []
+  },
+  {
+   "id": "2",
+   "platforms": [
+    "PF-2"
+   ]
+  },
+  {
+   "id": "1",
+   "platforms": [
+    "PF-1"
+   ]
+  }
+ ],
+ "platforms": [
+  {
+   "id": "PF-2",
+   "lines": [
+    "2"
+   ]
+  },
+  {
+   "id": "PF-1",
+   "lines": [
+    "1"
+   ]
+  }
+ ],
+ "connections": {
+  "left": [
+   {
+    "stub": "ANDI_1",
+    "station": "ANDI",
+    "line": "1",
+    "direction": "L-R only",
+    "lr": [
+     "4",
+     "3",
+     "2"
+    ],
+    "rl": [],
+    "into_station": [
+     "4",
+     "3",
+     "2"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "4": "L-R",
+     "3": "L-R",
+     "2": "L-R",
+     "1": null
+    }
+   },
+   {
+    "stub": "ANDI_2",
+    "station": "ANDI",
+    "line": "2",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "4",
+     "3",
+     "1"
+    ],
+    "into_station": [],
+    "out_of_station": [
+     "4",
+     "3",
+     "1"
+    ],
+    "matrix": {
+     "4": "R-L",
+     "3": "R-L",
+     "2": null,
+     "1": "R-L"
+    }
+   }
+  ],
+  "right": [
+   {
+    "stub": "DLI_DN",
+    "station": "DLI",
+    "line": "DN",
+    "direction": "L-R only",
+    "lr": [
+     "4",
+     "3",
+     "2"
+    ],
+    "rl": [],
+    "into_station": [],
+    "out_of_station": [
+     "4",
+     "3",
+     "2"
+    ],
+    "matrix": {
+     "4": "L-R",
+     "3": "L-R",
+     "2": "L-R",
+     "1": null
+    }
+   },
+   {
+    "stub": "DLI_UP",
+    "station": "DLI",
+    "line": "UP",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "4",
+     "3",
+     "1"
+    ],
+    "into_station": [
+     "4",
+     "3",
+     "1"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "4": "R-L",
+     "3": "R-L",
+     "2": null,
+     "1": "R-L"
+    }
+   },
+   {
+    "stub": "NDLS_3ML",
+    "station": "NDLS",
+    "line": "3ML",
+    "direction": "L-R only",
+    "lr": [
+     "4",
+     "3",
+     "2"
+    ],
+    "rl": [],
+    "into_station": [],
+    "out_of_station": [
+     "4",
+     "3",
+     "2"
+    ],
+    "matrix": {
+     "4": "L-R",
+     "3": "L-R",
+     "2": "L-R",
+     "1": null
+    }
+   },
+   {
+    "stub": "NDLS_4ML",
+    "station": "NDLS",
+    "line": "4ML",
+    "direction": "R-L only",
+    "lr": [],
+    "rl": [
+     "4",
+     "3",
+     "1"
+    ],
+    "into_station": [
+     "4",
+     "3",
+     "1"
+    ],
+    "out_of_station": [],
+    "matrix": {
+     "4": "R-L",
+     "3": "R-L",
+     "2": null,
+     "1": "R-L"
+    }
+   }
+  ]
+ },
+ "notes": [
+  "Lines 4 and 3 are two-way, line 2 is L-R only, line 1 is R-L only. Lines 4 and 3 have no platform.",
+  "SOURCE: built from the table readings the user attached in chat. Screenshots are not in the repo yet."
+ ],
+ "screenshots": null
+}

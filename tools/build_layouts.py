@@ -234,6 +234,55 @@ def build():
               "SOURCE: the NZM screenshots are not in the project folder. This station was written from the project notes only, so it was not re-checked against the images.",
               "Platform positions are a reading of the drawing. Lines 11, 5, 4, 2 and 1 have no platform."],
        shots=None)
+
+    # ---------------- OKA (added 2026-12-08 from the user's chat screenshots, not stored in the repo)
+    st("OKA", [("NZM",["UPML","DNML","UPGAL","DNGAL"]),("LPNR",["UPDAL","DNDAL"])], [("TKD",["UPML","DNML","UPGAL","DNGAL"])],
+       ["7","6","5","4","3","2","1"],
+       [P("PF-4",["6","5"],"One platform between lines 6 and 5 (reading of drawing). PF-4 and PF-3 are its two halves.",half="left"),P("PF-3",["6","5"],"See PF-4.",half="right"),
+        P("PF-2",["4","3"],"One platform between lines 4 and 3 (reading). PF-2 and PF-1 are its two halves.",half="left"),P("PF-1",["4","3"],"See PF-2.",half="right"),
+        P("PF-1A","1","Beside line 1 (reading of drawing).")],
+       [sub("NZM","UPML",lr=["7","6","5"]), sub("NZM","DNML",rl=["7","6","4"]),
+        sub("NZM","UPGAL",lr=["6","5","3","2"]), sub("NZM","DNGAL",rl=["6","4","3","1"]),
+        sub("LPNR","UPDAL",rl=["6","4","3","1"]), sub("LPNR","DNDAL",lr=["6","5","3","2"])],
+       [sub("TKD","UPML",lr=["7","6","5"]), sub("TKD","DNML",rl=["7","6","4"]),
+        sub("TKD","UPGAL",lr=["3","2"]), sub("TKD","DNGAL",rl=["3","1"])],
+       notes=["Line 7 is ML only. Lines 2 and 1 are GAL/DAL only. Lines 7 and 2 have no platform.",
+              "UNCERTAIN: LPNR_UPDAL is R-L (from lines 6, 4, 3, 1) here, but LPNR's own table has OKA_UPDAL as L-R. The naming may be from opposite ends; please confirm.",
+              "SOURCE: built from the table readings the user attached in chat. Screenshots are not in the repo yet."],
+       shots=None)
+
+    # ---------------- SZM
+    st("SZM", [("ANDI",["1","2"])], [("DLI",["DN","UP"]),("NDLS",["3ML","4ML"])], ["4","3","2","1"],
+       [P("PF-2","2"),P("PF-1","1")],
+       [sub("ANDI","1",lr=["4","3","2"]), sub("ANDI","2",rl=["4","3","1"])],
+       [sub("DLI","DN",lr=["4","3","2"]), sub("DLI","UP",rl=["4","3","1"]),
+        sub("NDLS","3ML",lr=["4","3","2"]), sub("NDLS","4ML",rl=["4","3","1"])],
+       notes=["Lines 4 and 3 are two-way, line 2 is L-R only, line 1 is R-L only. Lines 4 and 3 have no platform.",
+              "SOURCE: built from the table readings the user attached in chat. Screenshots are not in the repo yet."],
+       shots=None)
+
+    # ---------------- DEC
+    d12 = [str(i) for i in range(1,13)]
+    sn = lambda n: sub("PTNR",n,minus(d12,"7"),["3","4","5","7","8","9","10","11","12"])
+    st("DEC", [("PTNR",["UP","SOUTH","NORTH"])], [("PM",["UP","DN"])], d12,
+       [P("PF-1","1"),P("PF-2",["3","4"],"One platform between lines 3 and 4 (reading of drawing). PF-2 and PF-3 are its two halves.",half="left"),P("PF-3",["3","4"],"See PF-2.",half="right"),
+        P("PF-4",["7","8"],"One platform between lines 7 and 8 (reading). PF-4 and PF-5 are its two halves.",half="left"),P("PF-5",["7","8"],"See PF-4.",half="right")],
+       [sub("PTNR","UP",lr=["1","2"]), sn("SOUTH"), sn("NORTH")],
+       [sub("PM","UP",lr=["1","2","3","4","5","6"]), sub("PM","DN",rl=["3","4","5","7"])],
+       notes=["Lines 1, 2 and 6 are L-R only, line 7 is R-L only. Lines 8 to 12 link only PTNR SOUTH and NORTH (no PM link).",
+              "UNCERTAIN: this table differs from PTNR's own left table, which has DEC_UP R-L from every line except 8, line 7 R-L only and line 8 L-R only. Not resolved; PTNR was left unchanged. Please confirm which is right.",
+              "SOURCE: built from the table readings the user attached in chat. Screenshots are not in the repo yet."],
+       shots=None)
+
+    # ---------------- DSA
+    da = ["DNGD","1","2","3","4","UPGD"]
+    st("DSA", [("DLI",["1","2"])], [("DSBC",["1"]),("DSAP",["1","2"])], da,
+       [P("PF-1","1"),P("PF-2",["2","3"],"One platform between lines 2 and 3 (reading of drawing). PF-2 and PF-3 are its two halves.",half="left"),P("PF-3",["2","3"],"See PF-2.",half="right"),P("PF-4","4","Beside line 4 (reading of drawing).")],
+       [both("DLI","1",da), both("DLI","2",da)],
+       [both("DSBC","1",da), both("DSAP","1",da), both("DSAP","2",minus(da,"DNGD"))],
+       notes=["Fully two-way station. The only gap is DSAP_2 to DNGD. DNGD and UPGD have no platform.",
+              "SOURCE: built from the table readings the user attached in chat. Screenshots are not in the repo yet."],
+       shots=None)
     return S
 
 def norm(x): return re.sub(r'[^A-Z0-9]', '', x.upper())

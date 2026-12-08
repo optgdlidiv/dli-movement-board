@@ -1,0 +1,336 @@
+{
+ "code": "DSA",
+ "drawn_left_to_right": "L-R = travel from the left neighbours towards the right neighbours; R-L is the reverse.",
+ "neighbours": {
+  "left": [
+   {
+    "station": "DLI",
+    "lines": [
+     "1",
+     "2"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "station": "DSBC",
+    "lines": [
+     "1"
+    ]
+   },
+   {
+    "station": "DSAP",
+    "lines": [
+     "1",
+     "2"
+    ]
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "DNGD",
+   "platforms": []
+  },
+  {
+   "id": "1",
+   "platforms": [
+    "PF-1"
+   ]
+  },
+  {
+   "id": "2",
+   "platforms": [
+    "PF-2",
+    "PF-3"
+   ]
+  },
+  {
+   "id": "3",
+   "platforms": [
+    "PF-2",
+    "PF-3"
+   ]
+  },
+  {
+   "id": "4",
+   "platforms": [
+    "PF-4"
+   ]
+  },
+  {
+   "id": "UPGD",
+   "platforms": []
+  }
+ ],
+ "platforms": [
+  {
+   "id": "PF-1",
+   "lines": [
+    "1"
+   ]
+  },
+  {
+   "id": "PF-2",
+   "lines": [
+    "2",
+    "3"
+   ],
+   "note": "One platform between lines 2 and 3 (reading of drawing). PF-2 and PF-3 are its two halves.",
+   "half": "left"
+  },
+  {
+   "id": "PF-3",
+   "lines": [
+    "2",
+    "3"
+   ],
+   "note": "See PF-2.",
+   "half": "right"
+  },
+  {
+   "id": "PF-4",
+   "lines": [
+    "4"
+   ],
+   "note": "Beside line 4 (reading of drawing)."
+  }
+ ],
+ "connections": {
+  "left": [
+   {
+    "stub": "DLI_1",
+    "station": "DLI",
+    "line": "1",
+    "direction": "both",
+    "lr": [
+     "DNGD",
+     "1",
+     "2",
+     "3",
+     "4",
+     "UPGD"
+    ],
+    "rl": [
+     "DNGD",
+     "1",
+     "2",
+     "3",
+     "4",
+     "UPGD"
+    ],
+    "into_station": [
+     "DNGD",
+     "1",
+     "2",
+     "3",
+     "4",
+     "UPGD"
+    ],
+    "out_of_station": [
+     "DNGD",
+     "1",
+     "2",
+     "3",
+     "4",
+     "UPGD"
+    ],
+    "matrix": {
+     "DNGD": "both",
+     "1": "both",
+     "2": "both",
+     "3": "both",
+     "4": "both",
+     "UPGD": "both"
+    }
+   },
+   {
+    "stub": "DLI_2",
+    "station": "DLI",
+    "line": "2",
+    "direction": "both",
+    "lr": [
+     "DNGD",
+     "1",
+     "2",
+     "3",
+     "4",
+     "UPGD"
+    ],
+    "rl": [
+     "DNGD",
+     "1",
+     "2",
+     "3",
+     "4",
+     "UPGD"
+    ],
+    "into_station": [
+     "DNGD",
+     "1",
+     "2",
+     "3",
+     "4",
+     "UPGD"
+    ],
+    "out_of_station": [
+     "DNGD",
+     "1",
+     "2",
+     "3",
+     "4",
+     "UPGD"
+    ],
+    "matrix": {
+     "DNGD": "both",
+     "1": "both",
+     "2": "both",
+     "3": "both",
+     "4": "both",
+     "UPGD": "both"
+    }
+   }
+  ],
+  "right": [
+   {
+    "stub": "DSBC_1",
+    "station": "DSBC",
+    "line": "1",
+    "direction": "both",
+    "lr": [
+     "DNGD",
+     "1",
+     "2",
+     "3",
+     "4",
+     "UPGD"
+    ],
+    "rl": [
+     "DNGD",
+     "1",
+     "2",
+     "3",
+     "4",
+     "UPGD"
+    ],
+    "into_station": [
+     "DNGD",
+     "1",
+     "2",
+     "3",
+     "4",
+     "UPGD"
+    ],
+    "out_of_station": [
+     "DNGD",
+     "1",
+     "2",
+     "3",
+     "4",
+     "UPGD"
+    ],
+    "matrix": {
+     "DNGD": "both",
+     "1": "both",
+     "2": "both",
+     "3": "both",
+     "4": "both",
+     "UPGD": "both"
+    }
+   },
+   {
+    "stub": "DSAP_1",
+    "station": "DSAP",
+    "line": "1",
+    "direction": "both",
+    "lr": [
+     "DNGD",
+     "1",
+     "2",
+     "3",
+     "4",
+     "UPGD"
+    ],
+    "rl": [
+     "DNGD",
+     "1",
+     "2",
+     "3",
+     "4",
+     "UPGD"
+    ],
+    "into_station": [
+     "DNGD",
+     "1",
+     "2",
+     "3",
+     "4",
+     "UPGD"
+    ],
+    "out_of_station": [
+     "DNGD",
+     "1",
+     "2",
+     "3",
+     "4",
+     "UPGD"
+    ],
+    "matrix": {
+     "DNGD": "both",
+     "1": "both",
+     "2": "both",
+     "3": "both",
+     "4": "both",
+     "UPGD": "both"
+    }
+   },
+   {
+    "stub": "DSAP_2",
+    "station": "DSAP",
+    "line": "2",
+    "direction": "both",
+    "lr": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "UPGD"
+    ],
+    "rl": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "UPGD"
+    ],
+    "into_station": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "UPGD"
+    ],
+    "out_of_station": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "UPGD"
+    ],
+    "matrix": {
+     "DNGD": null,
+     "1": "both",
+     "2": "both",
+     "3": "both",
+     "4": "both",
+     "UPGD": "both"
+    }
+   }
+  ]
+ },
+ "notes": [
+  "Fully two-way station. The only gap is DSAP_2 to DNGD. DNGD and UPGD have no platform.",
+  "SOURCE: built from the table readings the user attached in chat. Screenshots are not in the repo yet."
+ ],
+ "screenshots": null
+}
