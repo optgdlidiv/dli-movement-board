@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Line-wise movement simulator</title>
+<style>
+:root{--bg:#f4f5f7;--card:#fff;--ink:#17202a;--mut:#667085;--bd:#dde1e7;--ex:#1565c0;--emu:#2e7d32;--pas:#b0238f;--oth:#b45309;--ecr:#7b3fe4;--blk:#c62828;--trk:#8b95a5;--up:#1565c0;--dn:#b45309}
+@media(prefers-color-scheme:dark){:root{--bg:#10141a;--card:#1a2029;--ink:#e8ecf1;--mut:#9aa5b5;--bd:#2c3542;--ex:#64a8f0;--emu:#6fc276;--pas:#e27fcf;--oth:#f0a75a;--ecr:#a98bff;--blk:#ef6f6f;--up:#64a8f0;--dn:#f0a75a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.4 system-ui,sans-serif}
+main{max-width:1100px;margin:auto;padding:10px}h1{font-size:17px;margin:4px 0}h2{font-size:14px;margin:0 0 6px}
+a{color:var(--ex)}.sub,.mut{color:var(--mut);font-size:12px}.card{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:10px;margin:8px 0}
+.ctl{display:flex;gap:6px;flex-wrap:wrap;align-items:center}button,select,input{font:inherit;background:var(--card);color:var(--ink);border:1px solid var(--bd);border-radius:7px;padding:6px 10px;min-height:34px}
+#clock{font:700 26px ui-monospace,monospace;min-width:80px}input[type=range]{width:100%;padding:0}
+canvas{display:block;width:100%;touch-action:pan-y}
+table{border-collapse:collapse;width:100%;font-size:12px;white-space:nowrap}th,td{border-bottom:1px solid var(--bd);padding:4px 6px;text-align:left}
+th{position:sticky;top:0;background:var(--card)}tr.go{cursor:pointer}.tbl{max-height:340px;overflow:auto}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin:0 3px 0 10px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:6px}.stat{border:1px solid var(--bd);border-radius:8px;padding:6px}.stat b{font-size:20px;display:block}
+.top{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.top select{font-weight:600}
+</style></head><body><main>
+<div class="top"><a href="index.html">◂ Dashboard</a><select id="stn" aria-label="Station"></select><select id="day" aria-label="Date"></select></div>
+<h1 id="ttl">Line-wise movement simulator</h1>
+<div class="sub" id="src"></div>
+<div class="card">
+ <div class="ctl"><span id="clock">00:00</span><button id="play">▶ Play</button><button id="prev">◀ Prev</button><button id="next">Next ▶</button>
+ <select id="spd" aria-label="Speed"><option value="0.25">¼ min/s</option><option value="0.5">½ min/s</option><option value="1">1 min/s</option><option value="3" selected>3 min/s</option><option value="10">10 min/s</option><option value="30">30 min/s</option></select>
+ <input id="jt" type="time" value="00:00" aria-label="Go to time"></div>
+ <input id="sl" type="range" min="0" max="1439" step="0.1" value="0" aria-label="Time of day">
+ <div class="ctl" style="margin:4px 0"><select id="col" aria-label="Colour by"><option value="type">Colour by train type</option><option value="sheet">Colour by Up / Down</option></select></div>
+ <canvas id="yard"></canvas>
+ <div class="mut" id="ylg"></div>
+</div>
+<div class="card"><h2>On the lines now</h2><div class="tbl" style="max-height:220px"><table id="now"></table></div></div>
+<div class="card"><h2>24-hour line occupancy</h2><div class="mut">Each bar runs from arrival to departure. Tap anywhere to jump to that time.</div><canvas id="tl"></canvas></div>
+<div class="card"><h2>Day summary</h2><div class="stats" id="st"></div><h2 style="margin-top:10px">Line by line</h2><div class="tbl" style="max-height:none"><table id="pl"></table></div><div class="mut" style="margin-top:6px">Arrivals by hour</div><canvas id="hr"></canvas></div>
+<div class="card"><h2>Movement log</h2>
+ <div class="ctl"><select id="fl"></select>
+ <select id="fx"><option value="">All entries</option><option value="e">ECR only</option><option value="d">Held over 5 min</option><option value="f">To verify (⚠)</option><option value="o">Overlap on a line</option><option value="r">Route not in layout</option></select>
+ <input id="q" placeholder="Train no. / name" size="14"><span class="mut" id="cnt"></span></div>
+ <div class="tbl"><table id="log"></table></div></div>
+<div class="mut" id="foot"></div>
+</main>
+<script>
+const $=s=>document.getElementById(s),css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const STN=[['SBB','sbb_register_2026-12-21.csv'],['SZM','szm_register_2026-12-21.csv'],['NZM','nzm_register_2026-12-21.csv'],['BRSQ','brsq_register_2026-12-21.csv'],['DLI','dli_register_2026-12-21.csv'],['DKZ','dkz_register_2026-12-21.csv'],['DBSI','dbsi_register_2026-12-21.csv'],['DSJ','dsj_register_2026-12-21.csv'],['ANVT','anvt_register_2026-12-20.csv'],['PTNR','ptnr_register_2026-12-05.csv']];
+const hm=v=>{v=((Math.floor(v+1e-9)%1440)+1440)%1440;return String(v/60|0).padStart(2,'0')+':'+String(v%60).padStart(2,'0')};
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function parseCsv(t){const rows=[];let r=[],f='',q=0;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else q=0}else f+=c}else if(c=='"')q=1;else if(c==','){r.push(f);f=''}else if(c=='\n'||c=='\r'){if(c=='\r'&&t[i+1]=='\n')i++;r.push(f);f='';if(r.length>1||r[0]!=='')rows.push(r);r=[]}else f+=c}if(f!==''||r.length){r.push(f);rows.push(r)}
+ const h=rows.shift();return rows.map(x=>Object.fromEntries(h.map((k,i)=>[k,(x[i]??'').trim()])))}
+const tmin=s=>{const m=/^(\d{1,2}):(\d{2})/.exec((s||'').trim());return m?+m[1]*60+ +m[2]:null};
+const dnum=s=>Math.round(Date.parse(s+'T00:00:00Z')/864e5);
+const mod=(a,b)=>((a%b)+b)%b;
+let ST=null,ROWS=[],DAYROWS=[],LAY=null,T=0,playing=false,last=0,DAY='',tick=-1;
+const cache={};
+// ---------- normalise a register row (all stations have slightly different columns)
+function normalise(r,L,code){
+ const ids=L.lines.map(l=>l.id);
+ let line=(r.line||'').trim();
+ if(!ids.includes(line)){const was=line;line=null;if(!was)for(const p of (r.platform||'').split('/')){const pf=L.platforms.find(x=>x.id==p.trim());if(pf){line=pf.lines[0];break}}}
+ const o={raw:r,line,lineRaw:r.line||'',pf:r.platform||'',page:r.page||'',sn:r.sn||'',verify:!!r.verify,why:r.verify_reason||'',remark:r.remark||'',sentTo:r.sent_to||'',desc:r.description||''};
+ const isE=/^ECR/i.test(r.train||'')||/^ECR/i.test(r.description||'')||r.type=='ECR';
+ o.ecr=isE;o.kind=r.type||'';o.sheet=r.sheet||'';
+ if(code=='ANVT'){ // arrival and departure rows, one time each
+  const t=tmin(r.actual)??tmin(r.sched);if(t==null)return null;const d0=dnum(r.date_actual||r.date)*1440;
+  o.train=r.train;o.sheet=r.kind;o.date=r.date_actual||r.date;o.verify=!!r.verify;o.remark=[r.status,r.remark].filter(Boolean).join(' · ');o.line=ids.includes(r.line)?r.line:null;o.pf=r.pf?'PF-'+r.pf:'';
+  o.late=r.late_min;
+  if(r.kind=='Arrival'){o.e=d0+t-4;o.a=d0+t;o.d=d0+t+1;o.inSide='R';o.outSide=null}else{o.e=d0+t-2;o.a=d0+t-2;o.d=d0+t;o.inSide=null;o.outSide='R'}
+  return o}
+ o.train=r.train;o.date=r.date;
+ const a0=tmin(r.arrive),p0=tmin(r.depart);if(a0==null&&p0==null)return null;
+ const base=dnum(r.date)*1440;let a=base+(a0??p0),d;
+ if(p0==null)d=a;else{d=(r.depart_date?dnum(r.depart_date)*1440:base)+p0;if(a0==null)a=d;if(d<a)d=a-d>720?d+1440:a}
+ const e0=tmin(r.entered_section);let e=a-3;
+ if(e0!=null){const df=mod(a-(base+e0),1440);if(df<=120)e=a-df}
+ o.a=a;o.d=d;o.e=Math.min(e,a);
+ o.late=null;return o}
+// exit side from sent_to tokens; sheet fallbacks
+function assignSides(rows,L){
+ const left=new Set(L.neighbours.left.map(s=>s.station)),right=new Set(L.neighbours.right.map(s=>s.station));
+ const cnt={};
+ rows.forEach(o=>{if(o.inSide!==undefined)return;const tk=(o.sentTo||'').toUpperCase().split(/[\/,\s]+/).filter(Boolean);const l=tk.some(t=>left.has(t)),r=tk.some(t=>right.has(t));
+  o.outSide=l&&!r?'L':r&&!l?'R':null;if(o.outSide){const c=cnt[o.sheet]||(cnt[o.sheet]={L:0,R:0});c[o.outSide]++}});
+ const sheets=[...new Set(rows.map(o=>o.sheet))];const def={};
+ sheets.forEach(s=>{const c=cnt[s];if(c&&c.L!=c.R)def[s]=c.L>c.R?'L':'R'});
+ sheets.forEach(s=>{if(def[s])return;const other=sheets.find(x=>x!=s&&def[x]);def[s]=other?(def[other]=='L'?'R':'L'):(/^up/i.test(s)?'R':'L')});
+ // Up default when nothing is known: towards the right neighbours
+ rows.forEach(o=>{if(o.inSide!==undefined)return;o.guess=!o.outSide;if(!o.outSide)o.outSide=def[o.sheet];o.inSide=o.outSide=='L'?'R':'L'})}
+function pickStubs(o,L){const cn=L.connections;
+ const list=s=>s=='L'?cn.left:cn.right;
+ o.flags=[];
+ if(o.inSide){const c=list(o.inSide);let s=c.find(x=>o.line&&x.into_station.includes(o.line));if(!s){if(o.line)o.flags.push('Line '+o.line+' has no entry from the '+(o.inSide=='L'?'left':'right')+' in the layout');s=c[0]}o.inStub=s&&s.stub}
+ if(o.outSide){const c=list(o.outSide);const tk=(o.sentTo||'').toUpperCase().split(/[\/,\s]+/);let ok=c.filter(x=>o.line&&x.out_of_station.includes(o.line));let s=ok.find(x=>tk.includes(x.station))||ok[0];if(!s){if(o.line)o.flags.push('Line '+o.line+' has no exit to the '+(o.outSide=='L'?'left':'right')+' in the layout');s=c.find(x=>tk.includes(x.station))||c[0]}o.outStub=s&&s.stub}}
+// ---------- loading
+async function load(code){
+ if(cache[code])return cache[code];
+ const f=STN.find(s=>s[0]==code)[1];
+ const [lj,ct]=await Promise.all([fetch('data/layouts/'+code+'.json').then(r=>r.json()),fetch('data/'+f).then(r=>r.text())]);
+ const L=lj,rows=parseCsv(ct).map(r=>normalise(r,L,code)).filter(Boolean);
+ assignSides(rows,L);rows.forEach(o=>pickStubs(o,L));
+ rows.forEach((o,i)=>o.i=i);
+ return cache[code]={L,rows,file:f}}
+function lanes(rows,L){ // standing position slot per line so overlapping trains do not sit on each other
+ const by={};rows.slice().sort((x,y)=>x.a-y.a).forEach(o=>{const a=by[o.line||'?']||(by[o.line||'?']=[]);let k=a.findIndex(end=>end<=o.a);if(k<0)k=a.length;a[k]=o.d+1;o.k=k%3});
+ // overlap flag: another train standing on the same line at the same time (only where both times are real)
+ Object.values(rows.reduce((m,o)=>{if(o.line)(m[o.line]||(m[o.line]=[])).push(o);return m},{})).forEach(g=>{g.sort((x,y)=>x.a-y.a);for(let i=0;i<g.length;i++)for(let j=i+1;j<g.length&&g[j].a<g[i].d;j++){if(g[j].a<g[i].d&&g[i].d>g[i].a){g[i].ov=g[j].ov=1}}})}
+async function selectStation(code,day){
+ const c=await load(code);LAY=c.L;ROWS=c.rows;ST=code;
+ const cnt={};ROWS.forEach(o=>{const d=new Date(Math.floor(o.a/1440)*864e5).toISOString().slice(0,10);o.day=d;cnt[d]=(cnt[d]||0)+1});
+ const days=Object.keys(cnt).sort();DAY=day&&cnt[day]?day:days.reduce((b,d)=>cnt[d]>cnt[b]?d:b,days[0]);
+ $('day').innerHTML=days.map(d=>`<option value="${d}"${d==DAY?' selected':''}>${new Date(d+'T00:00:00Z').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'})} (${cnt[d]})</option>`).join('');
+ setDay(DAY);history.replaceState(null,'','#'+code+'/'+DAY)}
+function setDay(d){DAY=d;const b=dnum(d)*1440;
+ DAYROWS=ROWS.filter(o=>o.day==d).map(o=>Object.assign(o,{t0:o.e-b,t1:o.a-b,t2:o.d-b,t3:o.d-b+(o.outSide?3:1)}));
+ DAYROWS.forEach(o=>{o.pa=o.t1;o.pd=o.t2});
+ lanes(DAYROWS,LAY);
+ const ids=LAY.lines.map(l=>l.id);
+ const noline=DAYROWS.some(o=>!o.line);
+ LN=ids.concat(noline?['?']:[]);
+ $('fl').innerHTML='<option value="">All lines</option>'+LN.map(l=>`<option value="${l}">${l=='?'?'Line unclear':'Line '+l}</option>`).join('');
+ $('ttl').textContent=ST+': line-wise movements, '+new Date(d+'T00:00:00Z').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
+ $('src').innerHTML='Source: <code>data/'+esc(cache[ST].file)+'</code> (hand-written register read from scans). Positions between register times are interpolated. Trains enter and leave by the neighbour connections in the station layout.';
+ $('foot').textContent='Unclear readings are marked ⚠. Rows with no line, or a line not in the layout, are listed under "Line unclear". Which neighbour a train came from is not in the register, so the entry road is the first one the layout allows for that line; the exit road follows "sent to".';
+ buildLegend();stats();log();hours();
+ const ev=DAYROWS.map(o=>o.t1).filter(v=>v>=0&&v<1440).sort((a,b)=>a-b);EV=[...new Set(ev)];
+ T=EV[0]??0;toggle(false);draw(true)}
+let LN=[],EV=[];
+// ---------- classes and colours
+const num=o=>((o.train+' '+o.desc).match(/\b\d{5}\b/)||[''])[0];
+const cls=o=>{if(o.ecr)return'--ecr';if(/goods|BOXN|BCN|BCNA|loco|light|engine|wagon/i.test(o.kind+' '+o.desc))return'--oth';const n=num(o);return !n?'--oth':n[0]=='6'?'--emu':n[0]=='5'?'--pas':'--ex'};
+const colr=o=>$('col').value=='sheet'?(/^(up|arr)/i.test(o.sheet)?'--up':'--dn'):cls(o);
+const short=o=>o.ecr?'ECR'+(num(o)?' '+num(o):''):(num(o)||(o.train||o.desc||'?').split(' ')[0].slice(0,9));
+function buildLegend(){const s=$('col').value=='sheet';$('ylg').innerHTML=s?'<span class="k" style="background:var(--up);margin-left:0"></span>Up / Arrival<span class="k" style="background:var(--dn)"></span>Down / Departure<span class="k" style="background:var(--ecr)"></span>ECR (outline)':'<span class="k" style="background:var(--ex);margin-left:0"></span>Express/Mail<span class="k" style="background:var(--emu)"></span>EMU (6xxxx)<span class="k" style="background:var(--pas)"></span>Passenger (5xxxx)<span class="k" style="background:var(--ecr)"></span>ECR (empty coaching rake)<span class="k" style="background:var(--oth)"></span>Goods/other/no number';$('ylg').innerHTML+=' · ▶ towards the right-hand neighbours, ◀ towards the left · ⚠ = verify against register · red outline = line not connected to that side in the layout'}
+// ---------- state of a train at time T
+function state(o,t){if(t<o.t0||t>=o.t3)return null;if(t<o.t1)return{z:0,f:(t-o.t0)/(o.t1-o.t0||1)};if(t<o.t2)return{z:1,f:0};return{z:2,f:(t-o.t2)/(o.t3-o.t2||1)}}
+const stateAt=state;
+// ---------- drawing the schematic
+function fit(c,h){const w=c.clientWidth,d=devicePixelRatio||1;const W=Math.round(w*d),H=Math.round(h*d);if(c.width!=W||c.height!=H){c.width=W;c.height=H;c.style.height=h+'px'}const g=c.getContext('2d');g.setTransform(d,0,0,d,0,0);g.clearRect(0,0,w,h);return[g,w]}
+function geom(w){const L=LAY,n=LN.length,sl=L.connections.left.length,sr=L.connections.right.length;
+ const rowH=Math.max(22,Math.min(44,Math.round(380/n))),stubH=17;
+ const H=Math.max(n*rowH,Math.max(sl,sr)*stubH)+34;const narrow=w<560;const col=narrow?58:84;
+ const g={w,H,rowH,col,tl:col+10,tr:w-col-10,top:26};g.cx=(g.tl+g.tr)/2;
+ g.ly={};LN.forEach((l,i)=>g.ly[l]=g.top+(H-g.top-8)*(i+.5)/n);
+ const sy=(k,m)=>g.top+(H-g.top-8)*(k+.5)/m;g.stub={};
+ L.connections.left.forEach((s,i)=>g.stub[s.stub]=[col,sy(i,sl),'L',s]);L.connections.right.forEach((s,i)=>g.stub[s.stub]=[w-col,sy(i,sr),'R',s]);return g}
+const GM={};
+function path(o,G,phase){const ly=G.ly[o.line||'?'],off=(o.k-1)*(G.tr-G.tl)*.13,x0=G.cx+off;
+ const mk=p=>{const d=[0];for(let i=1;i<p.length;i++)d.push(d[i-1]+Math.hypot(p[i][0]-p[i-1][0],p[i][1]-p[i-1][1]));return{p,d,len:d[d.length-1]||1}};
+ if(phase=='in'){if(!o.inSide)return mk([[x0,ly],[x0,ly]]);const S=G.stub[o.inStub]||[o.inSide=='L'?G.col:G.w-G.col,ly];const e=o.inSide=='L'?G.tl:G.tr;return mk([[S[0],S[1]],[e,ly],[x0,ly]])}
+ if(!o.outSide)return mk([[x0,ly],[x0,ly]]);const S=G.stub[o.outStub]||[o.outSide=='L'?G.col:G.w-G.col,ly];const e=o.outSide=='L'?G.tl:G.tr;return mk([[x0,ly],[e,ly],[S[0],S[1]]])}
+const at=(m,s)=>{let i=1;if(m.p.length<2)return m.p[0];while(i<m.p.length-1&&m.d[i]<s)i++;const k=Math.max(0,Math.min(1,(s-m.d[i-1])/((m.d[i]-m.d[i-1])||1)));return[m.p[i-1][0]+(m.p[i][0]-m.p[i-1][0])*k,m.p[i-1][1]+(m.p[i][1]-m.p[i-1][1])*k]};
+function yard(){const c=$('yard');const w=c.clientWidth;const G=GM.G=geom(w);const[g]=fit(c,G.H);
+ const txt=(t,x,y,al,f,col)=>{g.font=f||'10px system-ui';g.textAlign=al||'center';g.fillStyle=col||css('--mut');g.fillText(t,x,y)};
+ const ln=(p,col,lw,dash)=>{g.strokeStyle=col;g.lineWidth=lw;g.setLineDash(dash||[]);g.lineJoin=g.lineCap='round';g.beginPath();p.forEach((q,i)=>g[i?'lineTo':'moveTo'](q[0],q[1]));g.stroke();g.setLineDash([])};
+ const trk=css('--trk');
+ // neighbour stubs
+ Object.values(G.stub).forEach(([x,y,side,s])=>{const lab=s.station+' '+s.line;txt(lab,side=='L'?x-5:x+5,y+3,side=='L'?'right':'left','10px system-ui',css('--ink'));g.fillStyle=trk;g.beginPath();g.arc(x,y,2.5,0,7);g.fill()});
+ txt('◀ '+LAY.neighbours.left.map(s=>s.station).join(' '),2,12,'left','bold 10px system-ui');txt(LAY.neighbours.right.map(s=>s.station).join(' ')+' ▶',G.w-2,12,'right','bold 10px system-ui');txt(ST,G.cx,12,'center','bold 12px system-ui',css('--ink'));
+ // tracks
+ LN.forEach(l=>{const y=G.ly[l];if(l=='?'){ln([[G.tl,y],[G.tr,y]],trk,1,[3,5]);txt('line unclear',G.tl+2,y-3,'left')}else ln([[G.tl,y],[G.tr,y]],trk,2);
+  if(l!='?'){const L=LAY.lines.find(x=>x.id==l);txt(l,G.tl+2,y-3,'left','bold 10px system-ui',css('--ink'));if(L&&L.platforms.length){const s=L.platforms.join('/');g.fillStyle=css('--bd');g.beginPath();g.roundRect(G.tr-g.measureText(s).width-14,y-14,g.measureText(s).width+10,11,3);g.fill();txt(s,G.tr-4,y-5,'right','9px system-ui')}}});
+ // stub-to-track links that exist in the layout (faint)
+ const cn=LAY.connections;g.globalAlpha=.16;[['L',cn.left],['R',cn.right]].forEach(([sd,arr])=>arr.forEach(s=>{const S=G.stub[s.stub];new Set(s.lr.concat(s.rl)).forEach(l=>{const y=G.ly[l];if(y!=null)ln([[S[0],S[1]],[sd=='L'?G.tl:G.tr,y]],trk,1)})}));g.globalAlpha=1;
+ // trains
+ const tags=[];
+ DAYROWS.forEach(o=>{const s=stateAt(o,T);if(!s)return;const col=css(colr(o)),y=G.ly[o.line||'?'];if(y==null)return;
+  let m,p;if(s.z==0){m=path(o,G,'in');p=m.len*s.f}else if(s.z==1){m=path(o,G,'in');p=m.len}else{m=path(o,G,'out');p=m.len*s.f}
+  g.globalAlpha=s.z==0?Math.max(.25,Math.min(1,s.f*4)):s.z==2?Math.max(.2,1-s.f*s.f):1;
+  const body=[];const L=Math.min(44,G.tr-G.tl);for(let i=0;i<=6;i++){const q=Math.max(0,p-L*i/6);body.push(at(m,q))}
+  if(s.z==1&&o.inSide){const dx=o.inSide=='L'?-1:1;const h=body[0];for(let i=0;i<=6;i++)body[i]=[h[0]+dx*L*i/6,h[1]]}
+  ln(body,o.flags.length?css('--blk'):col,o.ecr?5:7);if(o.ecr)ln(body,css('--card'),2);const h=body[0];g.fillStyle=col;g.beginPath();g.arc(h[0],h[1],5,0,7);g.fill();if(o.flags.length){g.strokeStyle=css('--blk');g.lineWidth=2;g.stroke()}
+  tags.push({x:h[0],y:h[1]-9,col,t:(o.verify?'⚠':'')+short(o)+(o.outSide=='R'?' ▶':o.outSide=='L'?' ◀':''),z:s.z});g.globalAlpha=1});
+ const used=[];tags.forEach(t=>{g.font='bold 10px system-ui';const tw=g.measureText(t.t).width+8;const x=Math.max(tw/2,Math.min(G.w-tw/2,t.x));let y=t.y,n=0;while(n++<6&&used.some(u=>Math.abs(u.x-x)<(u.w+tw)/2&&Math.abs(u.y-y)<12))y-=12;used.push({x,y,w:tw});
+  g.fillStyle=t.col;g.beginPath();g.roundRect(x-tw/2,y-9,tw,12,4);g.fill();txt(t.t,x,y,'center','bold 10px system-ui','#fff')})}
+// ---------- tables, charts
+const held=o=>o.t2-o.t1;
+function nowT(){const a=DAYROWS.filter(o=>stateAt(o,T));$('now').innerHTML='<tr><th>Line</th><th>Train</th><th>Sheet</th><th>Position</th><th>Via</th><th>Arrived</th><th>Leaves</th></tr>'+(a.length?a.map(o=>{const s=stateAt(o,T);const p=s.z==1?'On the line':s.z==0?'Approaching':'Leaving';const via=s.z==1?'':(s.z==0?o.inStub:o.outStub)||'';return`<tr><td>${o.line||'?'}</td><td style="color:var(${colr(o)})"><b>${o.verify?'⚠ ':''}${esc(o.train||o.desc)}</b></td><td>${esc(o.sheet)}</td><td>${p}</td><td>${esc(via)}</td><td>${hm(o.t1)}</td><td>${hm(o.t2)}</td></tr>`}).join(''):'<tr><td colspan=7 class="mut">No train on the station at this time</td></tr>')}
+const TLx=w=>v=>46+(w-50)*v/1440;
+function timeline(){const c=$('tl'),n=LN.length,lh=n>12?14:n>8?18:24;const[g,w]=fit(c,n*lh+22),x=TLx(w);g.font='11px system-ui';
+ LN.forEach((l,i)=>{g.fillStyle=css('--ink');g.textAlign='left';g.fillText(l=='?'?'?':l,0,i*lh+lh-4);g.fillStyle=css('--bd');g.fillRect(46,i*lh+1,w-50,lh-3)});
+ DAYROWS.forEach(o=>{const i=LN.indexOf(o.line||'?');g.fillStyle=css(colr(o));const a=Math.max(0,o.t1),b=Math.min(1440,Math.max(o.t2,o.t1+2));g.fillRect(x(a),i*lh+2,Math.max(1.5,x(b)-x(a)),lh-5)});
+ g.fillStyle=css('--mut');g.textAlign='center';for(let h=0;h<=24;h+=w<600?4:2)g.fillText(String(h).padStart(2,'0'),Math.min(x(h*60),w-8),n*lh+14);
+ g.fillStyle=css('--ink');g.fillRect(x(T)-1,0,2,n*lh)}
+function hours(){const c=$('hr');const[g,w]=fit(c,110),n=Array(24).fill(0);DAYROWS.forEach(o=>{if(o.t1>=0&&o.t1<1440)n[o.t1/60|0]++});const mx=Math.max(1,...n),bw=(w-4)/24;g.font='9px system-ui';g.textAlign='center';
+ n.forEach((v,h)=>{const bh=v/mx*78;g.fillStyle=css('--ex');g.fillRect(2+h*bw+1,94-bh,bw-2,bh);g.fillStyle=css('--ink');if(v)g.fillText(v,2+h*bw+bw/2,91-bh);g.fillStyle=css('--mut');if(w>600||h%3==0)g.fillText(h,2+h*bw+bw/2,106)})}
+function stats(){const R=DAYROWS;const sh={};R.forEach(o=>sh[o.sheet]=(sh[o.sheet]||0)+1);
+ const s=[['All movements',R.length]].concat(Object.entries(sh).map(([k,v])=>[k,v]),[['ECR',R.filter(o=>o.ecr).length],['Held over 5 min',R.filter(o=>held(o)>5).length],['Overlap on a line',R.filter(o=>o.ov).length],['Route not in layout',R.filter(o=>o.flags.length).length],['Line unclear',R.filter(o=>!o.line).length],['To verify ⚠',R.filter(o=>o.verify).length]]);
+ $('st').innerHTML=s.map(a=>`<div class="stat"><b>${a[1]}</b>${esc(a[0])}</div>`).join('');
+ $('pl').innerHTML='<tr><th>Line</th><th>Platform</th><th>Trains</th><th>ECR</th><th>Avg on line (min)</th><th>Longest (min)</th><th>Busiest hour</th></tr>'+LN.map(l=>{const a=R.filter(o=>(o.line||'?')==l);if(!a.length)return`<tr><td>${l=='?'?'unclear':l}</td><td>${esc(((LAY.lines.find(x=>x.id==l)||{}).platforms||[]).join('/'))}</td><td>0</td><td></td><td></td><td></td><td></td></tr>`;const h=Array(24).fill(0);a.forEach(o=>{if(o.t1>=0&&o.t1<1440)h[o.t1/60|0]++});const mh=h.indexOf(Math.max(...h));const hl=a.map(held);
+  return`<tr class="go" data-l="${l}"><td><b>${l=='?'?'unclear':l}</b></td><td>${esc(((LAY.lines.find(x=>x.id==l)||{}).platforms||[]).join('/'))}</td><td>${a.length}</td><td>${a.filter(o=>o.ecr).length||''}</td><td>${(hl.reduce((x,y)=>x+y,0)/a.length).toFixed(1)}</td><td>${Math.max(...hl)}</td><td>${String(mh).padStart(2,'0')}:00 (${h[mh]})</td></tr>`}).join('')}
+function log(){const l=$('fl').value,x=$('fx').value,q=$('q').value.toLowerCase();
+ const a=DAYROWS.filter(o=>(!l||(o.line||'?')==l)&&(!x||(x=='e'?o.ecr:x=='d'?held(o)>5:x=='f'?o.verify:x=='o'?o.ov:o.flags.length))&&(!q||((o.train||'')+' '+o.desc).toLowerCase().includes(q))).sort((p,r)=>p.t1-r.t1);$('cnt').textContent=a.length+' entries';
+ $('log').innerHTML='<tr><th>Line</th><th>Train</th><th>Sheet</th><th>Entered</th><th>Arrived</th><th>Left</th><th>Held</th><th>Sent to</th><th>Reg. page</th><th>Note</th></tr>'+a.map(o=>`<tr class="go" data-t="${o.t1}"><td>${o.line||'?'}${o.pf?' <span class="mut">'+esc(o.pf)+'</span>':''}</td><td${o.ecr?' style="color:var(--ecr)"':''}>${o.verify?'⚠ ':''}${esc(o.train||'')}${o.desc&&o.desc!=o.train?' <span class="mut">'+esc(o.desc.slice(0,40))+'</span>':''}</td><td>${esc(o.sheet)}</td><td>${hm(o.t0)}</td><td>${hm(o.t1)}</td><td>${hm(o.t2)}</td><td>${held(o)||''}</td><td>${esc(o.sentTo)}</td><td>${esc(o.page)}</td><td>${esc([o.flags.join('; '),o.ov?'overlaps another train on this line':'',o.guess?'side guessed from sheet':'',o.why,o.remark].filter(Boolean).join(' · '))}</td></tr>`).join('')}
+function draw(full){const t=Math.round(T*10)/10;$('clock').textContent=hm(T);$('sl').value=T;$('jt').value=hm(T);yard();timeline();if(full||Math.floor(T)!=tick){tick=Math.floor(T);nowT()}}
+function go(v){T=Math.max(0,Math.min(1439,v));draw(true)}
+function frame(ts){if(!playing)return;T+=Math.max(0,Math.min(ts-last,100))/1000*+$('spd').value;last=ts;if(T>=1439){T=1439;toggle(false)}draw();if(playing)requestAnimationFrame(frame)}
+function toggle(p){playing=p;$('play').textContent=p?'⏸ Pause':'▶ Play';if(p){if(T>=1439)T=0;last=performance.now();requestAnimationFrame(frame)}}
+$('play').onclick=()=>toggle(!playing);
+$('next').onclick=()=>go(EV.find(v=>v>T+.01)??T);$('prev').onclick=()=>go([...EV].reverse().find(v=>v<T-.01)??0);
+$('sl').oninput=e=>go(+e.target.value);$('jt').onchange=e=>{const[h,m]=e.target.value.split(':');go(h*60+ +m)};
+$('tl').onclick=e=>{const b=e.target.getBoundingClientRect();go(Math.round((e.clientX-b.left-46)/(b.width-50)*1440))};
+$('log').onclick=e=>{const tr=e.target.closest('tr.go');if(tr){go(+tr.dataset.t);$('yard').scrollIntoView({behavior:'smooth',block:'center'})}};
+$('pl').onclick=e=>{const tr=e.target.closest('tr.go');if(tr){$('fl').value=tr.dataset.l;log();$('log').scrollIntoView({behavior:'smooth'})}};
+$('fl').onchange=$('fx').onchange=$('q').oninput=log;$('col').onchange=()=>{buildLegend();draw(true);timeline()};
+$('stn').innerHTML=STN.map(s=>`<option>${s[0]}</option>`).join('');
+$('stn').onchange=()=>{location.hash=$('stn').value};$('day').onchange=()=>{setDay($('day').value);history.replaceState(null,'','#'+ST+'/'+DAY)};
+addEventListener('resize',()=>{if(ST){draw(true);hours()}});
+async function fromHash(){const [s,d]=location.hash.slice(1).split('/');const code=STN.some(x=>x[0]==s)?s:'SBB';$('stn').value=code;
+ try{await selectStation(code,d);const first=EV.find(v=>v>=0);if(first!=null)go(Math.max(0,first-1))}catch(e){$('src').textContent='Could not load register data here. Open the site from GitHub Pages or a local web server. '+e}}
+addEventListener('hashchange',()=>{const[s,d]=location.hash.slice(1).split('/');if(s!=ST||d!=DAY)fromHash()});fromHash();
+</script></body></html>
