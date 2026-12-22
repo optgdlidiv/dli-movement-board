@@ -15,7 +15,7 @@ th{position:sticky;top:0;background:var(--card)}tr.go{cursor:pointer}.tbl{max-he
 .k{display:inline-block;width:10px;height:10px;border-radius:2px;margin:0 3px 0 10px}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:6px}.stat{border:1px solid var(--bd);border-radius:8px;padding:6px}.stat b{font-size:20px;display:block}
 .nav{margin:2px 0}.jump{padding:5px 10px;border:1px solid var(--bd);border-radius:7px;text-decoration:none;font-size:12px;background:var(--card)}tr.tot td{font-weight:700;border-top:2px solid var(--bd)}td.n,th.n{text-align:right}td.z{color:var(--mut)}
-.top{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.top select{font-weight:600}
+tr.grp td{font-weight:700;background:var(--bg)}td.l,th.l{text-align:left}.top{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.top select{font-weight:600}
 </style></head><body><main>
 <div class="top"><a href="index.html">◂ Dashboard</a><select id="stn" aria-label="Station"></select><select id="day" aria-label="Date"></select></div>
 <h1 id="ttl">Line-wise movement simulator</h1>
@@ -39,7 +39,14 @@ th{position:sticky;top:0;background:var(--card)}tr.go{cursor:pointer}.tbl{max-he
  <div class="stats" id="st"></div>
  <h2 style="margin-top:10px" id="plh">Line by line</h2><div class="tbl" style="max-height:none"><table id="pl"></table></div>
  <div class="mut" style="margin-top:6px">Arrivals by hour of day (whole period)</div><canvas id="hr"></canvas></div>
-<div class="card" id="ecrcard"><h2>ECR (empty coaching rake) movement</h2><div class="mut" id="ecw"></div>
+<div class="card" id="ltcard"><h2 id="lth">Line-wise movement by type</h2><div class="mut" id="ltn"></div>
+ <div class="tbl" style="max-height:none"><table id="lt"></table></div><div class="mut" id="ltb" style="margin-top:6px"></div></div>
+<div class="card" id="eecard"><h2>Entry and exit of the station</h2><div class="mut" id="een"></div>
+ <div class="stats" id="ees" style="margin-top:6px"></div>
+ <h2 style="margin-top:10px">By side</h2><div class="tbl" style="max-height:none"><table id="ee1"></table></div>
+ <h2 style="margin-top:10px" id="ee2h">By station line and side</h2><div class="tbl" style="max-height:none"><table id="ee2"></table></div>
+ <h2 style="margin-top:10px">By road (neighbouring station line)</h2><div class="tbl" style="max-height:none"><table id="ee3"></table></div></div>
+<div class="card" id="ecrcard"><h2>ECR (empty coaching rake) and LE (light engine) movement</h2><div class="mut" id="ecw"></div>
  <div class="stats" id="ecs" style="margin-top:6px"></div>
  <h2 style="margin-top:10px" id="ecbh"></h2><div class="tbl" style="max-height:none"><table id="ecb"></table></div>
  <div class="mut" style="margin-top:6px">ECR arrivals by hour of day</div><canvas id="ehr"></canvas>
@@ -101,13 +108,32 @@ function pickStubs(o,L){const cn=L.connections;
  o.flags=[];
  if(o.inSide){const c=list(o.inSide);let s=c.find(x=>o.line&&x.into_station.includes(o.line));if(!s){if(o.line)o.flags.push('Line '+o.line+' has no entry from the '+(o.inSide=='L'?'left':'right')+' in the layout');s=c[0]}o.inStub=s&&s.stub}
  if(o.outSide){const c=list(o.outSide);const tk=(o.sentTo||'').toUpperCase().split(/[\/,\s]+/);let ok=c.filter(x=>o.line&&x.out_of_station.includes(o.line));let s=ok.find(x=>tk.includes(x.station))||ok[0];if(!s){if(o.line)o.flags.push('Line '+o.line+' has no exit to the '+(o.outSide=='L'?'left':'right')+' in the layout');s=c.find(x=>tk.includes(x.station))||c[0]}o.outStub=s&&s.stub}}
+// ---------- type of movement: Mail / EMU / Pass / Goods / ECR-LE, decided from the train number series and the words in the register
+const TYPES=['Mail','EMU','Pass','Goods','ECR/LE'];
+function classify(o){
+ const tr=(o.train||'').trim(),de=o.desc||'',tx=(tr+' '+de).toUpperCase(),kd=(o.kind||'').toLowerCase();
+ const set=(c,b)=>{o.cls=c;o.cb=b;o.le=c=='ECR/LE'&&!o.ecr};
+ if(o.ecr)return set('ECR/LE','ecr');
+ if(/engine|loco|light/.test(kd)||/^(LE|L\/E|E\/E|E\/L|T\/E|LIGHT|ELEC)\b/i.test(tr)||/LIGHT ENGINE|\bL\/E\b|\bE\/L\b|\bE\/E\b|\bT\/E\b/.test(tx))return set('ECR/LE','le');
+ if(/goods|^goods/.test(kd)||/GOODS|BOXN|BOX\b|BCN|BTPN|BOST|\bMKS\b|BRN|BXN|W\/C|JUGGLER|SHUNT|TOWER/.test(tx)||/^\d{5}[A-Z]/.test(tr))return set('Goods','kw');
+ const m=/(\d{5})/.exec(tr);
+ if(m){const d=m[1][0];return set(d=='5'?'Pass':'36'.includes(d)||d=='4'?'EMU':'Mail','num')}
+ if(/EMU|MEMU|DEMU|RAIL ?CAR|\bAGC\b/.test(tx))return set('EMU','kw');
+ if(/\bPAX\b|PASS/.test(tx))return set('Pass','kw');
+ if(/\bSPL\b|OMS|SPECIAL/.test(tx)||kd=='coaching')return set('Mail','kw');
+ return set('Goods','nonum')}
+const ROM={I:1,II:2,III:3,IV:4,V:5};
+function roadOf(o,L){ // "GZB line IV" in the remark: which neighbouring station and line the train used
+ const all=[...L.neighbours.left.map(x=>['L',x.station]),...L.neighbours.right.map(x=>['R',x.station])];
+ const m=new RegExp('\\b('+all.map(x=>x[1]).join('|')+')\\s+line\\s+(IV|III|II|I|V|\\d+)\\b','i').exec(o.remark||'');
+ if(!m)return null;const st=m[1].toUpperCase(),n=ROM[m[2].toUpperCase()]||+m[2];return{st,n,side:all.find(x=>x[1]==st)[0]}}
 // ---------- loading
 async function load(code){
  if(cache[code])return cache[code];
  const f=STN.find(s=>s[0]==code)[1];
  const [lj,ct]=await Promise.all([fetch('data/layouts/'+code+'.json').then(r=>r.json()),fetch('data/'+f).then(r=>r.text())]);
  const L=lj,rows=parseCsv(ct).map(r=>normalise(r,L,code)).filter(Boolean);
- assignSides(rows,L);rows.forEach(o=>pickStubs(o,L));
+ assignSides(rows,L);rows.forEach(o=>pickStubs(o,L));rows.forEach(o=>{classify(o);o.road=roadOf(o,L)});
  rows.forEach((o,i)=>{o.i=i;o.st=code;o.day=new Date(Math.floor(o.a/1440)*864e5).toISOString().slice(0,10)});
  {const by={};rows.forEach(o=>(by[o.day]||(by[o.day]=[])).push(o));Object.values(by).forEach(g=>lanes(g,L))}
  return cache[code]={L,rows,file:f}}
@@ -234,16 +260,78 @@ async function renderSummary(){
   $('pl').innerHTML='<tr><th>Station</th><th class="n">Trains</th>'+dcols+'<th class="n">Per day</th><th class="n">ECR</th><th class="n">Held over 5 min</th><th class="n">To verify</th><th class="n">Line unclear</th></tr>'+rows.join('')}
  if(!W.length)$('pl').innerHTML='<tr><td class="mut">No register rows in this period.</td></tr>';
  // ECR
- const E=W.filter(o=>o.ecr).sort((x,y)=>x.a-y.a),eh=E.map(o=>o.d-o.a);
- $('ecw').textContent=E.length?'Empty coaching rakes found in the register rows of this period ('+who+'). A row counts as ECR when the train or description starts with "ECR" or the type is ECR; a rake not written that way is not counted.':'No ECR rows in this period.';
- tiles('ecs',[['ECR movements',E.length],['Share of all',W.length?(100*E.length/W.length).toFixed(1)+'%':'–']].concat(nd>1?[['ECR per day',(E.length/nd).toFixed(1)]]:[],[[SCOPE=='all'?'Stations with ECR':'Lines used',new Set(E.map(o=>SCOPE=='all'?o.st:o.line||'?')).size],['Avg held (min)',E.length?(sumOf(eh)/E.length).toFixed(1):'–'],['Longest held (min)',E.length?Math.max(...eh):'–'],['ECR held over 5 min',eh.filter(v=>v>5).length],['ECR to verify ⚠',E.filter(o=>o.verify).length]]));
+ const E=W.filter(o=>o.cls=='ECR/LE').sort((x,y)=>x.a-y.a),eh=E.map(o=>o.d-o.a);
+ $('ecw').textContent=E.length?'Empty coaching rakes (ECR) and light engines (LE) in the register rows of this period ('+who+'). ECR = the train or description starts with "ECR" or the type is ECR. LE = type Engine/Loco, or written E/E, L/E, E/L, T/E or light engine. A rake or engine not written that way is not counted. Clear = sent time + 3 min (estimate, the register has no clear time); * = next day.':'No ECR or LE rows in this period.';
+ tiles('ecs',[['ECR / LE movements',E.length],['of which ECR',E.filter(o=>o.ecr).length],['of which LE',E.filter(o=>!o.ecr).length],['Share of all',W.length?(100*E.length/W.length).toFixed(1)+'%':'–']].concat(nd>1?[['ECR per day',(E.length/nd).toFixed(1)]]:[],[[SCOPE=='all'?'Stations with ECR/LE':'Lines used',new Set(E.map(o=>SCOPE=='all'?o.st:o.line||'?')).size],['Avg held (min)',E.length?(sumOf(eh)/E.length).toFixed(1):'–'],['Longest held (min)',E.length?Math.max(...eh):'–'],['Held over 5 min',eh.filter(v=>v>5).length],['To verify ⚠',E.filter(o=>o.verify).length]]));
  const key=SCOPE=='all'?o=>o.st:o=>o.line||'?';
  const ks=[...new Set(E.map(key))].sort((a,b)=>E.filter(o=>key(o)==b).length-E.filter(o=>key(o)==a).length);
- $('ecbh').textContent='ECR by '+(SCOPE=='all'?'station':'line');
- $('ecb').innerHTML=ks.length?'<tr><th>'+(SCOPE=='all'?'Station':'Line')+'</th><th class="n">ECR</th>'+dcols+'<th class="n">Avg held (min)</th><th class="n">Longest (min)</th></tr>'+ks.map(k=>{const a=E.filter(o=>key(o)==k),h=a.map(o=>o.d-o.a);return`<tr><td><b>${k=='?'?'unclear':esc(k)}</b></td><td class="n"><b>${a.length}</b></td>${dcell(a)}<td class="n">${(sumOf(h)/a.length).toFixed(1)}</td><td class="n">${Math.max(...h)}</td></tr>`}).join(''):'<tr><td class="mut">No ECR.</td></tr>';
+ $('ecbh').textContent='ECR / LE by '+(SCOPE=='all'?'station':'line');
+ $('ecb').innerHTML=ks.length?'<tr><th>'+(SCOPE=='all'?'Station':'Line')+'</th><th class="n">ECR/LE</th>'+dcols+'<th class="n">Avg held (min)</th><th class="n">Longest (min)</th></tr>'+ks.map(k=>{const a=E.filter(o=>key(o)==k),h=a.map(o=>o.d-o.a);return`<tr><td><b>${k=='?'?'unclear':esc(k)}</b></td><td class="n"><b>${a.length}</b></td>${dcell(a)}<td class="n">${(sumOf(h)/a.length).toFixed(1)}</td><td class="n">${Math.max(...h)}</td></tr>`}).join(''):'<tr><td class="mut">No ECR/LE.</td></tr>';
  const cap=300;
- $('ecl').innerHTML=E.length?'<tr><th>Date</th>'+(SCOPE=='all'?'<th>Station</th>':'')+'<th>Train</th><th>Line</th><th>Arrived</th><th>Left</th><th class="n">Held</th><th>Sent to</th><th>Note</th></tr>'+E.slice(0,cap).map(o=>`<tr class="go" data-s="${o.st}" data-d="${o.day}" data-t="${o.t1??''}"><td>${dlab(o.day)}</td>${SCOPE=='all'?'<td>'+o.st+'</td>':''}<td style="color:var(--ecr)">${o.verify?'⚠ ':''}${esc(o.train||'')}${o.desc&&o.desc!=o.train?' <span class="mut">'+esc(o.desc.slice(0,40))+'</span>':''}</td><td>${o.line||'?'}${o.pf?' <span class="mut">'+esc(o.pf)+'</span>':''}</td><td>${hm(o.a)}</td><td>${hm(o.d)}</td><td class="n">${o.d-o.a||''}</td><td>${esc(o.sentTo)}</td><td>${esc([o.why,o.remark].filter(Boolean).join(' · '))}</td></tr>`).join('')+(E.length>cap?`<tr><td class="mut" colspan="9">First ${cap} of ${E.length} shown.</td></tr>`:''):'';
+ const dirOf=o=>/^down/i.test(o.sheet)?'DN':/^up/i.test(o.sheet)?'UP':o.sheet;
+ const tm=(o,t)=>{const x=hm(t);return t-dnum(o.day)*1440>=1440?x+'*':x};
+ const roadTxt=o=>o.road?o.road.st+' '+o.road.n:'';
+ $('ecl').innerHTML=E.length?'<tr><th>#</th>'+(nd>1?'<th>Date</th>':'')+(SCOPE=='all'?'<th>Station</th>':'')+'<th>ECR/LE as entered</th><th>Dir</th><th>Line</th><th>Road</th><th>In</th><th>At station</th><th>Sent</th><th>Clear</th><th>Sent to</th><th>Note</th></tr>'+E.slice(0,cap).map((o,k)=>`<tr class="go" data-s="${o.st}" data-d="${o.day}" data-t="${o.t1??''}"><td>${k+1}</td>${nd>1?'<td>'+dlab(o.day)+'</td>':''}${SCOPE=='all'?'<td>'+o.st+'</td>':''}<td style="color:var(--ecr)">${o.verify?'⚠ ':''}${esc(o.desc&&o.desc.toUpperCase().includes((o.train||'').toUpperCase())?o.desc.slice(0,50):(o.train||'')+(o.desc?' '+o.desc.slice(0,40):''))}${o.le?' <span class="mut">(LE)</span>':''}</td><td>${esc(dirOf(o))}</td><td>${o.line||'?'}${o.pf?' <span class="mut">'+esc(o.pf)+'</span>':''}</td><td>${esc(roadTxt(o))}</td><td>${tm(o,o.e)}</td><td>${tm(o,o.a)}</td><td>${tm(o,o.d)}</td><td>${tm(o,o.d+(o.outSide?3:1))}</td><td>${esc(o.sentTo)}</td><td>${esc([o.why,o.remark].filter(Boolean).join(' · '))}</td></tr>`).join('')+(E.length>cap?`<tr><td class="mut" colspan="12">First ${cap} of ${E.length} shown.</td></tr>`:''):'';
+ renderTypes(W,SCOPE,who,nd);
  SUM={hr:hrs(W),ehr:hrs(E)};charts()}
+// ---------- line-wise table by type, split Down / Up
+const sheetName=x=>/^down/i.test(x)?'DN (Down)':/^up/i.test(x)?'UP (Up)':x||'Other';
+const sheetRank=x=>/^down|^arr/i.test(x)?0:/^up|^dep/i.test(x)?1:2;
+const tcells=a=>TYPES.map(t=>{const v=a.filter(o=>o.cls==t).length;return`<td class="n${v?'':' z'}">${v||'·'}</td>`}).join('')+`<td class="n"><b>${a.length}</b></td>`;
+function renderTypes(W,scope,who,nd){
+ const lh='<tr><th>'+(scope=='all'?'Station':'Line')+'</th>'+TYPES.map(t=>'<th class="n">'+t+'</th>').join('')+'<th class="n">Total</th></tr>';
+ $('lth').textContent='Line-wise movement by type, DN and UP · '+(scope=='all'?'all stations':ST);
+ $('ltn').textContent=who+' · '+W.length+' movements'+(nd>1?' over '+nd+' days':'')+'. Follows the Period and Scope chosen in Summary. ECR/LE is kept in its own column and is not counted under Mail, EMU, Pass or Goods.';
+ const keys=scope=='all'?STN.map(s=>s[0]):LAY.lines.map(l=>l.id).concat(W.some(o=>!o.line)?['?']:[]);
+ const kf=o=>scope=='all'?o.st:(o.line||'?');
+ const sheets=[...new Set(W.map(o=>o.sheet))].sort((a,b)=>sheetRank(a)-sheetRank(b));
+ let h=lh;
+ sheets.forEach(sh=>{const a=W.filter(o=>o.sheet==sh);
+  h+=`<tr class="grp"><td colspan="7">${esc(sheetName(sh))} · ${a.length} movements</td></tr>`;
+  keys.forEach(k=>{const b=a.filter(o=>kf(o)==k);if(b.length)h+=`<tr><td>${k=='?'?'Unclear':esc(k)}</td>${tcells(b)}</tr>`});
+  h+=`<tr class="tot"><td>${esc(sheetName(sh).split(' ')[0])} total</td>${tcells(a)}</tr>`});
+ h+=`<tr class="tot"><td>Grand total</td>${tcells(W)}</tr>`;
+ $('lt').innerHTML=W.length?h:'<tr><td class="mut">No register rows in this period.</td></tr>';
+ const bs={num:'train number series',kw:'words in the name/description',nonum:'no number, so goods',ecr:'ECR in the name',le:'engine / light engine'};
+ const cb={};W.forEach(o=>cb[o.cb]=(cb[o.cb]||0)+1);
+ $('ltb').innerHTML='How each row was classified: '+Object.entries(bs).filter(x=>cb[x[0]]).map(x=>cb[x[0]]+' by '+x[1]).join(', ')+'. Rules: ECR/LE first (ECR in the name, type Engine, E/E, L/E, E/L, T/E). Then goods words (goods, BOXN, BCN, BTPN, MKS, BRN, W/C, shunt, or a number with a letter after it like 60542B). Then the 5-digit number: 1xxxx and 2xxxx Mail/Express (also 0xxxx specials and 7xxxx to 9xxxx), 5xxxx Passenger, 3xxxx, 4xxxx and 6xxxx EMU/MEMU. No number: EMU/PAX/SPL words if present, else Goods (from-to name only). DN = Down sheet, UP = Up sheet.';
+ renderEE(W,scope,who,nd)}
+// ---------- entry / exit: which side and which line trains come in and go out
+function renderEE(W,scope,who,nd){
+ const sd=s=>s=='L'?'Left':'Right';
+ const tcols=TYPES.map(t=>'<th class="n">'+t+'</th>').join('');
+ if(scope=='all'){
+  $('een').textContent='All stations: trains entering and leaving each station by side. Left and Right are as drawn in each station\'s layout.';
+  const row=a=>[a.filter(o=>o.inSide=='L').length,a.filter(o=>o.inSide=='R').length,a.filter(o=>o.outSide=='L').length,a.filter(o=>o.outSide=='R').length];
+  let h='<tr><th>Station</th><th class="n">IN from left</th><th class="n">IN from right</th><th class="n">OUT to left</th><th class="n">OUT to right</th><th class="n">Movements</th></tr>';
+  STN.forEach(x=>{const a=W.filter(o=>o.st==x[0]);h+=`<tr><td><b>${x[0]}</b></td>${row(a).map(v=>`<td class="n${v?'':' z'}">${v||'·'}</td>`).join('')}<td class="n"><b>${a.length}</b></td></tr>`});
+  $('ee1').innerHTML=h;$('ees').innerHTML='';$('ee2').innerHTML='';$('ee3').innerHTML='<tr><td class="mut">Choose "This station" for the line and road tables.</td></tr>';$('ee2h').textContent='By station line and side';return}
+ const nb=x=>LAY.neighbours[x].map(n=>n.station).join(' / ');
+ const IN=W.filter(o=>o.inSide),OUT=W.filter(o=>o.outSide);
+ $('een').textContent=ST+': left side = '+nb('left')+', right side = '+nb('right')+'. IN = train came into the station section from that side, OUT = it was sent out that way. The register records the side by the Sent to column (Up/Down sheet where not clear), so rows marked "side guessed" in the log are an estimate. '+W.filter(o=>o.guess).length+' of '+W.length+' rows here have a guessed side.';
+ tiles('ees',[['Trains IN',IN.length],['Trains OUT',OUT.length],['IN from left',W.filter(o=>o.inSide=='L').length],['IN from right',W.filter(o=>o.inSide=='R').length],['OUT to left',W.filter(o=>o.outSide=='L').length],['OUT to right',W.filter(o=>o.outSide=='R').length]]);
+ // by side
+ let h='<tr><th>Side</th><th>Neighbours</th><th>Direction</th>'+tcols+'<th class="n">Total</th></tr>';
+ ['L','R'].forEach(x=>[['IN','inSide'],['OUT','outSide']].forEach(([d,f])=>{const a=W.filter(o=>o[f]==x);h+=`<tr><td>${sd(x)}</td><td>${esc(nb(x=='L'?'left':'right'))}</td><td><b>${d}</b></td>${tcells(a)}</tr>`}));
+ $('ee1').innerHTML=W.length?h:'';
+ // by station line
+ $('ee2h').textContent='By station line and side';
+ const ls=LAY.lines.map(l=>l.id).concat(W.some(o=>!o.line)?['?']:[]);
+ h='<tr><th>Line</th><th class="n">IN from left</th><th class="n">IN from right</th><th class="n">OUT to left</th><th class="n">OUT to right</th><th class="n">Movements</th></tr>';
+ ls.forEach(l=>{const a=W.filter(o=>(o.line||'?')==l);if(!a.length)return;const v=[a.filter(o=>o.inSide=='L').length,a.filter(o=>o.inSide=='R').length,a.filter(o=>o.outSide=='L').length,a.filter(o=>o.outSide=='R').length];h+=`<tr><td><b>${l=='?'?'Unclear':l}</b></td>${v.map(x=>`<td class="n${x?'':' z'}">${x||'·'}</td>`).join('')}<td class="n"><b>${a.length}</b></td></tr>`});
+ $('ee2').innerHTML=W.length?h:'';
+ // by road: neighbour line from the remark where written, else the side's neighbours / sent-to
+ const cnt={};const add=(d,side,via,o)=>{const k=d+'|'+side+'|'+via;(cnt[k]||(cnt[k]=[])).push(o)};
+ W.forEach(o=>{
+  [['IN','inSide'],['OUT','outSide']].forEach(([d,f])=>{const sdv=o[f];if(!sdv)return;
+   let via;
+   if(o.road&&o.road.side==sdv)via=o.road.st+' line '+o.road.n;
+   else if(d=='OUT'&&o.sentTo&&o.sentTo.split(/[\/,\s]+/).filter(Boolean).some(t=>LAY.neighbours[sdv=='L'?'left':'right'].some(n=>n.station==t.toUpperCase())))via=o.sentTo+' (line not noted)';
+   else via=nb(sdv=='L'?'left':'right')+' (line not noted)';
+   add(d,sdv,via,o)})});
+ h='<tr><th>Direction</th><th>Side</th><th>Via</th>'+tcols+'<th class="n">Total</th></tr>';
+ Object.keys(cnt).sort((a,b)=>{const[da,sa,va]=a.split('|'),[db,sb,vb]=b.split('|');return (da==db?0:da=='IN'?-1:1)||(sa==sb?0:sa=='L'?-1:1)||va.localeCompare(vb,undefined,{numeric:true})}).forEach(k=>{const[d,sx,via]=k.split('|');h+=`<tr><td><b>${d}</b></td><td>${sd(sx)}</td><td>${esc(via)}</td>${tcells(cnt[k])}</tr>`});
+ $('ee3').innerHTML=W.length?h:''}
 function log(){const l=$('fl').value,x=$('fx').value,q=$('q').value.toLowerCase();
  const a=DAYROWS.filter(o=>(!l||(o.line||'?')==l)&&(!x||(x=='e'?o.ecr:x=='d'?held(o)>5:x=='f'?o.verify:x=='o'?o.ov:o.flags.length))&&(!q||((o.train||'')+' '+o.desc).toLowerCase().includes(q))).sort((p,r)=>p.t1-r.t1);$('cnt').textContent=a.length+' entries';
  $('log').innerHTML='<tr><th>Line</th><th>Train</th><th>Sheet</th><th>Entered</th><th>Arrived</th><th>Left</th><th>Held</th><th>Sent to</th><th>Reg. page</th><th>Note</th></tr>'+a.map(o=>`<tr class="go" data-t="${o.t1}"><td>${o.line||'?'}${o.pf?' <span class="mut">'+esc(o.pf)+'</span>':''}</td><td${o.ecr?' style="color:var(--ecr)"':''}>${o.verify?'⚠ ':''}${esc(o.train||'')}${o.desc&&o.desc!=o.train?' <span class="mut">'+esc(o.desc.slice(0,40))+'</span>':''}</td><td>${esc(o.sheet)}</td><td>${hm(o.t0)}</td><td>${hm(o.t1)}</td><td>${hm(o.t2)}</td><td>${held(o)||''}</td><td>${esc(o.sentTo)}</td><td>${esc(o.page)}</td><td>${esc([o.flags.join('; '),o.ov?'overlaps another train on this line':'',o.guess?'side guessed from sheet':'',o.why,o.remark].filter(Boolean).join(' · '))}</td></tr>`).join('')}
