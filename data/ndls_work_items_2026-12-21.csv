@@ -1,0 +1,6 @@
+date,from,to,item,detail,register_page,verify
+2026-12-21,,,Shift handover,"Handover notes on the Down sheet around 22:40 on 20 Dec (page 1) and around 15:20 on 21 Dec (page 5), and on the Up sheet around 06:55 (page 2). Names are not readable, so none are recorded.",5,yes
+2026-12-21,,,Line clear notes,Red notes such as LY (line clear) or EY with a train number show which train was given line clear next. They are kept in the Remark column as written.,2,yes
+2026-12-21,,,Possible swapped numbers,12003 and 12004 (Lucknow Shatabdi) and 22435 and 22436 (Vande Bharat) look to be written the other way round for arrival and departure. They are kept as written and flagged.,2,yes
+2026-12-21,,,Page order,"The 8 pages follow each other in time (Down 21:29 to 00:20, Up 01:52 to 06:58, Down 07:10 to 09:46, Up 09:40 to 12:11, Down 12:11 to 15:35, Up 15:40 to 18:03, Down 18:06 to 20:21, Up 20:08 to 23:09), so the Up and Down sheet names are the two sides of the book, not train direction. No time gaps between pages.",2,
+2026-12-21,,,Reading,Both sheets hold arrivals (cols 5 to 7) and departures (cols 12 to 16). Only the signal sent times were taken; col 7 platform times are not stored.,3,
