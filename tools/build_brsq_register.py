@@ -1,0 +1,67 @@
+#!/usr/bin/env python3
+"""Turn the hand-transcribed BRSQ double line train register rows (tools/brsq_register_rows.txt)
+into data/brsq_register_2026-12-21.csv and data/brsq_work_items_2026-12-21.csv. Edit the rows file, then rerun.
+Row format: sheet(U/D)|date|page|train|description|line|kind|arrive|depart|entered_section|remark|verify(v)
+Times are HHMM. arrive = col 6 (train reached BRSQ), depart = col 15 (train entering section signal sent),
+entered_section = col 5, line = col 8 (circled), kind = col 9 as written (ML, M, GL, DAL, EMU, E/G ...; meaning unconfirmed).
+Source is a phone photo of 4 spreads, low resolution, so every row is flagged for verification.
+Up sheet (left page): DSJ -> BRSQ -> PTNR (L-R, lines 1, 2, 4). Down sheet (right page): PTNR -> BRSQ -> DSJ (R-L, lines 3, 4).
+The circled number written like 'm' on page 1 Up rows is read as line 1, circled marks on Down rows as line 3.
+Remark text after the train columns (col 18) is kept as written, mostly wagon or rake numbers.
+"""
+import csv, json, pathlib
+root = pathlib.Path(__file__).resolve().parent.parent
+rows = [l.rstrip('\n').split('|') for l in open(root/'tools/brsq_register_rows.txt', encoding='utf8') if l.strip()]
+lay = json.load(open(root/'data/layouts/BRSQ.json'))
+plat = {l['id']: '/'.join(l['platforms']) for l in lay['lines']}
+L, R = lay['connections']['left'], lay['connections']['right']
+union = lambda stubs, k: set().union(*[set(s[k]) for s in stubs])
+LR_L, LR_R, RL_R, RL_L = union(L, 'lr'), union(R, 'lr'), union(R, 'rl'), union(L, 'rl')
+hm = lambda t: t[:2] + ':' + t[2:] if t.strip() else ''
+nextday = lambda d: '%d-%02d-%02d' % (int(d[:4]), int(d[5:7]), int(d[8:]) + 1)
+out = []; sn = {'U': 0, 'D': 0}
+for r in rows:
+    assert len(r) == 12, r
+    sheet, date, page, train, desc, ln, kind, arr, dep, ent, rem, ver = r
+    sn[sheet] += 1
+    toks = [t.strip() for t in rem.split(';')]
+    term = 'T' in toks
+    orig = not arr and bool(dep)
+    ecr = train.upper().startswith('ECR') or 'ECR' in desc.upper().split()
+    eng = train in ('E/L', 'L/E') or 'engine' in desc.lower()
+    reasons = ['reading unclear'] if ver.strip() == 'v' else []
+    if ln and ln not in plat: reasons.append('line not in BRSQ layout')
+    if ln in plat:
+        ok = (LR_L & LR_R) if sheet == 'U' else (RL_L & RL_R)
+        if ln not in ok: reasons.append('line not allowed on this sheet by connection table')
+    if not ln: reasons.append('line not written')
+    if not arr and not dep: reasons.append('no times')
+    elif arr and not dep: reasons.append('departure missing')
+    ddate = date
+    if arr and dep and dep < arr:
+        if int(arr[:2]) * 60 + int(arr[2:]) - int(dep[:2]) * 60 - int(dep[2:]) > 720: ddate = nextday(date)
+        else: reasons.append('departure before arrival')
+    d = f'{desc} (terminates at BRSQ)' if term and 'terminate' not in desc else desc
+    out.append({'date': date, 'sheet': 'Up' if sheet == 'U' else 'Down', 'sn': sn[sheet], 'page': page, 'train': train,
+      'type': 'ECR' if ecr else 'Engine' if eng else 'Train', 'description': d, 'line': ln, 'platform': plat.get(ln, ''), 'code': kind,
+      'arrive': hm(arr), 'depart': hm(dep), 'depart_date': ddate if dep else '', 'entered_section': hm(ent),
+      'terminates': 'yes' if term else '', 'originates': 'yes' if orig else '',
+      'sent_to': 'PTNR' if sheet == 'U' else 'DSJ', 'remark': rem.replace('T;', '').strip(' ;') if rem != 'T' else '',
+      'verify': 'yes' if reasons else '', 'verify_reason': '; '.join(reasons)})
+out.sort(key=lambda x: (x['date'], x['arrive'] or x['depart']))
+with open(root/'data/brsq_register_2026-12-21.csv', 'w', newline='', encoding='utf8') as f:
+    w = csv.DictWriter(f, fieldnames=list(out[0])); w.writeheader(); w.writerows(out)
+work = [
+ ('2026-12-21', 'Shift handover', 'M K Singh SM took charge at 15:00 on 21 Dec (page 3 note). He was relieved at 22:00 and Deepak Kumar took over (page 4).', 3, ''),
+ ('2026-12-21', 'Staff note', 'Sh. Dilip and Lokesh at the BRSQ panel room after patrolling (page 1). Patrolling staff Rajender and Nanku arrived 04:35 and 23:15, Rajender and Manku at 01:55 on 22 Dec.', 1, 'yes'),
+ ('2026-12-21', 'Disconnection', 'Track circuit disconnections noted in red on page 3: AG1 T from 18:35 to 19:05 and IT term 19:20 to 19:50, and on the Down side 04 AT/BT 16:15 to 16:45 (numbers partly legible).', 3, 'yes'),
+ ('2026-12-22', 'Block', 'Block notes on 22 Dec (Up/Down line, between SWNR and ONKP?) at about 23:55 to 03:20. Details not legible.', 4, 'yes'),
+ ('2026-12-21', 'Note', 'ECR 06574 for CDG passed Up at 11:02 on line 2. NZM register shows it left NZM at 10:35.', 1, ''),
+ ('2026-12-21', 'Data gap', 'No Up rows between 14:10 and 16:17 and the Down sheet has a gap near 14:25 to 15:12 in the photos supplied.', 2, 'yes'),
+]
+with open(root/'data/brsq_work_items_2026-12-21.csv', 'w', newline='', encoding='utf8') as f:
+    w = csv.writer(f); w.writerow(['date', 'from', 'to', 'item', 'detail', 'register_page', 'verify'])
+    for d, item, det, pg, v in work: w.writerow([d, '', '', item, det, pg, v])
+print(len(out), 'rows;', sn['U'], 'up,', sn['D'], 'down;', sum(1 for o in out if o['verify']), 'flagged;', sum(1 for o in out if o['type']=='ECR'), 'ECR;', sum(1 for o in out if o['terminates']), 'terminate;', sum(1 for o in out if o['originates']), 'originate')
+for o in out:
+    if 'allowed' in o['verify_reason'] or 'before' in o['verify_reason'] or 'not in' in o['verify_reason'] or 'missing' in o['verify_reason']: print(' check', o['sheet'], o['train'], o['line'], o['arrive'], o['depart'], o['verify_reason'])
