@@ -1,0 +1,131 @@
+date,sheet,sn,page,train,type,description,line,platform,code,arrive,depart,depart_date,entered_section,terminates,originates,sent_to,remark,verify,verify_reason
+2026-12-21,Up,1,1,ECR 05943,ECR,ECR 05943 to SPR,2,,IV,00:09,00:09,2026-12-21,00:05,,,DBSI,ECR,,
+2026-12-21,Down,2,1,15672,Train,15672 starting at DKZ (on hand),4,PF-1/PF-2,-,,00:11,2026-12-21,,,yes,DLI,,,
+2026-12-21,Down,1,1,54024,Train,54024 to DLI,4,PF-1/PF-2,-,00:18,00:21,2026-12-21,23:54,,,DLI,,,
+2026-12-21,Down,3,1,KDLP,Train,KDLP CH+MB starting at DKZ (on hand),6,,-,,00:29,2026-12-21,,,yes,DLI,33718 BCN,yes,reading unclear; line not allowed on this sheet by connection table
+2026-12-21,Up,2,1,SHUNT 10 coach,Train,Shunting work: SE + 10 coach to DEE,,,-,,00:35,2026-12-21,,,yes,DBSI,shunt,yes,reading unclear; line not written
+2026-12-21,Down,4,1,ECR 14049,ECR,ECR 14049 to DLI,5,,-,00:49,01:39,2026-12-21,00:26,,,DLI,ECR; waited,,
+2026-12-21,Up,3,1,12137,Train,12137 to CSMT FZR,3,PF-1/PF-2,IV,00:56,00:58,2026-12-21,00:53,,,DBSI,,,
+2026-12-21,Up,4,1,64019,Train,64019 to SSB,3,PF-1/PF-2,ML,01:06,01:07,2026-12-21,01:03,,,DBSI,,,
+2026-12-21,Down,5,1,PT-CWCN,Train,PT CWCN to NO21,6,,-,01:14,01:16,2026-12-21,00:56,,,DLI,,yes,reading unclear; line not allowed on this sheet by connection table
+2026-12-21,Up,5,1,16317,Train,16317 to SUDK,2,,III,01:27,01:27,2026-12-21,01:24,,,DBSI,,,
+2026-12-21,Down,6,1,ROK-BXG,Train,ROK BXG + JRNA,6,,-,01:35,02:01,2026-12-21,01:21,,,DLI,49261 42125,yes,reading unclear; line not allowed on this sheet by connection table
+2026-12-21,Up,6,1,ECR 22469,ECR,ECR 22469 to SSB,2,,IV,01:49,01:49,2026-12-21,01:46,,,DBSI,ECR,,
+2026-12-21,Down,7,1,SHUNT 7 coach,Train,Shunting work: SE + 7 coach DEE to OKZ,1,,-,02:16,,,,,,DLI,shunt,yes,reading unclear; line not allowed on this sheet by connection table; departure missing
+2026-12-21,Up,7,1,SHUNT 2 coach,Train,Shunting work: SE + 2 coach to DEE,,,-,,02:18,2026-12-21,,,yes,DBSI,shunt,yes,reading unclear; line not written
+2026-12-21,Up,8,1,OMS SPL,Train,OMS SPL to BTI,2,,ML,02:30,02:30,2026-12-21,02:27,,,DBSI,33050 32339 BCN,yes,reading unclear
+2026-12-21,Up,9,1,PMKM-EMT,Train,PMKM EMT BIN to TUN,2,,ML,03:10,03:10,2026-12-21,03:07,,,DBSI,,,
+2026-12-21,Up,10,1,54005,Train,54005 to BNW,3,PF-1/PF-2,IV,04:39,04:40,2026-12-21,04:36,,,DBSI,,,
+2026-12-21,Down,8,1,12138,Train,12138 to FZR CSMT,4,PF-1/PF-2,-,04:46,04:48,2026-12-21,04:42,,,DLI,,,
+2026-12-21,Down,9,1,ECR 22402,ECR,ECR 22402 shunt DEE to OKZ,1,,-,05:43,,,05:37,,,DLI,ECR; shunt,yes,reading unclear; line not allowed on this sheet by connection table; departure missing
+2026-12-21,Up,12,1,ECR 22402,ECR,ECR 22402 shunt to DEE,,,-,,05:45,2026-12-21,,,yes,DBSI,ECR; shunt,yes,reading unclear; line not written
+2026-12-21,Up,11,1,ECR 20155,ECR,ECR 20155 to TKD,2,,IV,05:46,05:46,2026-12-21,05:42,,,DBSI,ECR,,
+2026-12-21,Up,13,1,12555,Train,12555 to BTI,2,,IV,06:06,06:06,2026-12-21,06:03,,,DBSI,,,
+2026-12-21,Down,10,1,64908,Train,64908 to SSB BVH,4,PF-1/PF-2,ML,06:21,06:29,2026-12-21,06:16,,,DLI,,,
+2026-12-21,Down,11,1,ECR 22481,ECR,ECR 22481 shunt DEE to OKZ,1,,-,06:45,,,06:35,,,DLI,ECR; shunt,yes,reading unclear; line not allowed on this sheet by connection table; departure missing
+2026-12-21,Up,15,1,ECR 22481,ECR,ECR 22481 shunt to DEE,,,-,,06:50,2026-12-21,,,yes,DBSI,ECR; shunt,yes,reading unclear; line not written
+2026-12-21,Down,12,1,74012,Train,74012 to RK,4,PF-1/PF-2,ML,06:53,06:54,2026-12-21,06:47,,,DLI,,,
+2026-12-21,Up,14,1,ECR 20805,ECR,ECR 20805 to DEE,3,PF-1/PF-2,III,06:58,07:38,2026-12-21,06:54,,,DBSI,ECR; waited,yes,reading unclear
+2026-12-21,Down,13,1,15910,Train,15910 to LUH DBRG,4,PF-1/PF-2,ML,07:01,07:10,2026-12-21,06:56,,,DLI,,,
+2026-12-21,Up,16,1,12381,Train,12381 to HWH SSB,3,PF-1/PF-2,III,07:18,07:18,2026-12-21,07:15,,,DBSI,,,
+2026-12-21,Up,17,1,22485,Train,22485 to NDLS MOHA,3,PF-1/PF-2,ML,07:27,07:33,2026-12-21,07:24,,,DBSI,,,
+2026-12-21,Up,18,3,14342,Train,14342 to DDN SSB,3,PF-1/PF-2,IV,07:52,07:52,2026-12-21,07:46,,,DBSI,,,
+2026-12-21,Up,19,3,ECR 12621,ECR,ECR 12621 to DEE,2,,ML,08:26,08:32,2026-12-21,08:21,,,DBSI,ECR,yes,reading unclear
+2026-12-21,Down,14,3,14737,Train,14737 to BNN TKD,4,PF-1/PF-2,M/L,08:32,08:33,2026-12-21,08:28,,,DLI,,,
+2026-12-21,Down,15,3,ECR 12621,ECR,ECR 12621 DEE to DKZ for shunting movement,1,,-,08:35,,,08:25,,,DLI,ECR; shunt,yes,reading unclear; line not allowed on this sheet by connection table; departure missing
+2026-12-21,Up,21,3,ECR 12450,ECR,ECR 12450 shunt to DEE via 38,1,,-,,08:38,2026-12-21,,,yes,DBSI,ECR; shunt,yes,reading unclear
+2026-12-21,Up,20,3,ECR 12417,ECR,ECR 12417 to SSB,3,PF-1/PF-2,ML,08:39,08:39,2026-12-21,08:35,,,DBSI,ECR,,
+2026-12-21,Down,16,3,14727,Train,14727 to TKJ SGNR,4,PF-1/PF-2,M/L,08:43,08:44,2026-12-21,08:40,,,DLI,,,
+2026-12-21,Up,22,3,ECR 15565,ECR,ECR 15565 (destination unclear),3,PF-1/PF-2,ML,08:52,08:52,2026-12-21,08:48,,,DBSI,ECR,yes,reading unclear
+2026-12-21,Down,17,3,64992,Train,64992 to JIND NDLS,4,PF-1/PF-2,IV,09:10,09:35,2026-12-21,09:07,,,DLI,waited about 25 min,yes,reading unclear
+2026-12-21,Up,23,3,64111,Train,64111 to KRJ SSB,3,PF-1/PF-2,ML,09:20,09:21,2026-12-21,09:17,,,DBSI,,,
+2026-12-21,Up,24,3,14117,Train,14117 Kalindi Express to PR,3,PF-1/PF-2,ML,09:33,09:35,2026-12-21,09:30,,,DBSI,,,
+2026-12-21,Down,19,3,SHUNT DEE,Engine,Engine for shunt from DEE to DKZ,1,,-,09:36,,,09:31,,,DLI,shunt,yes,reading unclear; line not allowed on this sheet by connection table; departure missing
+2026-12-21,Up,25,3,SHUNT DEE,Train,Shunt to DEE via 38,1,,-,,09:40,2026-12-21,,,yes,DBSI,shunt,yes,reading unclear
+2026-12-21,Down,18,3,54424,Train,54424 to HSR NDLS,4,PF-1/PF-2,M/L,09:43,09:45,2026-12-21,09:28,,,DLI,,,
+2026-12-21,Up,26,3,14030,Train,14030 to MUT SGNR,3,PF-1/PF-2,ML,09:45,09:46,2026-12-21,09:42,,,DBSI,,,
+2026-12-21,Down,20,3,PPSP,Train,PPSP SMQL diesel to NDLS,6,,M/L,10:05,11:28,2026-12-21,09:53,,,DLI,43279; long halt,yes,reading unclear; line not allowed on this sheet by connection table
+2026-12-21,Up,27,3,02417,Train,02417 to PRYJ SSB,3,PF-1/PF-2,ML,10:06,10:06,2026-12-21,10:01,,,DBSI,,,
+2026-12-21,Up,28,3,64015,Train,64015 to BVH SSB,3,PF-1/PF-2,ML,10:18,10:19,2026-12-21,10:15,,,DBSI,,,
+2026-12-21,Up,29,3,64815,Train,64815 to JIND NDLS,3,PF-1/PF-2,ML,10:28,10:29,2026-12-21,10:25,,,DBSI,,,
+2026-12-21,Down,21,3,64012,Train,64012 to SSB PWL,4,PF-1/PF-2,M/L,10:34,10:35,2026-12-21,10:31,,,DLI,,,
+2026-12-21,Up,30,3,64109,Train,64109 to DKDE SSB,3,PF-1/PF-2,ML,10:40,10:41,2026-12-21,10:37,,,DBSI,,,
+2026-12-21,Down,22,3,ECR 12415,ECR,ECR 12415 DEE to DKZ for shunting,1,,-,10:43,,,10:34,,,DLI,ECR; shunt,yes,reading unclear; line not allowed on this sheet by connection table; departure missing
+2026-12-21,Up,32,3,ECR 12415,ECR,ECR 12415 shunt to DEE via 38,1,,-,,10:46,2026-12-21,,,yes,DBSI,ECR; shunt,yes,reading unclear
+2026-12-21,Up,31,3,64031,Train,64031 to GZB SSB,3,PF-1/PF-2,ML,10:47,11:04,2026-12-21,10:43,,,DBSI,waited about 17 min,yes,reading unclear
+2026-12-21,Down,23,3,14024,Train,14024 to KKDE DLI,4,PF-1/PF-2,M/L,10:57,11:00,2026-12-21,10:53,,,DLI,,,
+2026-12-21,Up,33,5,ECR 12429,ECR,ECR 12429 to DLI Area,3,PF-1/PF-2,ML,11:10,11:15,2026-12-21,10:56,,,DBSI,ECR,,
+2026-12-21,Down,24,3,ECR 04006,ECR,ECR 04006 to NDLS,5,,M/L,11:18,11:20,2026-12-21,11:11,,,DLI,ECR; 42447,,
+2026-12-21,Up,34,5,ECR 74042,ECR,ECR 74042 to SSB,1,,ML,11:19,12:03,2026-12-21,11:15,,,DBSI,ECR; long halt,yes,reading unclear
+2026-12-21,Down,25,3,54032,Train,54032 to JIND DLI,4,PF-1/PF-2,M/L,11:40,11:51,2026-12-21,11:37,,,DLI,,,
+2026-12-21,Up,35,5,12439,Train,12439 to NED SGNR,3,PF-1/PF-2,ML,11:56,11:56,2026-12-21,11:52,,,DBSI,,,
+2026-12-21,Down,26,5,64112,Train,64112 to SSB DKDE,4,PF-1/PF-2,-,12:04,12:14,2026-12-21,12:00,,,DLI,,,
+2026-12-21,Down,27,5,14732,Train,14732 Kisan Express to BTI,4,PF-1/PF-2,-,12:20,12:22,2026-12-21,12:09,,,DLI,,,
+2026-12-21,Down,28,5,ECR 12413,ECR,ECR 12413 DEE to DKZ for shunting,1,,-,12:24,,,12:16,,,DLI,ECR; shunt,yes,reading unclear; line not allowed on this sheet by connection table; departure missing
+2026-12-21,Down,29,5,ECR 15308,ECR,ECR 15308 to NDLS,5,,-,12:37,13:32,2026-12-21,12:30,,,DLI,ECR; long halt,yes,reading unclear
+2026-12-21,Down,30,5,19804,Train,19804 to SRDK KOTA,4,PF-1/PF-2,-,12:48,12:54,2026-12-21,12:43,,,DLI,,,
+2026-12-21,Up,37,5,ECR 12581,ECR,ECR 12581 to DLI Area,3,PF-1/PF-2,ML,12:54,12:54,2026-12-21,12:50,,,DBSI,ECR,,
+2026-12-21,Up,38,5,ECR 12559,ECR,ECR 12559 to DLI Area,3,PF-1/PF-2,ML,13:07,13:07,2026-12-21,13:02,,,DBSI,ECR,,
+2026-12-21,Up,39,5,15305,Train,15305 to NDLS BGZ,3,PF-1/PF-2,ML,13:15,13:24,2026-12-21,13:12,,,DBSI,,yes,reading unclear
+2026-12-21,Down,31,5,12482,Train,12482 to SGNR DEE,4,PF-1/PF-2,-,13:27,13:37,2026-12-21,13:23,,,DLI,,,
+2026-12-21,Up,40,5,12481,Train,12481 to SGNR,3,PF-1/PF-2,ML,13:30,13:33,2026-12-21,13:21,,,DBSI,TOS,yes,reading unclear
+2026-12-21,Up,36,5,ECR 12413,ECR,ECR 12413 shunt to DEE via 38,1,,-,,13:34,2026-12-21,,,yes,DBSI,ECR; shunt,yes,reading unclear
+2026-12-21,Down,32,5,ECR 15565,ECR,ECR 15565 to NDLS (on hand),5,,-,14:00,16:58,2026-12-21,13:50,,,DLI,ECR; long halt,yes,reading unclear
+2026-12-21,Down,33,5,64016,Train,64016 to SSB,4,PF-1/PF-2,ML,14:54,14:56,2026-12-21,14:50,,,DLI,,,
+2026-12-21,Up,41,5,14231,Train,14231 Kisan Express to BTI,3,PF-1/PF-2,ML,15:01,15:03,2026-12-21,14:58,,,DBSI,,,
+2026-12-21,Up,42,5,ECR 12423,ECR,ECR 12423 to DSJ,1,,ML,15:20,15:34,2026-12-21,15:14,,,DBSI,ECR,,
+2026-12-21,Down,34,5,ECR 2216,ECR,ECR 2216 DEE to DKZ for shunting,1,,-,15:55,,,15:44,,,DLI,ECR; shunt,yes,reading unclear; line not allowed on this sheet by connection table; departure missing
+2026-12-21,Up,43,5,64013,Train,64013 to PWL SSB,3,PF-1/PF-2,ML,16:01,16:02,2026-12-21,15:58,,,DBSI,,,
+2026-12-21,Down,35,5,15306,Train,15306 to ROK NDLS,4,PF-1/PF-2,-,16:12,16:23,2026-12-21,16:00,,,DLI,,,
+2026-12-21,Up,44,5,54035,Train,54035 to JNU,3,PF-1/PF-2,ML,16:22,16:23,2026-12-21,16:19,,,DBSI,,,
+2026-12-21,Up,45,5,04209,Train,04209 to BSB SSB,2,,IV,16:56,16:56,2026-12-21,16:53,,,DBSI,,,
+2026-12-21,Down,36,5,12382,Train,12382 Poorva Express,4,PF-1/PF-2,ML,17:07,17:21,2026-12-21,16:59,,,DLI,,,
+2026-12-21,Down,37,7,ECR 22418,ECR,ECR 22418 to NDLS,5,,IV,17:31,17:31,2026-12-21,17:18,,,DLI,ECR,,
+2026-12-21,Down,38,7,64018,Train,64018 to SSB NDLS,4,PF-1/PF-2,ML,17:56,17:59,2026-12-21,17:53,,,DLI,,,
+2026-12-21,Down,39,7,ECR 64102,ECR,ECR 64102 to DLI,5,,ML,18:07,18:33,2026-12-21,18:02,,,DLI,ECR; waited about 26 min,yes,reading unclear
+2026-12-21,Up,46,7,14023,Train,14023 to KKDE,2,,IV,18:12,18:14,2026-12-21,18:09,,,DBSI,,,
+2026-12-21,Up,47,7,14728,Train,14728 to TKJ SGNR,3,PF-1/PF-2,ML,18:28,18:29,2026-12-21,18:25,,,DBSI,,,
+2026-12-21,Up,48,7,54423,Train,54423 to NDLS HSR,3,PF-1/PF-2,III,18:41,18:43,2026-12-21,18:38,,,DBSI,,,
+2026-12-21,Down,40,7,ECR 12418,ECR,ECR 12418 to NDLS,4,PF-1/PF-2,ML,18:42,18:46,2026-12-21,18:35,,,DLI,ECR,,
+2026-12-21,Up,49,7,64015,Train,64015 to PWL SSB,3,PF-1/PF-2,ML,18:57,19:00,2026-12-21,18:54,,,DBSI,,,
+2026-12-21,Down,41,7,ECR 20806,ECR,ECR 20806 to NDLS,4,PF-1/PF-2,III,19:00,19:00,2026-12-21,18:54,,,DLI,ECR; taken caution,,
+2026-12-21,Down,42,7,54411,Train,54411 to RE MUT,4,PF-1/PF-2,ML,19:12,19:14,2026-12-21,19:06,,,DLI,,,
+2026-12-21,Up,50,7,14738,Train,14738 to TKJ BTNL,3,PF-1/PF-2,ML,19:18,19:19,2026-12-21,19:15,,,DBSI,,,
+2026-12-21,Down,43,7,64932,Train,64932 to Jind DLI,4,PF-1/PF-2,IV,19:20,19:22,2026-12-21,19:16,,,DLI,,,
+2026-12-21,Down,44,7,ECR 74011,ECR,ECR 74011 to DLI,5,,ML,19:32,20:20,2026-12-21,19:25,,,DLI,ECR; waited about 48 min,yes,reading unclear
+2026-12-21,Down,45,7,04210,Train,04210 to SSB BSB,4,PF-1/PF-2,ML,19:40,19:40,2026-12-21,19:36,,,DLI,,,
+2026-12-21,Up,51,7,ECR 22448,ECR,ECR 22448 to SSB,2,,ML,19:45,20:25,2026-12-21,19:42,,,DBSI,ECR; waited about 40 min,yes,reading unclear
+2026-12-21,Down,46,7,DBTK-BJO,Train,DBTK BJO,6,,-,20:06,,,19:56,,,DLI,49052 BCN; departure not written,yes,reading unclear; line not allowed on this sheet by connection table; departure missing
+2026-12-21,Down,47,7,64910,Train,64910 to SSB MTJ,4,PF-1/PF-2,ML,20:19,20:44,2026-12-21,20:16,,,DLI,,yes,reading unclear
+2026-12-21,Up,52,7,64931,Train,64931 to PWL Jind,3,PF-1/PF-2,IV,20:29,20:30,2026-12-21,20:26,,,DBSI,,,
+2026-12-21,Down,48,7,ECR 22401,ECR,ECR 22401 DEE to DKZ for shunting,1,,-,20:34,,,20:26,,,DLI,ECR; shunt,yes,reading unclear; line not allowed on this sheet by connection table; departure missing
+2026-12-21,Down,49,7,12556,Train,12556 Gorakh Dham,4,PF-1/PF-2,III,20:55,20:59,2026-12-21,20:52,,,DLI,,,
+2026-12-21,Up,54,7,74011,Train,74011 to ROK,3,PF-1/PF-2,IV,20:58,20:59,2026-12-21,20:55,,,DBSI,,,
+2026-12-21,Up,53,7,ECR 22401,ECR,ECR 22401 shunt to DEE,1,,-,,21:00,2026-12-21,,,yes,DBSI,ECR; shunt,yes,reading unclear
+2026-12-21,Down,50,7,23683,Train,23683 + 23806 (2+0) SSB BCMBKC,5,,-,21:13,,,21:07,,,DLI,departure not written,yes,reading unclear; departure missing
+2026-12-21,Down,51,7,14341,Train,14341 to SSB BDM,4,PF-1/PF-2,ML,21:37,21:40,2026-12-21,21:33,,,DLI,,,
+2026-12-21,Up,55,7,16031,Train,16031 Andaman Express,3,PF-1/PF-2,ML,21:43,21:43,2026-12-21,21:40,,,DBSI,,,
+2026-12-21,Down,52,7,04164,Train,04164 to SSB NPBR,4,PF-1/PF-2,IV,21:49,21:51,2026-12-21,21:44,,,DLI,,,
+2026-12-21,Down,53,7,14118,Train,14118 Kalindi Express,4,PF-1/PF-2,ML,22:06,22:27,2026-12-21,22:03,,,DLI,long halt,yes,reading unclear
+2026-12-21,Up,56,7,12137,Train,12137 Punjab Mail,3,PF-1/PF-2,IV,22:13,22:15,2026-12-21,22:10,,,DBSI,,,
+2026-12-21,Down,54,9,14620,Train,14620 ECR? to AGTL,4,PF-1/PF-2,III,22:38,22:46,2026-12-21,22:34,,,DLI,,yes,reading unclear
+2026-12-21,Down,55,9,ECR 14035,ECR,ECR 14035 DEE to DKZ for shunting,1,,-,22:44,,,22:37,,,DLI,ECR; shunt,yes,reading unclear; line not allowed on this sheet by connection table; departure missing
+2026-12-21,Up,57,9,ECR 14035,ECR,ECR 14035 shunt to DEE,1,,-,,22:47,2026-12-21,,,yes,DBSI,ECR; shunt,yes,reading unclear
+2026-12-21,Down,56,9,12422,Train,12422 to ASR HED,4,PF-1/PF-2,III,22:55,23:04,2026-12-21,22:52,,,DLI,,,
+2026-12-21,Down,57,9,54024,Train,54024 Jind DLI,4,PF-1/PF-2,IV,23:15,23:16,2026-12-21,23:06,,,DLI,,,
+2026-12-21,Down,58,9,22486,Train,22486 to Nandi?,4,PF-1/PF-2,III,23:56,23:56,2026-12-21,23:52,,,DLI,,yes,reading unclear
+2026-12-22,Down,59,9,DBTK-BJO,Train,DBTK BJO for DSA,6,,ML,,00:15,2026-12-22,,,yes,DLI,49052 BCM; originating,yes,reading unclear; line not allowed on this sheet by connection table
+2026-12-22,Down,60,9,49157,Train,DKZ 49157 (name unclear),6,,-,00:35,,,00:16,,,DLI,,yes,reading unclear; line not allowed on this sheet by connection table; departure missing
+2026-12-22,Up,58,9,ECR 14047,ECR,ECR 14047 to SSB,2,,IV,00:41,00:41,2026-12-22,00:38,,,DBSI,ECR; TOS,yes,reading unclear
+2026-12-22,Up,59,9,64019,Train,64019 to PWL SSB,3,PF-1/PF-2,ML,00:50,00:54,2026-12-22,00:44,,,DBSI,41434 38907,yes,reading unclear
+2026-12-22,Down,61,9,FN-UTKD,Train,FN-UTKD,4,PF-1/PF-2,III,00:55,03:09,2026-12-22,00:44,,,DLI,27042 BCACBM; long halt,yes,reading unclear
+2026-12-22,Up,60,9,SLSP-PMRG,Train,SLSP-PMRG EL Boat,2,,ML,01:12,01:12,2026-12-22,01:08,,,DBSI,,yes,reading unclear
+2026-12-22,Down,63,9,ECR 04097,ECR,ECR 04097 DKZ for shunting,1,,-,01:13,,,01:07,,,DLI,ECR; shunt,yes,reading unclear; line not allowed on this sheet by connection table; departure missing
+2026-12-22,Up,61,9,ECR 04097,ECR,ECR 04097 shunt to DEE,1,,-,,01:15,2026-12-22,,,yes,DBSI,ECR; shunt,yes,reading unclear
+2026-12-22,Up,62,9,Rail Bus,Train,Rail Bus to SSB,2,,IV,01:43,01:43,2026-12-22,01:40,,,DBSI,,yes,reading unclear
+2026-12-22,Down,64,9,SHUNT ENG,Engine,Shunt engine DKZ,1,,-,02:00,,,01:57,,,DLI,shunt,yes,reading unclear; line not allowed on this sheet by connection table; departure missing
+2026-12-22,Up,63,9,SHUNT DEE,Engine,Shunt engine to DEE,1,,-,,02:02,2026-12-22,,,yes,DBSI,shunt,yes,reading unclear
+2026-12-22,Up,65,9,23608,Train,23608 + 23683 PTHR,,,-,,02:38,2026-12-22,,,yes,DBSI,departure only; line unclear,yes,reading unclear; line not written
+2026-12-22,Down,65,9,SHUNT SEEK,Train,Shunt seek line,1,,-,02:40,,,02:30,,,DLI,shunt,yes,reading unclear; line not allowed on this sheet by connection table; departure missing
+2026-12-22,Up,64,9,SHUNT DEE,Train,Shunt seek line to DEE,1,,-,,02:42,2026-12-22,,,yes,DBSI,shunt,yes,reading unclear
+2026-12-22,Down,62,9,ECR 22470,ECR,ECR 22470 to NZM,5,,ML,02:55,03:01,2026-12-22,02:52,,,DLI,ECR,yes,reading unclear
