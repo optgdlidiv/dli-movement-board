@@ -1,0 +1,11 @@
+date,from,to,item,detail,register_page,verify
+2026-12-21,,,Shift handovers,"20 Dec night shift signed off by Dilip Yadav at 2400 hrs; Ankit Kumar (SM/DBSI) took over 2400. K Chaudhary took over at 0800 (21/12/2026). Lalit Kumar (SM DBSI) took over at 1600. Page 1 closes with 'Relieved from work at 24/00'.",7,
+2026-12-21,12:10,12:50,Traffic block UP DAL,"UP DAL, 1 km between 71/PS-25 and 71/PS-31, DBSI yard, 1210 to 1250. Block cancelled at 1250.",3,yes
+2026-12-21,12:45,13:45,Traffic block UP loop line 4,"UP loop line 4, 1245 to 1345, S&M work. Block cancelled at 1345.",3,yes
+2026-12-21,13:30,14:40,Traffic block DAL/PAL ANDI to DBSI,"DAL/PAL ANDI to DBSI, work 1330 to 1440 (handwriting in red, hard to read). Block cancelled around 1445.",3,yes
+2026-12-21,13:55,14:40,Traffic block DN DAL DBSI to PTNR,"DN DAL between DBSI and PTNR, km 71/PS-32 to 71/PS-20, S&M work, 1355 to 1440. Block cancelled at 1440.",5,yes
+2026-12-21,02:20,02:25,Patrolling,"Mahender and Dinesh patrolling on time, 0220 to 0225 hrs.",6,
+2026-12-21,06:20,06:25,Patrolling,"Mahender and Dinesh patrolling on time, 0620 to 0625 hrs.",6,
+2026-12-21,23:20,,Patrolling,"Mahender and Dinesh SM on patrolling on time, 2320 hrs.",1,yes
+2026-12-21,17:14,,CRO cleared,"CRO cleared from site at 1714 hrs.",5,
+2026-12-21,,,Crossing remarks in red,"Several red notes in the remarks column read 'OTS xing ECR' or 'xing' followed by a train number (for example next to 14728, 54423, 64018, ECR 64102, 54411, 64932, 12422). They look like outer-signal stops while crossing an ECR or another train. Not read fully.",2,yes
