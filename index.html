@@ -27,6 +27,10 @@ h1{font-size:clamp(20px,2.6vw,28px);line-height:1.1;margin:0;font-stretch:112%;f
 .tag{display:inline-block;border:1px solid var(--c);color:var(--c);padding:0 8px;border-radius:3px;font-size:13px;font-weight:700;margin-right:8px}
 .clock{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
 .now{font-size:clamp(30px,4vw,42px);font-weight:800;font-stretch:125%;line-height:1;font-variant-numeric:tabular-nums}
+.daypick{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center}
+.daypick select{min-height:44px;font-weight:700;max-width:100%;min-width:0;flex:1 1 220px}
+.daypick .btn{padding:0 12px}
+.daychips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
 .btn{min-height:44px;padding:0 16px;border:1.5px solid var(--trk);background:var(--pan2);border-radius:6px;cursor:pointer;font-weight:600}
 .btn:hover{border-color:var(--ink)}
 .btn.pri{background:var(--c);border-color:var(--c);color:#06101c}
@@ -132,6 +136,7 @@ textarea{width:100%;min-height:240px;font-size:14px;font-family:ui-monospace,Con
 <div>
 <h1>DLI area control board</h1>
 <p class="sub"><span class="tag" id="tagl">Loading</span><span id="src">Loading data…</span></p>
+<div class="daypick" role="group" aria-label="Choose the day"><label class="m" for="daysel">Date</label><button class="btn" id="dprev" type="button" aria-label="Previous day">◂</button><select id="daysel" aria-label="Date of register data"></select><button class="btn" id="dnext" type="button" aria-label="Next day">▸</button></div>
 </div>
 <div class="clock" aria-label="Day clock">
 <div class="now" id="now">06:20</div>
@@ -476,8 +481,8 @@ function loadNames(){return fetch('data/train_names.csv').then(r=>{if(!r.ok)thro
 let T=380,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches,STN=null,TAB='live',SELX=null,SEL=null,lastMin=-1;
 const hms=m=>hm(m);
 const where=(t,m)=>{const S=t.S;for(let i=0;i<S.length;i++){const s=S[i];if(m>=s.oa&&m<=s.od)return{at:s.s,s}}return null};
-let DS='sample';
-function load(txt,ds){const p=parse(txt);TR=p.trains;if(ds=='real'||(ds==null&&DS=='real'))addPtnr();BAD=p.bad;DS=ds||DS;TR.forEach(t=>t.S.forEach(s=>s.x=0));analyse();
+let DS='sample',CUR='',REALTXT='';
+function load(txt,ds,pre){const p=pre||parse(txt);TR=p.trains;if(!pre)CUR='';BAD=p.bad;DS=ds||DS;TR.forEach(t=>t.S.forEach(s=>s.x=0));analyse();
  $('#src').textContent=DS=='real'?'DLI and NDLS registers for 04.12.2026 (NDLS covers 00:00 to about 16:00) and the PTNR register for 05.12.2026. Other stations have no register yet.':DS=='own'?'Rows you pasted.':'Sample data, made up to show how the screens work.';
  $('#tagl').textContent=DS=='real'?'04 Dec 2026':DS=='own'?'Your data':'Sample';
  renderHome();if(STN)renderStation();fillJList();if(location.hash=='#journey')renderJourney();drawDay();tick(true)}
@@ -520,7 +525,7 @@ function renderStation(){
  $('#conn').innerHTML=['L','R'].flatMap(side=>cn[side].map((e,i)=>`<button class="chip" type="button" data-sel="${side}:${i}" aria-pressed="${SELX&&SELX.k=='stub'&&SELX.side==side&&SELX.i==i}">${side=='L'?'◂ ':''}${esc(stubName(e))}${side=='R'?' ▸':''}</button>`)).join('')||'<span class="m">This station has no other entry or exit lines.</span>';
  $('#linesel').innerHTML='<option value="">Choose…</option>'+sd.lines.map(l=>`<option value="${esc(l.l)}"${SELX&&SELX.k=='line'&&SELX.l==l.l?' selected':''}>${esc(lbl(STN,l))}</option>`).join('');
  $('#stinfo').textContent=sd.info||'';
- $('#stdata').textContent=COV[STN]?`Register data covers ${hm(COV[STN][0])} to ${hm(COV[STN][1])}.`:'No register for this station in the loaded data. Trains shown on its entry and exit lines are estimated from the neighbouring registers.';
+ stNote();
  if(TAB=='live'){drawStatic();drawDyn();sideBoard();selText()}
  if(TAB=='timeline')renderTimeline();
  if(TAB=='analysis')renderAnalysis();
@@ -777,21 +782,21 @@ let rz;new ResizeObserver(()=>{clearTimeout(rz);rz=setTimeout(()=>{if(STN&&TAB==
 $('#load').addEventListener('click',()=>{load($('#csv').value,'own');$('#msg').textContent=`Loaded ${TR.length} trains.${BAD.length?` Skipped rows ${BAD.slice(0,8).join(', ')}${BAD.length>8?'…':''} (unknown station or no time).`:''}`});
 $('#reset').addEventListener('click',()=>{$('#csv').value=sample();load($('#csv').value,'sample');$('#msg').textContent='Sample data loaded.'});
 const REAL='data/movements_2026-12-04.csv';
-function loadReal(){return fetch(REAL).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{$('#csv').value=t;load(t,'real');$('#msg').textContent=`Loaded ${TR.length} train runs from the 04 Dec registers.`;return 1})}
+function loadReal(){return fetch(REAL).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{$('#csv').value=t;REALTXT=t;load(t,'real',parse(t));CUR='2026-12-04';$('#msg').textContent=`Loaded ${TR.length} train runs from the 04 Dec registers.`;return 1})}
 $('#real').addEventListener('click',()=>loadReal().catch(()=>{$('#msg').textContent='The 04 Dec file could not be read here. Open the site from GitHub Pages.'}));
 $('#csv').value=sample();load($('#csv').value,'sample');route();requestAnimationFrame(loop);
 
 // ---- PTNR register view (data: data/ptnr_register_2026-12-05.csv, data/ptnr_work_items_2026-12-05.csv; see tools/build_ptnr_register.py)
 var PR=null,PW=null;
 function parseCsv(t){const r=[];let f='',row=[],q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else q=false}else f+=c}else if(c=='"')q=true;else if(c==','){row.push(f);f=''}else if(c=='\n'){row.push(f);r.push(row);row=[];f=''}else if(c!='\r')f+=c}if(f||row.length){row.push(f);r.push(row)}const h=r.shift();return r.filter(x=>x.length>1).map(x=>Object.fromEntries(h.map((k,i)=>[k,x[i]||''])))}
-function loadPtnr(){return Promise.all([fetch('data/ptnr_register_2026-12-05.csv').then(r=>{if(!r.ok)throw 0;return r.text()}),fetch('data/ptnr_work_items_2026-12-05.csv').then(r=>r.ok?r.text():'')]).then(([a,b])=>{PR=parseCsv(a);PW=b?parseCsv(b):[];if(DS=='real'&&$('#csv').value)load($('#csv').value,'real');const days=[...new Set(PR.map(x=>x.date))].sort();$('#pd').innerHTML=days.map(d=>`<option value="${d}">${d}</option>`).join('');renderPtnr()}).catch(()=>{PR=null;$('#pplot').innerHTML='<p class="note">The register file could not be read here. Open the site from GitHub Pages or a local web server.</p>'})}
+function loadPtnr(){return Promise.all([fetch('data/ptnr_register_2026-12-05.csv').then(r=>{if(!r.ok)throw 0;return r.text()}),fetch('data/ptnr_work_items_2026-12-05.csv').then(r=>r.ok?r.text():'')]).then(([a,b])=>{PR=parseCsv(a);PW=b?parseCsv(b):[];if(CUR)setDay(CUR);const days=[...new Set(PR.map(x=>x.date))].sort();$('#pd').innerHTML=days.map(d=>`<option value="${d}">${d}</option>`).join('');renderPtnr()}).catch(()=>{PR=null;$('#pplot').innerHTML='<p class="note">The register file could not be read here. Open the site from GitHub Pages or a local web server.</p>'})}
 const pm=t=>t?(+t.slice(0,2))*60+(+t.slice(3,5)):null,PCOL={'Coaching':'var(--c)','Goods':'var(--g)','Loco/light':'#b79cff','Unknown':'var(--mut)'};
 // register codes -> PTNR stub names (assumption, see note under the check)
 const PIN={Up:{SL:'DEC_SOUTH',NL:'DEC_NORTH',DAL:'BRSQ_UPDAL'},Down:{UNL:'DEE_UP',SL:'DEE_SOUTH',DAL:'DBSI_DNDAL',EMU:'DBSI_DNEMU',Emu:'DBSI_DNEMU'}};
 const POUT={Up:{SL:'DEE_SOUTH',DAL:'DBSI_UPDAL',EMU:'DBSI_UPEMU'},Down:{UNL:'DEC_UP',SL:'DEC_SOUTH',NL:'DEC_NORTH',DAL:'BRSQ_DNDAL'}};
 function pstub(side,sheet,code){const L=window.LAYOUTS&&window.LAYOUTS.PTNR;if(!L)return null;const nm=(side?POUT:PIN)[sheet][code];if(!nm)return null;return [...L.connections.left,...L.connections.right].find(c=>c.stub==nm)||null}
 // PTNR register rows become train runs at PTNR so the station screen, home card and analysis show them
-function addPtnr(){if(!PR)return;const out=[];
+function addPtnr(){return;const out=[];
  for(const x of PR){const a=mm(x.arrive),d0=mm(x.depart);if(!x.train||(a==null&&d0==null))continue;
   let d=d0;if(a!=null&&d!=null&&d<a)d=Math.min(a+2,1439);
   const sg={s:'PTNR',l:x.line||'',pf:'',a,d,via:x.came_by||'',est:false,v:!!x.verify};
@@ -899,6 +904,56 @@ function renderDsj(){if(!JR){if(location.hash=='#dsj')loadDsj();return}
  $('#jtab').innerHTML=`<h3>All rows</h3><table style="border-collapse:collapse;font-size:13px"><tr>${['Sheet','SN','Train','Description','Line','Reached','Sent on','Entered section','To','Remark','Check'].map(h=>`<th style="text-align:left;padding:2px 8px">${h}</th>`).join('')}</tr>`+rows.map(x=>`<tr style="${x.verify?'opacity:.7':''}">${[x.sheet,x.sn,x.train,x.description,x.line,x.arrive,x.depart,x.entered_section,x.sent_to,x.remark,x.verify_reason].map(v=>`<td style="padding:2px 8px;white-space:nowrap">${esc(v)}</td>`).join('')}</tr>`).join('')+'</table>'}
 ['jday','jup','jdn','jecr','jvo'].forEach(i=>$('#'+i).addEventListener('change',renderDsj));
 loadDbsi();loadDsj();loadAnvt();loadReal().catch(()=>{});loadNames();loadLayouts().then(()=>{if(PR)renderPtnr();if(AR)renderAnvt();if(DR)renderDbsi();if(JR)renderDsj()});loadPtnr();
+// ---------- date picker: every day that has register data drives the whole board ----------
+let DAYRUN={};
+const dlabel=(d,long)=>new Date(d+'T00:00:00Z').toLocaleDateString('en-GB',{weekday:'short',day:'2-digit',month:'short',...(long?{year:'numeric'}:{}),timeZone:'UTC'});
+function regRuns(stn,rows,day,o){const out=[];const off=d=>!d||d==day?0:d>day?1440:-1440;
+ for(const x of rows){if(!x.train||!(x.date==day||x.depart_date==day))continue;
+  let a=mm(x.arrive),d=mm(x.depart);if(a==null&&d==null)continue;
+  if(a!=null)a+=off(x.date);if(d!=null)d+=off(x.depart_date||x.date);
+  if((a??d)>=1440||(d??a)<0)continue;
+  if(a!=null)a=Math.max(0,a);if(d!=null)d=Math.min(1439,Math.max(0,d));
+  if(a!=null&&d!=null&&d<a)d=Math.min(a+2,1439);
+  const sg={s:stn,l:x.line||'',pf:(x.platform||'').replace(/^PF-/,''),a,d,via:o.via?o.via(x):'',est:false,v:!!x.verify};
+  const t={id:x.train,ty:o.goods&&/^g/i.test(x.type)?'G':'C',S:[sg],dir:x.sheet=='Up'?'LR':'RL',v:!!x.verify,ecr:x.type=='ECR'};
+  if(sg.l){sg.oa=a??d-15;sg.od=d??a+15}else{sg.oa=a??d;sg.od=d??a}
+  out.push(t)}return out}
+function anvtRuns(day){const m=new Map(),off=d=>!d||d==day?0:d>day?1440:-1440;
+ for(const x of AR||[]){if(!x.train||x.date!=day)continue;const tm=mm(x.actual);if(tm==null)continue;const t=tm+off(x.date_actual||x.date);if(t<0||t>=1440)continue;
+  const arr=x.kind=='Arrival';let k=x.train+'|'+x.line,i=0;while(m.has(k+i)&&m.get(k+i)[arr?'a':'d']!=null)i++;k+=i;
+  const o=m.get(k)||{x,a:null,d:null};o[arr?'a':'d']=t;o.v=o.v||!!x.verify;m.set(k,o)}
+ return [...m.values()].map(o=>{let{a,d}=o;if(a!=null&&d!=null&&d<a)d=Math.min(a+2,1439);const sg={s:'ANVT',l:o.x.line||'',pf:o.x.pf||'',a,d,via:'',est:false,v:o.v};
+  if(sg.l){sg.oa=a??d-15;sg.od=d??a+15}else{sg.oa=a??d;sg.od=d??a}
+  return{id:o.x.train,ty:'C',S:[sg],dir:'LR',v:o.v,ecr:o.x.type=='ECR'}})}
+function buildDays(){DAYRUN={};const dates=new Set(['2026-12-04']);
+ [[PR,'date'],[AR,'date'],[DR,'date'],[JR,'date']].forEach(([R])=>(R||[]).forEach(x=>{if(x.date)dates.add(x.date);if(x.depart_date)dates.add(x.depart_date)}));
+ for(const d of dates){let r=[];
+  if(d=='2026-12-04'&&REALTXT)r=parse(REALTXT).trains;
+  else{r=r.concat(regRuns('PTNR',PR||[],d,{goods:1,via:x=>x.came_by}),anvtRuns(d),regRuns('DBSI',DR||[],d,{}),regRuns('DSJ',JR||[],d,{}))}
+  if(r.length||d=='2026-12-04'){const c={};r.forEach(t=>t.S.forEach(s=>c[s.s]=(c[s.s]||0)+1));DAYRUN[d]={runs:r,c}}}}
+const dayKeys=()=>Object.keys(DAYRUN).sort();
+function updDayOpts(){const sel=$('#daysel');if(!sel)return;const ks=dayKeys();
+ const h=(CUR===''?'<option value="">Your data / sample</option>':'')+ks.map(d=>{const c=DAYRUN[d].c,names=Object.keys(c).sort();let t=dlabel(d,1)+' · '+(names.join(', ')||'no data');
+  if(STN&&document.querySelector('#v-station.on'))t=(c[STN]?'✓ ':'✗ ')+dlabel(d,1)+' · '+(c[STN]?c[STN]+' trains at '+STN:'no '+STN+' data');
+  return `<option value="${d}">${esc(t)}</option>`}).join('');
+ if(sel.dataset.h!=h){sel.innerHTML=h;sel.dataset.h=h}sel.value=CUR;
+ const i=ks.indexOf(CUR);$('#dprev').disabled=i<=0;$('#dnext').disabled=i<0||i>=ks.length-1}
+function setDay(d){if(!DAYRUN[d])return;CUR=d;try{localStorage.setItem('dliDay',d)}catch(e){}
+ const r=DAYRUN[d].runs;load(null,'real',{trains:r.map(t=>({...t,S:t.S.map(s=>({...s}))})),bad:[]});CUR=d;
+ const names=Object.entries(DAYRUN[d].c).map(([k,n])=>k+' '+n).join(', ');
+ $('#tagl').textContent=dlabel(d,1);
+ $('#src').textContent=d=='2026-12-04'?'DLI and NDLS registers (NDLS covers 00:00 to about 16:00).':'Register rows for '+dlabel(d,1)+' ('+(names||'none')+').';
+ updDayOpts();if(STN)renderStation()}
+function stNote(){const el=$('#stdata');if(!STN||!el)return;const d=DAYRUN[CUR];
+ if(COV[STN]){el.textContent=`${CUR?dlabel(CUR,1)+': r':'R'}egister data covers ${hm(COV[STN][0])} to ${hm(COV[STN][1])}.`;return}
+ const have=dayKeys().filter(k=>DAYRUN[k].c[STN]);
+ el.innerHTML=(CUR?`No ${esc(STN)} register for ${esc(dlabel(CUR,1))}. `:'No register for this station in the loaded data. ')+(have.length?'Days with '+esc(STN)+' data:':'There is no '+esc(STN)+' register yet; trains on its entry and exit lines are estimated from the neighbouring registers.')+(have.length?'<span class="daychips">'+have.map(k=>`<button class="btn" type="button" data-day="${k}">${esc(dlabel(k))}</button>`).join('')+'</span>':'')}
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-day]');if(b)setDay(b.dataset.day)});
+$('#daysel').addEventListener('change',e=>{if(e.target.value)setDay(e.target.value)});
+[['dprev',-1],['dnext',1]].forEach(([id,n])=>$('#'+id).addEventListener('click',()=>{const ks=dayKeys(),i=ks.indexOf(CUR)+n;if(ks[i])setDay(ks[i])}));
+const _dd=drawDay;drawDay=function(){updDayOpts();_dd.apply(this,arguments)};
+function initDays(){buildDays();let d='2026-12-04';try{const sv=localStorage.getItem('dliDay');if(sv&&DAYRUN[sv])d=sv}catch(e){}setDay(d)}
+Promise.allSettled([loadDbsi(),loadDsj(),loadAnvt(),loadPtnr(),loadReal()]).then(initDays);
 
 }
 </script>
