@@ -280,7 +280,6 @@ const sheetRank=x=>/^down|^arr/i.test(x)?0:/^up|^dep/i.test(x)?1:2;
 const tcells=a=>TYPES.map(t=>{const v=a.filter(o=>o.cls==t).length;return`<td class="n${v?'':' z'}">${v||'·'}</td>`}).join('')+`<td class="n"><b>${a.length}</b></td>`;
 function renderTypes(W,scope,who,nd){
  $('lth').textContent='Line-wise movement by type, DN and UP · '+(scope=='all'?'all stations':ST);
- $('ltn').textContent=(scope!='all'&&$('ltm').value=='road'&&!byRoad?'This register does not write the neighbouring line (like GZB I to IV), so station line numbers are shown. ':'')+who+' · '+W.length+' movements'+(nd>1?' over '+nd+' days':'')+'. Follows the Period and Scope chosen in Summary. ECR/LE is kept in its own column and is not counted under Mail, EMU, Pass or Goods.';
  const ROMS=['','I','II','III','IV','V','VI'],byRoad=scope!='all'&&$('ltm').value=='road'&&W.filter(o=>o.road).length*2>=W.length;
  $('ltm').style.display=scope=='all'?'none':'';
  const rst=[...new Set(W.filter(o=>o.road).map(o=>o.road.st))],rl=o=>(rst.length>1?o.road.st+' ':'')+(ROMS[o.road.n]||o.road.n);
@@ -288,6 +287,7 @@ function renderTypes(W,scope,who,nd){
  const kf=o=>scope=='all'?o.st:byRoad?(o.road?rl(o):'?'):(o.line||'?');
  const keys=scope=='all'?STN.map(s=>s[0]):byRoad?[...new Set(W.map(kf))].sort((a,b)=>a=='?'?1:b=='?'?-1:a.localeCompare(b,undefined,{numeric:true})||0):LAY.lines.map(l=>l.id).concat(W.some(o=>!o.line)?['?']:[]);
  if(byRoad)keys.sort((a,b)=>a=='?'?1:b=='?'?-1:(ROMS.indexOf(a.split(' ').pop())||99)-(ROMS.indexOf(b.split(' ').pop())||99)||a.localeCompare(b));
+ $('ltn').textContent=(scope!='all'&&$('ltm').value=='road'&&!byRoad?'This register does not write the neighbouring line (like GZB I to IV), so station line numbers are shown. ':'')+who+' · '+W.length+' movements'+(nd>1?' over '+nd+' days':'')+'. Follows the Period and Scope chosen in Summary. ECR/LE is kept in its own column and is not counted under Mail, EMU, Pass or Goods.';
  const sheets=[...new Set(W.map(o=>o.sheet))].sort((a,b)=>sheetRank(a)-sheetRank(b));
  let h=lh;
  sheets.forEach(sh=>{const a=W.filter(o=>o.sheet==sh);
