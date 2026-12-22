@@ -1,0 +1,8 @@
+date,from,to,item,detail,register_page,verify
+2026-12-21,,,Which station,"The station stamp on every page says Delhi Cantt (DEC). Up sheet = PTNR to PM, Down sheet = PM to PTNR. Lines used match the DEC layout: Up on 1, 2, 4, 5, 6 and Down on 3, 4, 5, 7.",1,
+2026-12-21,,,Times used,"Column 6 (train out of section signal sent) is blank. Arrival is column 5 (entering section signal received) and sent on is column 14 (private number received from the next station, written like a time). Both are close to the real times but are not exact.",1,yes
+2026-12-21,,,Shift handover,"Handover notes at about 06:40 on page 1 (names Vinod Kumar Meena off duty), around 14:00 on page 3, around 22:15 on page 7 (Vinod Kumar Meena on duty) and about 22:20 on page 8 (Abhilesh Kumar Mishra SM/DEC). Names read from handwriting, unconfirmed.",1,yes
+2026-12-21,,,"Not trains, left out of the rows","Page 1 around 10:05: a movement on line 2 (written Sen pmt, red TFC Ln 8) and a UTV machine on line 5. Page 3 about 10:37: UTV machine on line 6. Page 4 about 14:30: UTV/machine, red note shifted to line no 11. Page 7 about 22:24: E/E-PT line 6, struck out as wrong entry.",3,yes
+2026-12-21,,,Line direction changes,"Red notes record direction changes of the North line at 13:00 (page 4), 17:13 (page 5), 18:45 (page 6), 19:40 (page 7) and about 00:05 on 22 Dec (page 8).",5,
+2026-12-21,,,Other red notes,"Petrolman visits (05:40 and 23:40), IPS inverter load permit 12:30 to 12:40 (page 3), relay room key handed over 15:35 for MSDAC (page 5), night inspection at PTNR (page 7), OHE key given at 00:05 (page 8).",1,
+2026-12-21,,,Coverage,The 8 pages run from about 05:37 to 23:59 on 21 Dec. The first rows (page 2) begin before the 06:00 handover. No gap between pages.,1,

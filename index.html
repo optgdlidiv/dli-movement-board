@@ -154,7 +154,7 @@ textarea{width:100%;min-height:240px;font-size:14px;font-family:ui-monospace,Con
 <main class="wrap">
 <section class="view" id="v-home">
 <h2>Choose a station</h2>
-<p class="lead"><a href="simulator.html" style="font-weight:700">Line-wise movement simulator (play any station and day)</a>. <a href="#map" style="font-weight:700">See the whole network map</a>. <a href="#journey" style="font-weight:700">Follow one train from origin to any station</a>. <a href="#layouts" style="font-weight:700">Browse the station layouts</a>. <a href="#ptnr" style="font-weight:700">PTNR register on the layout</a>. <a href="#anvt" style="font-weight:700">ANVT register, 20 Dec</a>. <a href="#dbsi" style="font-weight:700">DBSI register, 21 Dec</a>. <a href="#dsj" style="font-weight:700">DSJ register, 21 Dec</a>. <a href="#sbb" style="font-weight:700">SBB register, 21 Dec</a>. <a href="#szm" style="font-weight:700">SZM register, 21 Dec</a>. <a href="#nzm" style="font-weight:700">NZM register, 21 Dec</a>. <a href="#brsq" style="font-weight:700">BRSQ register, 21 Dec</a>. <a href="#dli" style="font-weight:700">DLI register, 21 Dec</a>. <a href="#dkz" style="font-weight:700">DKZ register, 21 Dec</a>. <a href="#ndls" style="font-weight:700">NDLS register, 21 Dec</a>. Or pick a station. Each station opens on its own screen: where trains enter and leave, and the station's own lines and platforms, with every train shown by its number.</p>
+<p class="lead"><a href="simulator.html" style="font-weight:700">Line-wise movement simulator (play any station and day)</a>. <a href="#map" style="font-weight:700">See the whole network map</a>. <a href="#journey" style="font-weight:700">Follow one train from origin to any station</a>. <a href="#layouts" style="font-weight:700">Browse the station layouts</a>. <a href="#ptnr" style="font-weight:700">PTNR register on the layout</a>. <a href="#anvt" style="font-weight:700">ANVT register, 20 Dec</a>. <a href="#dbsi" style="font-weight:700">DBSI register, 21 Dec</a>. <a href="#dsj" style="font-weight:700">DSJ register, 21 Dec</a>. <a href="#sbb" style="font-weight:700">SBB register, 21 Dec</a>. <a href="#szm" style="font-weight:700">SZM register, 21 Dec</a>. <a href="#nzm" style="font-weight:700">NZM register, 21 Dec</a>. <a href="#brsq" style="font-weight:700">BRSQ register, 21 Dec</a>. <a href="#dli" style="font-weight:700">DLI register, 21 Dec</a>. <a href="#dkz" style="font-weight:700">DKZ register, 21 Dec</a>. <a href="#ndls" style="font-weight:700">NDLS register, 21 Dec</a>. <a href="#dec" style="font-weight:700">DEC register, 21 Dec</a>. Or pick a station. Each station opens on its own screen: where trains enter and leave, and the station's own lines and platforms, with every train shown by its number.</p>
 <div class="cards" id="cards"></div>
 </section>
 
@@ -338,6 +338,19 @@ textarea{width:100%;min-height:240px;font-size:14px;font-family:ui-monospace,Con
 <div class="panel" id="ndsum"></div>
 <div class="panel" id="ndwork"></div>
 <div class="panel scroll" id="ndtab"></div>
+</section>
+<section class="view" id="v-dec">
+<h2>DEC register, Monday 21 Dec 2026</h2>
+<p class="lead">Hand-written Delhi Cantt (DEC) double line train register for 21 Dec, read from an 8-page scan into <code>data/dec_register_2026-12-21.csv</code> and drawn on the 12 DEC lines. Blue = Up sheet (PTNR towards PM, lines 1, 2, 4, 5, 6), amber = Down sheet (PM towards PTNR, lines 3, 4, 5, 7), violet = ECR (empty coaching rake). Column 6 is blank in this register, so a bar runs from the time the train entered the section (column 5) to the private number received from the next station (column 14, written like a time). These are close to the real times but not exact. Dashed outline = reading is uncertain. Handwriting is hard to read, so train numbers need checking.</p>
+<div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-bottom:10px">
+<label class="m">Day <select id="dcday"><option value="2026-12-21">21 Dec (05:37 to 24:00)</option></select></label>
+<label class="m"><input type="checkbox" id="dcup" checked> Up</label><label class="m"><input type="checkbox" id="dcdn" checked> Down</label>
+<label class="m"><input type="checkbox" id="dcecr"> Only ECR</label><label class="m"><input type="checkbox" id="dcvo"> Only uncertain rows</label><span id="dcmsg" class="m"></span></div>
+<div class="panel scroll" id="dcplot"></div>
+<div class="panel" id="dcdet"><span class="note">Click a bar to see the register row.</span></div>
+<div class="panel" id="dcsum"></div>
+<div class="panel" id="dcwork"></div>
+<div class="panel scroll" id="dctab"></div>
 </section>
 <section class="view" id="v-dli">
 <h2>DLI register, Monday 21 Dec 2026</h2>
@@ -601,7 +614,7 @@ function stats(st){let now=0,tot=0;for(const t of TR)for(const s of t.S)if(s.s==
 function renderHome(){
  $('#cards').innerHTML=MAIN.map(k=>{const sd=ST[k],cn=CN[k],q=stats(k),pf=sd.lines.filter(l=>l.pf).length;
   return `<a class="card" href="#stn-${k}-live"><b>${k}</b><span class="m">${sd.lines.length} lines, ${pf} with platforms · ${cn.L.length} entry/exit on the left, ${cn.R.length} on the right</span><div class="row2"><span><span class="big" data-now="${k}">${q.now}</span><span class="m">on station</span></span><span><span class="big">${q.tot}</span><span class="m">trains today</span></span><span><span class="big${q.iss?' flag':''}">${q.iss}</span><span class="m">lapses</span></span></div><span class="badge${q.tot?' on':''}">${q.tot?'Register data':'No register data'}</span></a>`}).join('');
- $('#stnav').innerHTML='<a href="simulator.html">Simulator</a><a href="#home">All stations</a><a href="#map">Network map</a><a href="#journey">Full journey</a>'+MAIN.map(k=>`<a href="#stn-${k}-live" data-k="${k}">${k}</a>`).join('')+'<a href="#ptnr">PTNR register</a><a href="#anvt">ANVT register</a><a href="#dbsi">DBSI register</a><a href="#dsj">DSJ register</a><a href="#sbb">SBB register</a><a href="#szm">SZM register</a><a href="#nzm">NZM register</a><a href="#brsq">BRSQ register</a><a href="#dli">DLI register</a><a href="#dkz">DKZ register</a><a href="#ndls">NDLS register</a><a href="#data">Your data</a>';
+ $('#stnav').innerHTML='<a href="simulator.html">Simulator</a><a href="#home">All stations</a><a href="#map">Network map</a><a href="#journey">Full journey</a>'+MAIN.map(k=>`<a href="#stn-${k}-live" data-k="${k}">${k}</a>`).join('')+'<a href="#ptnr">PTNR register</a><a href="#anvt">ANVT register</a><a href="#dbsi">DBSI register</a><a href="#dsj">DSJ register</a><a href="#sbb">SBB register</a><a href="#szm">SZM register</a><a href="#nzm">NZM register</a><a href="#brsq">BRSQ register</a><a href="#dli">DLI register</a><a href="#dkz">DKZ register</a><a href="#ndls">NDLS register</a><a href="#dec">DEC register</a><a href="#data">Your data</a>';
  markNav();
 }
 function markNav(){const h=location.hash.slice(1);document.querySelectorAll('#stnav a').forEach(a=>{const v=a.getAttribute('href').slice(1);const on=v==h||(STN&&h.startsWith('stn-')&&a.dataset.k==STN);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')})}
@@ -838,8 +851,8 @@ function loop(now){const dt=(now-last)/1000;last=now;if(playing){T+=dt*(+$('#spe
 $('#play').addEventListener('click',()=>{playing=!playing;$('#play').textContent=playing?'Pause':'Play'});
 $('#play').textContent=playing?'Pause':'Play';
 function route(){const h=location.hash.slice(1),m=h.match(/^stn-([A-Z]+)(?:-([a-z]+))?$/);let v='home';
- if(m&&ST[m[1]]&&CN[m[1]]){v='station';if(STN!=m[1])SELX=null;STN=m[1];TAB=TABS.some(t=>t[0]==m[2])?m[2]:'live'}else if(h=='data')v='data';else if(h=='layouts'){v='layouts';renderLayouts()}else if(h=='map'){v='map';renderMap()}else if(h=='ptnr'){v='ptnr';renderPtnr()}else if(h=='anvt'){v='anvt';renderAnvt()}else if(h=='dbsi'){v='dbsi';renderDbsi()}else if(h=='dsj'){v='dsj';renderDsj()}else if(h=='sbb'){v='sbb';renderSbb()}else if(h=='szm'){v='szm';renderSzm()}else if(h=='nzm'){v='nzm';renderNzm()}else if(h=='brsq'){v='brsq';renderBrsq()}else if(h=='dli'){v='dli';renderDli()}else if(h=='dkz'){v='dkz';renderDkz()}else if(h=='ndls'){v='ndls';renderNdls()}else if(h=='journey')v='journey';else STN=null;
- ['home','station','data','journey','layouts','ptnr','anvt','dbsi','dsj','sbb','szm','nzm','brsq','dli','dkz','ndls','map'].forEach(k=>$('#v-'+k).classList.toggle('on',k==v));if(v=='journey')renderJourney();
+ if(m&&ST[m[1]]&&CN[m[1]]){v='station';if(STN!=m[1])SELX=null;STN=m[1];TAB=TABS.some(t=>t[0]==m[2])?m[2]:'live'}else if(h=='data')v='data';else if(h=='layouts'){v='layouts';renderLayouts()}else if(h=='map'){v='map';renderMap()}else if(h=='ptnr'){v='ptnr';renderPtnr()}else if(h=='anvt'){v='anvt';renderAnvt()}else if(h=='dbsi'){v='dbsi';renderDbsi()}else if(h=='dsj'){v='dsj';renderDsj()}else if(h=='sbb'){v='sbb';renderSbb()}else if(h=='szm'){v='szm';renderSzm()}else if(h=='nzm'){v='nzm';renderNzm()}else if(h=='brsq'){v='brsq';renderBrsq()}else if(h=='dli'){v='dli';renderDli()}else if(h=='dkz'){v='dkz';renderDkz()}else if(h=='ndls'){v='ndls';renderNdls()}else if(h=='dec'){v='dec';renderDec()}else if(h=='journey')v='journey';else STN=null;
+ ['home','station','data','journey','layouts','ptnr','anvt','dbsi','dsj','sbb','szm','nzm','brsq','dli','dkz','ndls','dec','map'].forEach(k=>$('#v-'+k).classList.toggle('on',k==v));if(v=='journey')renderJourney();
  if(v=='station')renderStation();else markNav();drawDay();scrollTo(0,0)}
 
 // ---- Network map (fixed schematic positions; links and line counts come from data/layouts/all.json)
@@ -1119,6 +1132,30 @@ function renderNdls(){if(!NDR){if(location.hash=='#ndls')loadNdls();return}
  $('#ndwork').innerHTML=`<h3>Work items and notes from the register</h3><ul class="list">${(NDW||[]).map(w=>`<li><b>${esc(w.item)}</b>${w.from?' '+esc(w.from)+(w.to?' to '+esc(w.to):''):''}: ${esc(w.detail)} <span class="note">${w.verify?'(unclear)':''}</span></li>`).join('')||'<li>None.</li>'}</ul>`;
  $('#ndtab').innerHTML=`<h3>All rows</h3><table style="border-collapse:collapse;font-size:13px"><tr>${['Sheet','SN','Train','Description','Line','Kind','Reached','Sent on','Entered section','To','Remark','Check'].map(h=>`<th style="text-align:left;padding:2px 8px">${h}</th>`).join('')}</tr>`+rows.map(x=>`<tr style="${x.verify?'opacity:.7':''}">${[x.sheet,x.sn,x.train,x.description,x.line,x.code,x.arrive,x.depart,x.entered_section,x.sent_to,x.remark,x.verify_reason].map(v=>`<td style="padding:2px 8px;white-space:nowrap">${esc(v)}</td>`).join('')}</tr>`).join('')+'</table>'}
 ['ndday','ndup','nddn','ndecr','ndvo'].forEach(i=>$('#'+i).addEventListener('change',renderNdls));
+var DCR=null,DCW=null;
+function loadDec(){return Promise.all([fetch('data/dec_register_2026-12-21.csv').then(r=>{if(!r.ok)throw 0;return r.text()}),fetch('data/dec_work_items_2026-12-21.csv').then(r=>r.ok?r.text():'')]).then(([a,b])=>{DCR=parseCsv(a);DCW=b?parseCsv(b):[];renderDec()}).catch(()=>{DCR=null;$('#dcplot').innerHTML='<p class="note">The register file could not be read here. Open the site from GitHub Pages or a local web server.</p>'})}
+function renderDec(){if(!DCR){if(location.hash=='#dec')loadDec();return}
+ const day=$('#dcday').value,up=$('#dcup').checked,dn=$('#dcdn').checked,eo=$('#dcecr').checked,vo=$('#dcvo').checked;
+ const all=DCR.filter(x=>x.date==day||(x.depart_date==day&&x.date!=day));
+ const rows=all.filter(x=>((x.sheet=='Up'&&up)||(x.sheet=='Down'&&dn))&&(!eo||x.type=='ECR')&&(!vo||x.verify));
+ $('#dcmsg').textContent=`${rows.length} rows, ${rows.filter(x=>x.verify).length} uncertain, ${rows.filter(x=>x.type=='ECR').length} ECR`;
+ const W=1000,LM=92,H=26,TOP=26,lines=window.LAYOUTS&&window.LAYOUTS.DEC?window.LAYOUTS.DEC.lines:['1','2','3','4','5','6','7','8','9','10','11','12'].map(id=>({id,platforms:[]}));
+ const X=m=>LM+(W-LM-8)*m/1440,idx={};lines.forEach((l,i)=>idx[l.id]=i);
+ let g=`<svg viewBox="0 0 ${W} ${TOP+lines.length*H+8}" style="width:100%;min-width:760px;display:block" role="img" aria-label="DEC lines against time of day">`;
+ for(let h=0;h<=24;h+=2)g+=`<line x1="${X(h*60)}" x2="${X(h*60)}" y1="${TOP-4}" y2="${TOP+lines.length*H}" stroke="var(--rule)"/><text x="${X(h*60)}" y="14" fill="var(--mut)" font-size="11" text-anchor="middle">${String(h).padStart(2,'0')}</text>`;
+ lines.forEach((l,i)=>{const y=TOP+i*H;g+=`<rect x="${LM}" y="${y+3}" width="${W-LM-8}" height="${H-6}" fill="var(--pan2)" opacity=".55"/><text x="${LM-8}" y="${y+H/2+4}" fill="var(--ink)" font-size="12" text-anchor="end" font-weight="700">L${esc(l.id)}${l.platforms.length?'<tspan fill="var(--mut)" font-weight="400"> '+l.platforms.map(esc).join('/')+'</tspan>':''}</text>`});
+ rows.forEach(x=>{const i=idx[x.line];if(i==null)return;const a0=pm(x.arrive)??pm(x.depart);if(a0==null)return;let b=a0,e=pm(x.depart)??a0;
+  const off=d=>d>day?1440:d<day?-1440:0;b+=off(x.date);e+=off(x.depart_date||x.date);if(e<b)e=b;b=Math.max(0,b);e=Math.min(1439,Math.max(e,b+4));if(b>=1440)return;
+  const y=TOP+i*H+5,col=x.type=='ECR'?'#b79cff':x.sheet=='Up'?'var(--c)':'var(--g)';
+  g+=`<g class="dcb" data-n="${DCR.indexOf(x)}" tabindex="0" style="cursor:pointer"><rect x="${X(b)}" y="${y}" width="${Math.max(3,X(e)-X(b))}" height="${H-10}" rx="3" fill="${col}" fill-opacity="${x.verify?.35:.85}" stroke="${col}" stroke-width="1.5"${x.verify?' stroke-dasharray="3 2"':''}><title>${esc(x.train+' '+x.sheet+' | line '+x.line+' | '+(x.arrive||'?')+' to '+(x.depart||'?'))}</title></rect><text x="${X(b)+2}" y="${y+10}" fill="#04121f" font-size="9" pointer-events="none">${esc(x.train)}</text></g>`});
+ g+='</svg>';
+ $('#dcplot').innerHTML=g+'<p class="note" style="margin:6px 0 0">Blue Up sheet (PTNR to PM), amber Down sheet (PM to PTNR), violet ECR. Bar = entered section (col 5) to next station private number (col 14). A train with only one time is drawn as a short bar.  Rows with no line are not drawn but are in the table below.</p>';
+ $('#dcplot').querySelectorAll('.dcb').forEach(el=>{const f=()=>{const x=DCR[+el.dataset.n];$('#dcdet').innerHTML=`<b>${esc(x.train)}</b> ${esc(x.description)} · ${esc(x.sheet)} sheet, serial ${esc(x.sn)}, page ${esc(x.page)} · line ${esc(x.line||'-')}${x.platform?' ('+esc(x.platform)+')':''} · entered section ${esc(x.arrive||'-')} · next station number ${esc(x.depart||'-')}${x.terminates?' (arrival only)':''}${x.originates?' (departure only)':''} · to ${esc(x.sent_to||'-')}${x.remark?'<br>Remark: '+esc(x.remark):''}${x.verify?'<br><span style="color:var(--g)">Please verify: '+esc(x.verify_reason)+'</span>':''}`};el.addEventListener('click',f);el.addEventListener('keydown',ev=>{if(ev.key=='Enter')f()})});
+ const lc={};all.forEach(x=>{if(!x.line)return;const o=lc[x.line]=lc[x.line]||{Up:0,Down:0,ECR:0,halt:0};o[x.sheet]++;if(x.type=='ECR')o.ECR++;const a=pm(x.arrive),d=pm(x.depart);if(a!=null&&d!=null&&d>=a)o.halt+=d-a});
+ $('#dcsum').innerHTML=`<h3>Trains per line on this day</h3><table style="border-collapse:collapse;font-size:14px"><tr>${['Line','Up','Down','of which ECR','Minutes occupied'].map(h=>`<th style="text-align:left;padding:2px 10px">${h}</th>`).join('')}</tr>${lines.map(l=>{const o=lc[l.id]||{Up:0,Down:0,ECR:0,halt:0};return`<tr><td style="padding:2px 10px"><b>L${esc(l.id)}</b></td><td style="padding:2px 10px;text-align:right">${o.Up}</td><td style="padding:2px 10px;text-align:right">${o.Down}</td><td style="padding:2px 10px;text-align:right">${o.ECR}</td><td style="padding:2px 10px;text-align:right">${o.halt}</td></tr>`}).join('')}</table><p class="note" style="margin:8px 0 0">${all.length} movements on this day: ${all.filter(x=>x.sheet=='Up').length} Up, ${all.filter(x=>x.sheet=='Down').length} Down, ${all.filter(x=>x.type=='ECR').length} ECR. Minutes occupied is the sum of col 5 to col 14 times where both were read.</p>`;
+ $('#dcwork').innerHTML=`<h3>Work items and notes from the register</h3><ul class="list">${(DCW||[]).map(w=>`<li><b>${esc(w.item)}</b>${w.from?' '+esc(w.from)+(w.to?' to '+esc(w.to):''):''}: ${esc(w.detail)} <span class="note">${w.verify?'(unclear)':''}</span></li>`).join('')||'<li>None.</li>'}</ul>`;
+ $('#dctab').innerHTML=`<h3>All rows</h3><table style="border-collapse:collapse;font-size:13px"><tr>${['Sheet','SN','Train','Description','Line','Kind','Entered section (col 5)','Next stn no. (col 14)','Col 3','To','Remark','Check'].map(h=>`<th style="text-align:left;padding:2px 8px">${h}</th>`).join('')}</tr>`+rows.map(x=>`<tr style="${x.verify?'opacity:.7':''}">${[x.sheet,x.sn,x.train,x.description,x.line,x.code,x.arrive,x.depart,x.entered_section,x.sent_to,x.remark,x.verify_reason].map(v=>`<td style="padding:2px 8px;white-space:nowrap">${esc(v)}</td>`).join('')}</tr>`).join('')+'</table>'}
+['dcday','dcup','dcdn','dcecr','dcvo'].forEach(i=>$('#'+i).addEventListener('change',renderDec));
 var LY=null,LW=null;
 function loadDli(){return Promise.all([fetch('data/dli_register_2026-12-21.csv').then(r=>{if(!r.ok)throw 0;return r.text()}),fetch('data/dli_work_items_2026-12-21.csv').then(r=>r.ok?r.text():'')]).then(([a,b])=>{LY=parseCsv(a);LW=b?parseCsv(b):[];renderDli()}).catch(()=>{LY=null;$('#lplot').innerHTML='<p class="note">The register file could not be read here. Open the site from GitHub Pages or a local web server.</p>'})}
 function renderDli(){if(!LY){if(location.hash=='#dli')loadDli();return}
@@ -1168,7 +1205,7 @@ function renderSbb(){if(!QR){if(location.hash=='#sbb')loadSbb();return}
  $('#qwork').innerHTML=`<h3>Work items and notes from the register</h3><ul class="list">${(QW||[]).map(w=>`<li><b>${esc(w.item)}</b>${w.from?' '+esc(w.from)+(w.to?' to '+esc(w.to):''):''}: ${esc(w.detail)} <span class="note">${w.verify?'(unclear)':''}</span></li>`).join('')||'<li>None.</li>'}</ul>`;
  $('#qtab').innerHTML=`<h3>All rows</h3><table style="border-collapse:collapse;font-size:13px"><tr>${['Sheet','SN','Train','Description','Line','Reached','Sent on','Entered section','Code','Remark','Check'].map(h=>`<th style="text-align:left;padding:2px 8px">${h}</th>`).join('')}</tr>`+rows.map(x=>`<tr style="${x.verify?'opacity:.7':''}">${[x.sheet,x.sn,x.train,x.description,x.line,x.arrive,x.depart,x.entered_section,x.code,x.remark,x.verify_reason].map(v=>`<td style="padding:2px 8px;white-space:nowrap">${esc(v)}</td>`).join('')}</tr>`).join('')+'</table>'}
 ['qday','qup','qdn','qecr','qvo'].forEach(i=>$('#'+i).addEventListener('change',renderSbb));
-loadDbsi();loadDsj();loadSbb();loadSzm();loadNzm();loadBrsq();loadDli();loadDkz();loadNdls();loadAnvt();loadReal().catch(()=>{});loadNames();loadLayouts().then(()=>{if(PR)renderPtnr();if(AR)renderAnvt();if(DR)renderDbsi();if(JR)renderDsj();if(QR)renderSbb();if(ZR)renderSzm();if(XR)renderNzm();if(YR)renderBrsq();if(LY)renderDli();if(KY)renderDkz();if(NDR)renderNdls()});loadPtnr();
+loadDbsi();loadDsj();loadSbb();loadSzm();loadNzm();loadBrsq();loadDli();loadDkz();loadNdls();loadDec();loadAnvt();loadReal().catch(()=>{});loadNames();loadLayouts().then(()=>{if(PR)renderPtnr();if(AR)renderAnvt();if(DR)renderDbsi();if(JR)renderDsj();if(QR)renderSbb();if(ZR)renderSzm();if(XR)renderNzm();if(YR)renderBrsq();if(LY)renderDli();if(KY)renderDkz();if(NDR)renderNdls();if(DCR)renderDec()});loadPtnr();
 // ---------- date picker: every day that has register data drives the whole board ----------
 let DAYRUN={};
 const dlabel=(d,long)=>new Date(d+'T00:00:00Z').toLocaleDateString('en-GB',{weekday:'short',day:'2-digit',month:'short',...(long?{year:'numeric'}:{}),timeZone:'UTC'});
@@ -1191,10 +1228,10 @@ function anvtRuns(day){const m=new Map(),off=d=>!d||d==day?0:d>day?1440:-1440;
   if(sg.l){sg.oa=a??d-15;sg.od=d??a+15}else{sg.oa=a??d;sg.od=d??a}
   return{id:o.x.train,ty:'C',S:[sg],dir:'LR',v:o.v,ecr:o.x.type=='ECR'}})}
 function buildDays(){DAYRUN={};const dates=new Set(['2026-12-04']);
- [[PR,'date'],[AR,'date'],[DR,'date'],[JR,'date'],[QR,'date'],[ZR,'date'],[XR,'date'],[YR,'date'],[LY,'date'],[KY,'date'],[NDR,'date']].forEach(([R])=>(R||[]).forEach(x=>{if(x.date)dates.add(x.date);if(x.depart_date)dates.add(x.depart_date)}));
+ [[PR,'date'],[AR,'date'],[DR,'date'],[JR,'date'],[QR,'date'],[ZR,'date'],[XR,'date'],[YR,'date'],[LY,'date'],[KY,'date'],[NDR,'date'],[DCR,'date']].forEach(([R])=>(R||[]).forEach(x=>{if(x.date)dates.add(x.date);if(x.depart_date)dates.add(x.depart_date)}));
  for(const d of dates){let r=[];
   if(d=='2026-12-04'&&REALTXT)r=parse(REALTXT).trains;
-  else{r=r.concat(regRuns('PTNR',PR||[],d,{goods:1,via:x=>x.came_by}),anvtRuns(d),regRuns('DBSI',DR||[],d,{}),regRuns('DSJ',JR||[],d,{}),regRuns('SBB',QR||[],d,{}),regRuns('SZM',ZR||[],d,{}),regRuns('NZM',XR||[],d,{}),regRuns('BRSQ',YR||[],d,{}),regRuns('DLI',LY||[],d,{}),regRuns('DKZ',KY||[],d,{}),regRuns('NDLS',NDR||[],d,{}))}
+  else{r=r.concat(regRuns('PTNR',PR||[],d,{goods:1,via:x=>x.came_by}),anvtRuns(d),regRuns('DBSI',DR||[],d,{}),regRuns('DSJ',JR||[],d,{}),regRuns('SBB',QR||[],d,{}),regRuns('SZM',ZR||[],d,{}),regRuns('NZM',XR||[],d,{}),regRuns('BRSQ',YR||[],d,{}),regRuns('DLI',LY||[],d,{}),regRuns('DKZ',KY||[],d,{}),regRuns('NDLS',NDR||[],d,{}),regRuns('DEC',DCR||[],d,{}))}
   if(r.length||d=='2026-12-04'){const c={};r.forEach(t=>t.S.forEach(s=>c[s.s]=(c[s.s]||0)+1));DAYRUN[d]={runs:r,c}}}}
 const dayKeys=()=>Object.keys(DAYRUN).sort();
 function updDayOpts(){const sel=$('#daysel');if(!sel)return;const ks=dayKeys();
@@ -1218,7 +1255,7 @@ $('#daysel').addEventListener('change',e=>{if(e.target.value)setDay(e.target.val
 [['dprev',-1],['dnext',1]].forEach(([id,n])=>$('#'+id).addEventListener('click',()=>{const ks=dayKeys(),i=ks.indexOf(CUR)+n;if(ks[i])setDay(ks[i])}));
 const _dd=drawDay;drawDay=function(){updDayOpts();_dd.apply(this,arguments)};
 function initDays(){buildDays();let d='2026-12-04';try{const sv=localStorage.getItem('dliDay');if(sv&&DAYRUN[sv])d=sv}catch(e){}setDay(d)}
-Promise.allSettled([loadDbsi(),loadDsj(),loadSbb(),loadSzm(),loadNzm(),loadBrsq(),loadDli(),loadDkz(),loadNdls(),loadAnvt(),loadPtnr(),loadReal()]).then(initDays);
+Promise.allSettled([loadDbsi(),loadDsj(),loadSbb(),loadSzm(),loadNzm(),loadBrsq(),loadDli(),loadDkz(),loadNdls(),loadDec(),loadAnvt(),loadPtnr(),loadReal()]).then(initDays);
 
 }
 </script>
