@@ -1,0 +1,73 @@
+date,sheet,sn,page,train,type,description,line,platform,arrive,depart,depart_date,entered_section,sent_to,remark,verify,verify_reason
+2026-12-20,Down,1,1,PAX-KDAIN,Train,PAX-KDAIN via TKD (top of row cut off),3,,21:06,,,20:58,LPNR,departure time cut off at page edge,yes,reading unclear; arrival or departure time missing
+2026-12-20,Down,2,1,60490,Train,NFLD-MDDP via TKD,3,,22:18,22:22,2026-12-20,22:12,LPNR,,,
+2026-12-20,Down,3,1,60931,Train,PCRG-TICD,3,,23:42,23:46,2026-12-20,23:38,LPNR,,yes,reading unclear
+2026-12-21,Down,4,1,12505,Train,BHOLI-BPCR via TKD (number unclear),3,,01:55,01:56,2026-12-21,01:50,LPNR,F.T (iv),yes,reading unclear
+2026-12-21,Up,1,1,32744,Train,BID-FH (unclear),2,,02:12,02:13,2026-12-21,02:08,BRSQ,,yes,reading unclear
+2026-12-21,Down,5,2,41806,Train,ASAN-E/Box,3,,02:21,02:22,2026-12-21,02:10,LPNR,dest GZB; F.T (iv),,
+2026-12-21,Up,2,2,08952,Train,"GMC-TKD, with 42315 (unclear)",2,,02:25,02:26,2026-12-21,02:21,BRSQ,second number 42315 beside it,yes,reading unclear
+2026-12-21,Up,3,2,SKTN-PNP,Train,SKTN-PNP,2,,02:46,02:47,2026-12-21,02:42,BRSQ,,,
+2026-12-21,Down,6,2,60642,Train,PPSP-PRTP,4,PF-2/PF-3,02:58,03:47,2026-12-21,02:50,LPNR,dest GZB; remark also mentions an ECR (unclear),yes,reading unclear
+2026-12-21,Up,4,2,42959,Train,TKD-EIBCM-SIR,2,,03:05,03:06,2026-12-21,03:00,BRSQ,,,
+2026-12-21,Down,7,2,T/E ENG,Engine,"T/E Engine, to TKD",3,,03:16,03:17,2026-12-21,03:12,LPNR,"numbers 43236, 44175, 22419",yes,reading unclear
+2026-12-21,Up,5,2,20423,Train,"Patalkot Exp, SEY-FZR",1,PF-1,03:32,03:45,2026-12-21,03:28,BRSQ,,,
+2026-12-21,Up,6,2,32286,Train,SUSP-PMP,2,,03:32,03:33,2026-12-21,03:28,BRSQ,,,
+2026-12-21,Up,7,2,27974,Train,"PRTP-EIBCN, gross load (unclear)",4,PF-2/PF-3,03:58,04:05,2026-12-21,03:53,BRSQ,second number 20069,yes,reading unclear
+2026-12-21,Up,8,2,49415,Train,KIPH-GDGH,2,,04:16,04:17,2026-12-21,04:02,BRSQ,,,
+2026-12-21,Up,9,2,20957,Train,HSR-INDB,1,PF-1,04:40,04:51,2026-12-21,04:35,BRSQ,,,
+2026-12-21,Up,10,2,TOWER-WAGON,Tower wagon,"Tower wagon, PTHR (unclear)",2,,04:57,04:58,2026-12-21,04:50,BRSQ,,yes,reading unclear
+2026-12-21,Up,11,2,41047,Train,CMLK-FCRG+DUM (unclear),2,,05:18,05:19,2026-12-21,05:14,BRSQ,,yes,reading unclear
+2026-12-21,Down,8,2,20155,Train,NS-20155-TKD (unclear),3,,06:26,06:27,2026-12-21,06:22,LPNR,,yes,reading unclear
+2026-12-21,Up,12,2,38787,Train,PSRC-STPB (unclear),2,,06:54,06:55,2026-12-21,06:50,BRSQ,,yes,reading unclear
+2026-12-21,Up,13,2,65104,Train,SLOG-MTES,2,,07:20,07:21,2026-12-21,07:16,BRSQ,,,
+2026-12-21,Down,9,2,49062,Train,KUN-DMFC+FCGC,3,,07:50,07:51,2026-12-21,07:45,LPNR,also ECR-BN 66982 in remark (unclear),yes,reading unclear
+2026-12-21,Down,10,2,60392,Train,STD-JSLS,3,,07:56,07:57,2026-12-21,07:52,LPNR,dest TKD,,
+2026-12-21,Down,11,2,60198,Train,PTA-FCIC,3,,09:00,09:04,2026-12-21,08:50,LPNR,,,
+2026-12-21,Down,12,2,ECR 15565,ECR,"ECR 15565 to DSJ, power reversed (unclear)",4,PF-2/PF-3,09:50,,,09:42,LPNR,"Came on line 4, power reversed, F/T. Went back Up at 1219",yes,reading unclear; arrival or departure time missing
+2026-12-21,Down,13,2,60099,Train,FIAA-WFCS-TKD yard,3,,10:12,10:16,2026-12-21,10:05,LPNR,,yes,reading unclear
+2026-12-21,Down,14,2,RAIL CAR,Train,Rail Car to GNDLI (unclear),3,,10:20,10:24,2026-12-21,10:11,LPNR,,yes,reading unclear
+2026-12-21,Down,15,2,60205,Train,NDT-?-GZB (unclear),3,,10:45,10:49,2026-12-21,10:39,LPNR,second number 41142,yes,reading unclear
+2026-12-21,Up,14,2,ECR 06574,ECR,ECR 06574-CDG,5,PF-2/PF-3,10:56,10:59,2026-12-21,10:51,BRSQ,F/T,,
+2026-12-21,Down,16,3,37549,Train,NDA-GDN-TKD with guard (unclear),3,,11:03,11:10,2026-12-21,10:57,LPNR,,yes,reading unclear
+2026-12-21,Down,17,3,CDG-RAIP,Train,CDG-RAIP-TKD (unclear),5,PF-2/PF-3,11:16,11:20,2026-12-21,11:09,LPNR,line circled 5 or 3,yes,reading unclear
+2026-12-21,Up,15,3,ECR 15508,ECR,ECR 15508-ONDL (unclear),2,,11:54,11:58,2026-12-21,11:49,BRSQ,F/T,yes,reading unclear
+2026-12-21,Down,18,3,20424,Train,FZR-SEY (Patalkot Exp),1,PF-1,12:09,12:17,2026-12-21,12:02,LPNR,remark 30807,,
+2026-12-21,Up,16,3,ECR 15565,ECR,ECR 15565-NDLJ (arrival time not legible),4,PF-2/PF-3,,12:19,2026-12-21,,BRSQ,Same rake came Down at 0950 (line 4) and went back Up at 1219,yes,reading unclear; arrival or departure time missing
+2026-12-21,Down,19,3,ECR 12424,ECR,"ECR 12424 Delhi Area, moved (unclear)",5,PF-2/PF-3,12:33,,,12:24,LPNR,"""MOVED"" written in the row, no despatch time. May be the same rake as ECR 12429 at 1707",yes,reading unclear; arrival or departure time missing
+2026-12-21,Up,17,3,41506,Train,BGCK-STPV (unclear),3,,12:37,12:41,2026-12-21,12:30,BRSQ,second number 32672,yes,reading unclear; line not allowed on this sheet by connection table
+2026-12-21,Down,20,3,32572,Train,BCAG-NDT-TKD,3,,12:40,12:44,2026-12-21,12:31,LPNR,,,
+2026-12-21,Down,21,3,23247,Train,BHT-SKB-GZB,3,,12:58,13:02,2026-12-21,12:51,LPNR,,yes,reading unclear
+2026-12-21,Down,22,3,42465,Train,JGN-MON-TKD,3,,13:08,13:12,2026-12-21,13:02,LPNR,second number 31382,yes,reading unclear
+2026-12-21,Down,23,3,43434,Train,SOG-E/Box-CA-TKD,3,,13:47,13:57,2026-12-21,13:40,LPNR,despatch time may be 1351,yes,reading unclear
+2026-12-21,Up,18,3,33794,Train,SOLK-BHO-DWK (unclear),3,,14:00,14:04,2026-12-21,13:54,BRSQ,,yes,reading unclear; line not allowed on this sheet by connection table
+2026-12-21,Down,24,3,32526,Train,KSA-CHSM-TKD,3,,14:18,14:22,2026-12-21,14:11,LPNR,,yes,reading unclear
+2026-12-21,Down,25,3,27197,Train,STPV-E/Box-CA-TKD,3,,14:33,14:37,2026-12-21,14:26,LPNR,,yes,reading unclear
+2026-12-21,Down,26,3,ECR 12559,ECR,ECR 12559 Delhi Area (unclear),1,PF-1,15:22,15:49,2026-12-21,15:09,LPNR,remark 43408; NE/PC 24505G,yes,reading unclear
+2026-12-21,Down,27,3,42802,Train,BXC-E/Box-CA-TKD,3,,15:32,15:36,2026-12-21,15:26,LPNR,,yes,reading unclear
+2026-12-21,Down,28,3,43789,Train,SAX-AYD-TKD,3,,16:05,16:09,2026-12-21,15:59,LPNR,,yes,reading unclear
+2026-12-21,Up,19,4,60064,Train,DEY-PNP (unclear),2,,16:09,16:13,2026-12-21,16:02,BRSQ,,yes,reading unclear
+2026-12-21,Down,29,4,ECR 12581,ECR,ECR 12581 Delhi Area (unclear),3,,16:12,16:19,2026-12-21,16:03,LPNR,"remark NE-542, 47226",yes,reading unclear
+2026-12-21,Down,30,4,43467,Train,"CHIB-PRTP, dest GZB (unclear)",4,PF-2/PF-3,16:27,16:50,2026-12-21,16:16,LPNR,other number 14822,yes,reading unclear
+2026-12-21,Up,20,4,44121,Train,"PGWK-MITSS, with crane (unclear)",2,,16:33,16:37,2026-12-21,16:27,BRSQ,,yes,reading unclear
+2026-12-21,Up,21,4,38457,Train,JND-NPSB (unclear),2,,16:54,16:57,2026-12-21,16:46,BRSQ,,yes,reading unclear
+2026-12-21,Up,22,4,C-INDR ENG,Engine,Engine C-INDR to GHH (unclear),2,,17:02,17:05,2026-12-21,16:57,BRSQ,numbers 70084 70869,yes,reading unclear
+2026-12-21,Down,31,4,ECR 12429,ECR,"ECR 12429 to NDLS, no arrival time",5,PF-2/PF-3,,17:07,2026-12-21,,LPNR,Probably the rake logged as ECR 12424 at 1233,yes,reading unclear; arrival or departure time missing
+2026-12-21,Down,32,4,ECR ANVT,ECR,ECR ANVT for DSJ,4,PF-2/PF-3,17:34,20:07,2026-12-21,17:28,LPNR,Section correspondent told at 1725; remark 27891+27977,yes,reading unclear
+2026-12-21,Up,23,4,60133,Train,FTR SPL NPL-SVDK (unclear),1,PF-1,17:52,18:10,2026-12-21,17:44,BRSQ,,yes,reading unclear
+2026-12-21,Down,33,4,49985,Train,GHH-EAGR via TKD (unclear),3,,18:09,18:12,2026-12-21,18:03,LPNR,,yes,reading unclear
+2026-12-21,Up,24,4,60414,Train,KKC-PNP,2,,18:22,18:25,2026-12-21,18:18,BRSQ,,,
+2026-12-21,Down,34,4,43692,Train,MOGA-CFS via TKD (unclear),3,,18:33,18:56,2026-12-21,18:26,LPNR,second number 44092,yes,reading unclear
+2026-12-21,Down,35,4,20950,Train,ICR-INDB S.F. Exp,1,PF-1,18:40,18:49,2026-12-21,18:31,LPNR,remark 37784,yes,reading unclear
+2026-12-21,Down,36,4,33102,Train,SOG-E/Box via TKD yard,3,,19:00,19:03,2026-12-21,18:52,LPNR,,yes,reading unclear
+2026-12-21,Up,25,4,33815,Train,KRBA-NPSB,2,,19:03,19:06,2026-12-21,18:56,BRSQ,second number 34070,yes,reading unclear
+2026-12-21,Down,37,4,43050,Train,ASAN-E/Box via TKD,3,,19:10,19:13,2026-12-21,19:01,LPNR,second number 27211,yes,reading unclear
+2026-12-21,Down,38,4,ECR T-18,ECR,ECR T-18 MTC via GZB,3,,19:26,19:30,2026-12-21,19:21,LPNR,remark 20049,yes,reading unclear
+2026-12-21,Down,39,4,27504,Train,PMRG-E/Box via TKD (unclear),3,,19:52,19:55,2026-12-21,19:47,LPNR,,yes,reading unclear
+2026-12-21,Down,40,5,60114,Train,RAT-5A via TKD (unclear),3,,20:20,20:40,2026-12-21,20:11,LPNR,"remark mentions ""due to ... full"" (unclear)",yes,reading unclear
+2026-12-21,Up,26,5,14621,Train,NED-FZR,1,PF-1,20:26,20:35,2026-12-21,20:19,BRSQ,remark 37846; col12 reads 20:39,yes,reading unclear
+2026-12-21,Up,27,5,PRTP-ASE,Train,PRTP-ASE,2,,20:43,20:46,2026-12-21,20:38,BRSQ,remark 92159,,
+2026-12-21,Up,28,5,ECR SSNA,ECR,ECR SSNA via DUK,2,,21:00,21:03,2026-12-21,20:55,BRSQ,,yes,reading unclear
+2026-12-21,Up,29,5,27435,Train,BGA-SDRSA+STQ via CSA (unclear),2,,22:18,22:21,2026-12-21,22:13,BRSQ,,yes,reading unclear
+2026-12-21,Down,41,5,27272,Train,KKU+BHD+A+DE (unclear),3,,22:18,22:21,2026-12-21,22:11,LPNR,"line circled 2 or 3, read 3 because line 2 is Up only",yes,reading unclear
+2026-12-21,Down,42,5,43347,Train,ASAN-E/Box-CC Rake via TKD,3,,22:38,22:41,2026-12-21,22:30,LPNR,,,
+2026-12-21,Down,43,5,TOWER-WAGON,Tower wagon,Tower wagon to DSJ (row cut off at page edge),1,PF-1,23:55,,,23:51,LPNR,despatch time cut off,yes,reading unclear; arrival or departure time missing

@@ -1,0 +1,18 @@
+date,from,to,item,detail,register_page,verify
+2026-12-20,,,Shift handover,"20 Dec: Raman Kumar (SM DSJ) off duty at 23:00. Abhishek Sethi (SM) on duty at 23:00.",1,
+2026-12-21,,,Shift handover,"21 Dec: Abhishek Sethi (SM) off duty at 08:00. Naveen Chand Pandey (SM/DSJ) took over at 08:00.",2,
+2026-12-21,,,Shift handover,"Naveen Chand Pandey relieved at 16:00 by Prashant Singh (SM/DSJ).",4,
+2026-12-21,,,Shift handover,"Prashant Singh off duty at 23:00. Abhishek Sethi on duty at 23:00.",5,
+2026-12-21,00:05,00:35,Disconnection Track 11 BAT,"Disconnection of Track-11BAT permitted 00:05, reconnection received 00:35.",1,
+2026-12-21,01:15,01:45,Disconnection SH-78,"Disconnection of SH-78 permitted 01:15, reconnection received 01:45.",1,
+2026-12-21,00:40,01:10,Disconnection SH-80,"Disconnection of SH-80 permitted 00:40, reconnection received 01:10.",1,
+2026-12-21,01:45,02:15,Disconnection CH-11,"Disconnection of CH-11 permitted 01:45, reconnection received 02:15.",2,
+2026-12-21,09:05,09:45,Disconnection Point 53 A/B,"Disconnection of Point No 53 A/B for perimeter check 09:05 to 09:45.",2,
+2026-12-21,09:50,10:20,Disconnection Track 83 AT,"Disconnection of Track 83-AT for perimeter check 09:50 to 10:20.",2,
+2026-12-21,11:20,11:50,Disconnection Track 85-87,"Disconnection of Track 85-87 for perimeter check 11:20 to 11:50.",3,yes
+2026-12-21,12:45,14:45,"Traffic and power block DSJ yard lines 4, 5, 6","Traffic and power block on DSJ yard lines 4, 5 and 6 for ICON work, 12:45 to 14:45, message no 394/12. (Another note says the block was cancelled at 16:10.)",3,yes
+2026-12-21,14:40,15:10,Disconnection Track 01 T,"Disconnection of Track 01-T for perimeter check 14:40 to 15:10.",3,
+2026-12-21,16:10,,Traffic and power block cancelled,"Traffic and power block on DSJ yard lines 4, 5, 6 for ICON work cancelled at 16:10.",4,
+2026-12-21,17:10,17:40,Disconnection ST-48,"Disconnection of ST-48 allowed 17:10, reconnection received 17:40.",4,yes
+2026-12-21,23:00,,Block on Up DAL,"A note at the foot of the Down sheet says: for block on UP DAL (rest cut off at page edge).",5,yes
+2026-12-21,,,Mobile phone note,"Each page carries the note that mobile phones must not be used during duty. Page 5 header is numbered 5.",1,
