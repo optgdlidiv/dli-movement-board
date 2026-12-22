@@ -39,7 +39,7 @@ tr.grp td{font-weight:700;background:var(--bg)}td.l,th.l{text-align:left}.top{di
  <div class="stats" id="st"></div>
  <h2 style="margin-top:10px" id="plh">Line by line</h2><div class="tbl" style="max-height:none"><table id="pl"></table></div>
  <div class="mut" style="margin-top:6px">Arrivals by hour of day (whole period)</div><canvas id="hr"></canvas></div>
-<div class="card" id="ltcard"><h2 id="lth">Line-wise movement by type</h2><div class="mut" id="ltn"></div>
+<div class="card" id="ltcard"><h2 id="lth">Line-wise movement by type</h2><div class="ctl" style="margin:4px 0"><select id="ltm" aria-label="Rows"><option value="road">Lines as in the register (road, e.g. GZB I to IV)</option><option value="line">Station line numbers</option></select></div><div class="mut" id="ltn"></div>
  <div class="tbl" style="max-height:none"><table id="lt"></table></div><div class="mut" id="ltb" style="margin-top:6px"></div></div>
 <div class="card" id="eecard"><h2>Entry and exit of the station</h2><div class="mut" id="een"></div>
  <div class="stats" id="ees" style="margin-top:6px"></div>
@@ -270,7 +270,7 @@ async function renderSummary(){
  const cap=300;
  const dirOf=o=>/^down/i.test(o.sheet)?'DN':/^up/i.test(o.sheet)?'UP':o.sheet;
  const tm=(o,t)=>{const x=hm(t);return t-dnum(o.day)*1440>=1440?x+'*':x};
- const roadTxt=o=>o.road?o.road.st+' '+o.road.n:'';
+ const roadTxt=o=>o.road?o.road.st+' '+(['','I','II','III','IV','V','VI'][o.road.n]||o.road.n):'';
  $('ecl').innerHTML=E.length?'<tr><th>#</th>'+(nd>1?'<th>Date</th>':'')+(SCOPE=='all'?'<th>Station</th>':'')+'<th>ECR/LE as entered</th><th>Dir</th><th>Line</th><th>Road</th><th>In</th><th>At station</th><th>Sent</th><th>Clear</th><th>Sent to</th><th>Note</th></tr>'+E.slice(0,cap).map((o,k)=>`<tr class="go" data-s="${o.st}" data-d="${o.day}" data-t="${o.t1??''}"><td>${k+1}</td>${nd>1?'<td>'+dlab(o.day)+'</td>':''}${SCOPE=='all'?'<td>'+o.st+'</td>':''}<td style="color:var(--ecr)">${o.verify?'⚠ ':''}${esc(o.desc&&o.desc.toUpperCase().includes((o.train||'').toUpperCase())?o.desc.slice(0,50):(o.train||'')+(o.desc?' '+o.desc.slice(0,40):''))}${o.le?' <span class="mut">(LE)</span>':''}</td><td>${esc(dirOf(o))}</td><td>${o.line||'?'}${o.pf?' <span class="mut">'+esc(o.pf)+'</span>':''}</td><td>${esc(roadTxt(o))}</td><td>${tm(o,o.e)}</td><td>${tm(o,o.a)}</td><td>${tm(o,o.d)}</td><td>${tm(o,o.d+(o.outSide?3:1))}</td><td>${esc(o.sentTo)}</td><td>${esc([o.why,o.remark].filter(Boolean).join(' · '))}</td></tr>`).join('')+(E.length>cap?`<tr><td class="mut" colspan="12">First ${cap} of ${E.length} shown.</td></tr>`:''):'';
  renderTypes(W,SCOPE,who,nd);
  SUM={hr:hrs(W),ehr:hrs(E)};charts()}
@@ -279,11 +279,15 @@ const sheetName=x=>/^down/i.test(x)?'DN (Down)':/^up/i.test(x)?'UP (Up)':x||'Oth
 const sheetRank=x=>/^down|^arr/i.test(x)?0:/^up|^dep/i.test(x)?1:2;
 const tcells=a=>TYPES.map(t=>{const v=a.filter(o=>o.cls==t).length;return`<td class="n${v?'':' z'}">${v||'·'}</td>`}).join('')+`<td class="n"><b>${a.length}</b></td>`;
 function renderTypes(W,scope,who,nd){
- const lh='<tr><th>'+(scope=='all'?'Station':'Line')+'</th>'+TYPES.map(t=>'<th class="n">'+t+'</th>').join('')+'<th class="n">Total</th></tr>';
  $('lth').textContent='Line-wise movement by type, DN and UP · '+(scope=='all'?'all stations':ST);
- $('ltn').textContent=who+' · '+W.length+' movements'+(nd>1?' over '+nd+' days':'')+'. Follows the Period and Scope chosen in Summary. ECR/LE is kept in its own column and is not counted under Mail, EMU, Pass or Goods.';
- const keys=scope=='all'?STN.map(s=>s[0]):LAY.lines.map(l=>l.id).concat(W.some(o=>!o.line)?['?']:[]);
- const kf=o=>scope=='all'?o.st:(o.line||'?');
+ $('ltn').textContent=(scope!='all'&&$('ltm').value=='road'&&!byRoad?'This register does not write the neighbouring line (like GZB I to IV), so station line numbers are shown. ':'')+who+' · '+W.length+' movements'+(nd>1?' over '+nd+' days':'')+'. Follows the Period and Scope chosen in Summary. ECR/LE is kept in its own column and is not counted under Mail, EMU, Pass or Goods.';
+ const ROMS=['','I','II','III','IV','V','VI'],byRoad=scope!='all'&&$('ltm').value=='road'&&W.filter(o=>o.road).length*2>=W.length;
+ $('ltm').style.display=scope=='all'?'none':'';
+ const rst=[...new Set(W.filter(o=>o.road).map(o=>o.road.st))],rl=o=>(rst.length>1?o.road.st+' ':'')+(ROMS[o.road.n]||o.road.n);
+ const lh='<tr><th>'+(scope=='all'?'Station':byRoad?'Line':'Station line')+'</th>'+TYPES.map(t=>'<th class="n">'+t+'</th>').join('')+'<th class="n">Total</th></tr>';
+ const kf=o=>scope=='all'?o.st:byRoad?(o.road?rl(o):'?'):(o.line||'?');
+ const keys=scope=='all'?STN.map(s=>s[0]):byRoad?[...new Set(W.map(kf))].sort((a,b)=>a=='?'?1:b=='?'?-1:a.localeCompare(b,undefined,{numeric:true})||0):LAY.lines.map(l=>l.id).concat(W.some(o=>!o.line)?['?']:[]);
+ if(byRoad)keys.sort((a,b)=>a=='?'?1:b=='?'?-1:(ROMS.indexOf(a.split(' ').pop())||99)-(ROMS.indexOf(b.split(' ').pop())||99)||a.localeCompare(b));
  const sheets=[...new Set(W.map(o=>o.sheet))].sort((a,b)=>sheetRank(a)-sheetRank(b));
  let h=lh;
  sheets.forEach(sh=>{const a=W.filter(o=>o.sheet==sh);
@@ -346,7 +350,7 @@ $('tl').onclick=e=>{const b=e.target.getBoundingClientRect();go(Math.round((e.cl
 $('log').onclick=e=>{const tr=e.target.closest('tr.go');if(tr){go(+tr.dataset.t);$('yard').scrollIntoView({behavior:'smooth',block:'center'})}};
 $('pl').onclick=e=>{const tr=e.target.closest('tr.go');if(!tr)return;if(tr.dataset.s){location.hash=tr.dataset.s+'/'+DAY;return}$('fl').value=tr.dataset.l;log();$('log').scrollIntoView({behavior:'smooth'})};
 $('ecl').onclick=e=>{const tr=e.target.closest('tr.go');if(!tr)return;if(tr.dataset.s==ST&&tr.dataset.d==DAY&&tr.dataset.t!=='')go(+tr.dataset.t);else location.hash=tr.dataset.s+'/'+tr.dataset.d};
-$('per').onchange=$('scope').onchange=renderSummary;
+$('per').onchange=$('scope').onchange=$('ltm').onchange=renderSummary;
 $('fl').onchange=$('fx').onchange=$('q').oninput=log;$('col').onchange=()=>{buildLegend();draw(true);timeline()};
 $('stn').innerHTML=STN.map(s=>`<option>${s[0]}</option>`).join('');
 $('stn').onchange=()=>{location.hash=$('stn').value};$('day').onchange=()=>{setDay($('day').value);history.replaceState(null,'','#'+ST+'/'+DAY)};
