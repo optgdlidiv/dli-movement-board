@@ -1,0 +1,67 @@
+#!/usr/bin/env python3
+"""Turn the hand-transcribed DKZ double line train register rows (tools/dkz_register_rows.txt)
+into data/dkz_register_2026-12-21.csv and data/dkz_work_items_2026-12-21.csv. Edit the rows file, then rerun.
+Row format: sheet(U/D)|date|page|train|description|line|kind|arrive|depart|entered_section|remark|verify(v)
+Times are HHMM. arrive = col 6 (train out of section signal sent, i.e. reached DKZ), depart = col 15 (train entering
+section signal sent), entered_section = col 5, line = circled number in col 9 (DKZ line 1 to 6).
+Up sheet (left page): DLI -> DKZ -> DBSI, uses lines 3, 2, 1. Down sheet (right page): DBSI -> DKZ -> DLI, uses lines 5, 4.
+Red rows are shunting work to or from DEE (via point 38); they have a line 1 but no real train. The register covers
+20 Dec 23:54 to about 03:00 on 22 Dec (sheets serial 6 and 10).
+"""
+import csv, json, pathlib
+root = pathlib.Path(__file__).resolve().parent.parent
+rows = [l.rstrip('\n').split('|') for l in open(root/'tools/dkz_register_rows.txt', encoding='utf8') if l.strip()]
+lay = json.load(open(root/'data/layouts/DKZ.json'))
+plat = {l['id']: '/'.join(l['platforms']) for l in lay['lines']}
+L, R = lay['connections']['left'], lay['connections']['right']
+union = lambda stubs, k: set().union(*[set(s[k]) for s in stubs])
+LR_L, LR_R, RL_R, RL_L = union(L, 'lr'), union(R, 'lr'), union(R, 'rl'), union(L, 'rl')
+hm = lambda t: t[:2] + ':' + t[2:] if t.strip() else ''
+nextday = lambda d: '%d-%02d-%02d' % (int(d[:4]), int(d[5:7]), int(d[8:]) + 1)
+out = []; sn = {'U': 0, 'D': 0}
+for r in rows:
+    assert len(r) == 12, r
+    sheet, date, page, train, desc, ln, kind, arr, dep, ent, rem, ver = r
+    sn[sheet] += 1
+    toks = [t.strip() for t in rem.split(';')]
+    term = 'T' in toks
+    orig = not arr and bool(dep)
+    ecr = train.upper().startswith('ECR') or 'ECR' in desc.upper().split()
+    eng = train in ('E/L', 'L/E') or 'engine' in desc.lower()
+    reasons = ['reading unclear'] if ver.strip() == 'v' else []
+    if ln and ln not in plat: reasons.append('line not in DKZ layout')
+    if ln in plat:
+        ok = (RL_L & RL_R) if sheet == 'U' else (LR_L & LR_R)
+        if ln not in ok: reasons.append('line not allowed on this sheet by connection table')
+    if not ln: reasons.append('line not written')
+    if not arr and not dep: reasons.append('no times')
+    elif arr and not dep: reasons.append('departure missing')
+    ddate = date
+    if arr and dep and dep < arr:
+        if int(arr[:2]) * 60 + int(arr[2:]) - int(dep[:2]) * 60 - int(dep[2:]) > 720: ddate = nextday(date)
+        else: reasons.append('departure before arrival')
+    d = f'{desc} (terminates at DKZ)' if term and 'terminate' not in desc else desc
+    out.append({'date': date, 'sheet': 'Up' if sheet == 'U' else 'Down', 'sn': sn[sheet], 'page': page, 'train': train,
+      'type': 'ECR' if ecr else 'Engine' if eng else 'Train', 'description': d, 'line': ln, 'platform': plat.get(ln, ''), 'code': kind,
+      'arrive': hm(arr), 'depart': hm(dep), 'depart_date': ddate if dep else '', 'entered_section': hm(ent),
+      'terminates': 'yes' if term else '', 'originates': 'yes' if orig else '',
+      'sent_to': 'DBSI' if sheet == 'U' else 'DLI', 'remark': rem.replace('T;', '').strip(' ;') if rem != 'T' else '',
+      'verify': 'yes' if reasons else '', 'verify_reason': '; '.join(reasons)})
+out.sort(key=lambda x: (x['date'], x['arrive'] or x['depart']))
+with open(root/'data/dkz_register_2026-12-21.csv', 'w', newline='', encoding='utf8') as f:
+    w = csv.DictWriter(f, fieldnames=list(out[0])); w.writeheader(); w.writerows(out)
+work = [
+ ('2026-12-21', 'Shift handover', 'Relieved at 08:15 by SM Pankaj Kumar Jha (DKZ), who took charge at 08:00 per the notes. At 16:15 he handed over to K N Pandey. At 23:45 Jay Mangal SM DKZ took charge (the note says relieved at 00:15 on 22 Dec). Names read from handwriting, unconfirmed.', 3, 'yes'),
+ ('2026-12-21', 'Signal disconnection', 'Disconnection of signal no. 37 from 08:30 to 08:50, reconnected at 08:50 with indication on the panel (page 3).', 3, ''),
+ ('2026-12-21', 'Power block', 'P/B and T/B permitted by CNL from 12:10 to 13:20 for OHE work at points 143a, 143b and 149a, 149b. Cancelled at 13:20 (page 5).', 5, 'yes'),
+ ('2026-12-21', 'Relay room', 'Relay room opened at 10:20 for MSDAC description (DKZ 63, CNL 17), closed at 12:15 (page 3).', 3, 'yes'),
+ ('2026-12-22', 'Night inspection', 'Night inspection by SS DKZ noted around 02:00 (page 9).', 9, 'yes'),
+ ('2026-12-21', 'Shunting', 'Red rows are shunting movements between DEE and DKZ via point 38, mostly with ECR rakes. They appear as engine or ECR rows with a line 1 and no real train number.', 1, ''),
+ ('2026-12-21', 'Data gap', 'No Down rows between 07:10 and 08:16, and no Up rows between 16:56 and 17:58 in the pages supplied.', 3, 'yes'),
+]
+with open(root/'data/dkz_work_items_2026-12-21.csv', 'w', newline='', encoding='utf8') as f:
+    w = csv.writer(f); w.writerow(['date', 'from', 'to', 'item', 'detail', 'register_page', 'verify'])
+    for d, item, det, pg, v in work: w.writerow([d, '', '', item, det, pg, v])
+print(len(out), 'rows;', sn['U'], 'up,', sn['D'], 'down;', sum(1 for o in out if o['verify']), 'flagged;', sum(1 for o in out if o['type']=='ECR'), 'ECR;', sum(1 for o in out if o['terminates']), 'terminate;', sum(1 for o in out if o['originates']), 'originate')
+for o in out:
+    if 'allowed' in o['verify_reason'] or 'before' in o['verify_reason'] or 'not in' in o['verify_reason'] or 'missing' in o['verify_reason']: print(' check', o['sheet'], o['train'], o['line'], o['arrive'], o['depart'], o['verify_reason'])
