@@ -1,0 +1,58 @@
+#!/usr/bin/env python3
+"""Turn the hand-transcribed SZM (Subzi Mandi) double line train register rows (tools/szm_register_rows.txt)
+into data/szm_register_2026-12-21.csv and data/szm_work_items_2026-12-21.csv. Edit the rows file, then rerun.
+Row format: sheet(U/D)|date|page|train|description|line|arrive|depart|entered_section|sent_to_or_remark|remark|verify(v)
+For Down rows field 10 is the destination (NDLS or DLI); for Up rows field 10 is a note (trains go on to ANDI).
+Times are HHMM. arrive = col 6 (train out of section signal sent, train reached SZM), depart = col 15 (train entering
+section signal sent, train sent on), entered_section = col 5. line = circled number (col 7 on most pages, col 9 on pages 3 and 4).
+Up sheet: DLI/NDLS -> SZM -> ANDI (R-L on the layout, lines 4, 3, 1). Down sheet: ANDI -> SZM -> DLI/NDLS (L-R, lines 4, 3, 2).
+"""
+import csv, json, pathlib
+root = pathlib.Path(__file__).resolve().parent.parent
+rows = [l.rstrip('\n').split('|') for l in open(root/'tools/szm_register_rows.txt', encoding='utf8') if l.strip()]
+lay = json.load(open(root/'data/layouts/SZM.json'))
+plat = {l['id']: '/'.join(l['platforms']) for l in lay['lines']}
+stub = {s['stub']: s for side in ('left', 'right') for s in lay['connections'][side]}
+OK = {'U': set(stub['ANDI_2']['rl']) & set(stub['DLI_UP']['rl']), 'D': set(stub['ANDI_1']['lr']) & set(stub['DLI_DN']['lr'])}
+hm = lambda t: t[:2] + ':' + t[2:] if t.strip() else ''
+nextday = lambda d: '%d-%02d-%02d' % (int(d[:4]), int(d[5:7]), int(d[8:]) + 1)
+out = []; sn = {'U': 0, 'D': 0}
+for r in rows:
+    if r[0] == 'U' and len(r) == 11: r.insert(9, '')
+    if r[0] == 'D' and len(r) == 11: r.append('')
+    if r[0] == 'U' and r[9] == 'SZM->ANDI': r[9] = ''
+    assert len(r) == 12, r
+    sheet, date, page, train, desc, ln, arr, dep, ent, to, rem, ver = r
+    sn[sheet] += 1
+    reasons = ['reading unclear'] if ver.strip() == 'v' else []
+    if ln and ln not in OK[sheet]: reasons.append('line not allowed on this sheet by connection table')
+    if not arr or not dep: reasons.append('arrival or departure time missing')
+    ddate = date
+    if arr and dep and dep < arr:
+        if arr >= '2300' and dep < '0100': ddate = nextday(date)
+        else: reasons.append('departure before arrival')
+    ecr = train.upper().startswith('ECR') or desc.upper().startswith('ECR') or ' ECR' in desc.upper()
+    typ = 'ECR' if ecr else 'Engine' if 'engine' in desc.lower() else 'Train'
+    train = train.rstrip('BC') if train[:-1].isdigit() and train[-1] in 'BC' else train
+    out.append({'date': date, 'sheet': 'Up' if sheet == 'U' else 'Down', 'sn': sn[sheet], 'page': page, 'train': train, 'type': typ,
+      'description': desc, 'line': ln, 'platform': plat.get(ln, ''), 'arrive': hm(arr), 'depart': hm(dep), 'depart_date': ddate if dep else '',
+      'entered_section': hm(ent), 'sent_to': 'ANDI' if sheet == 'U' else to, 'remark': rem.strip(),
+      'verify': 'yes' if reasons else '', 'verify_reason': '; '.join(reasons)})
+out.sort(key=lambda x: (x['date'], x['arrive'] or x['depart']))
+with open(root/'data/szm_register_2026-12-21.csv', 'w', newline='', encoding='utf8') as f:
+    w = csv.DictWriter(f, fieldnames=list(out[0])); w.writeheader(); w.writerows(out)
+work = [
+ ('2026-12-20', 'Shift handover', 'Staff relieved at about 23:15 on 20 Dec, new duty SM/SZM took over. Names not legible.', 1, 'yes'),
+ ('2026-12-21', 'Shift handover', 'Relieved at 08:00 (21 Dec). Name not legible.', 2, 'yes'),
+ ('2026-12-21', 'Shift handover', 'Relieved at 16:00 (21 Dec), taken over at 16:00 by a Sharma (first name not legible).', 4, 'yes'),
+ ('2026-12-21', 'Shift handover', 'Relieved at 23:30 (21 Dec), Sunil Kumar SM/SZM on duty from 23:30.', 5, ''),
+ ('2026-12-21', 'Stabled rake', 'Down sheet page 3: line 3 has ECR/DLI and ECR engine DLI stabled at 11:10.', 3, 'yes'),
+ ('2026-12-21', 'ECR movement', 'ECR 15658 arrived Up on line 4 at about 13:35 and was sent Down to DLI at 17:49.', 3, 'yes'),
+ ('2026-12-21', 'Note', 'Hindi note at the top of Up pages: do not use mobile phone during duty.', 3, ''),
+]
+with open(root/'data/szm_work_items_2026-12-21.csv', 'w', newline='', encoding='utf8') as f:
+    w = csv.writer(f); w.writerow(['date', 'from', 'to', 'item', 'detail', 'register_page', 'verify'])
+    for d, item, det, pg, v in work: w.writerow([d, '', '', item, det, pg, v])
+print(len(out), 'rows;', sn['U'], 'up,', sn['D'], 'down;', sum(1 for o in out if o['verify']), 'flagged;', sum(1 for o in out if o['type']=='ECR'), 'ECR')
+for o in out:
+    if 'allowed' in o['verify_reason'] or 'before' in o['verify_reason']: print(' check', o['sheet'], o['train'], o['line'], o['verify_reason'])
