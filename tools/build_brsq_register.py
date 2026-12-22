@@ -55,8 +55,7 @@ work = [
  ('2026-12-21', 'Shift handover', 'M K Singh SM took charge at 15:00 on 21 Dec (page 3 note). He was relieved at 22:00 and Deepak Kumar took over (page 4).', 3, ''),
  ('2026-12-21', 'Staff note', 'Sh. Dilip and Lokesh at the BRSQ panel room after patrolling (page 1). Patrolling staff Rajender and Nanku arrived 04:35 and 23:15, Rajender and Manku at 01:55 on 22 Dec.', 1, 'yes'),
  ('2026-12-21', 'Disconnection', 'Track circuit disconnections noted in red on page 3: AG1 T from 18:35 to 19:05 and IT term 19:20 to 19:50, and on the Down side 04 AT/BT 16:15 to 16:45 (numbers partly legible).', 3, 'yes'),
- ('2026-12-22', 'Block', 'Block notes on 22 Dec (Up/Down line, between SWNR and ONKP?) at about 23:55 to 03:20. Details not legible.', 4, 'yes'),
- ('2026-12-21', 'Note', 'ECR 06574 for CDG passed Up at 11:02 on line 2. NZM register shows it left NZM at 10:35.', 1, ''),
+ ('2026-12-22', 'Block', 'Up/Down block notes on 22 Dec at about 03:20 and 04:35. Details not legible.', 4, 'yes'),
  ('2026-12-21', 'Data gap', 'No Up rows between 14:10 and 16:17 and the Down sheet has a gap near 14:25 to 15:12 in the photos supplied.', 2, 'yes'),
 ]
 with open(root/'data/brsq_work_items_2026-12-21.csv', 'w', newline='', encoding='utf8') as f:
