@@ -1,0 +1,277 @@
+date,sheet,sn,page,train,type,description,line,platform,code,arrive,depart,depart_date,entered_section,terminates,originates,sent_to,remark,verify,verify_reason
+2026-12-20,Down,2,1,12478,Train,12478 JAMNAGAR?-SVDK Super (unclear),5,,ML,22:05,22:05,2026-12-20,22:01,,,OKA/LPNR,,,
+2026-12-20,Down,3,1,12416,Train,12416 Indore,6,PF-5/PF-4,ML,22:13,22:15,2026-12-20,22:05,,,OKA/LPNR,,,
+2026-12-20,Up,1,1,12807,Train,12807 VSKP-NZM (terminates at NZM),9,PF-7/PF-6,ML,22:25,,,22:05,yes,,TKJ,,,
+2026-12-20,Up,2,1,12781,Train,12781 to NZM (origin unclear) (terminates at NZM),10,PF-8,M,22:30,,,22:28,yes,,TKJ,,yes,reading unclear
+2026-12-20,Down,1,1,JSPP-BVH,Train,JSPP-BVH goods (number unclear),2,,GL,22:35,22:45,2026-12-20,21:59,,,OKA/LPNR,31565+31781,yes,reading unclear
+2026-12-20,Down,5,1,22456,Train,22456 KLK-SNSI,6,PF-5/PF-4,M,22:48,22:50,2026-12-20,22:41,,,OKA/LPNR,,,
+2026-12-20,Down,4,1,PRTP-KRCA,Train,PRTP-KRCA via TKD goods (number unclear),2,,G,22:55,23:35,2026-12-20,22:37,,,OKA/LPNR,32234,yes,reading unclear
+2026-12-20,Down,6,1,12722,Train,12722 NZM-HYB (originates),8,PF-7/PF-6,M,,22:57,2026-12-20,,,yes,OKA/LPNR,T as 22456,,
+2026-12-20,Down,8,1,22408,Train,22408 NZM-ABKP (originates),7,PF-5/PF-4,M,,23:05,2026-12-20,,,yes,OKA/LPNR,T as 12722,,
+2026-12-20,Up,4,1,NS2,Train,NS2-E-BCN KSGY goods via GZB,1,,G,23:18,23:18,2026-12-20,23:13,,,TKJ,,yes,reading unclear
+2026-12-20,Up,5,1,11077,Train,11077 PUNE-JAT,3,PF-3/PF-2,M,23:26,23:28,2026-12-20,23:20,,,TKJ,,yes,reading unclear
+2026-12-20,Down,9,1,22404,Train,22404 NDLS-PDY,5,,M,23:30,23:30,2026-12-20,23:27,,,OKA/LPNR,,,
+2026-12-20,Up,6,1,12137,Train,12137 CSMT-FZR,2A,PF-3/PF-2,M,23:40,23:42,2026-12-20,23:33,,,TKJ,,,
+2026-12-20,Down,10,1,ECR 12409,ECR,ECR 12409 to FDB,4,,M,,23:40,2026-12-20,,,yes,OKA/LPNR,ECR,yes,line not allowed on departure side (OKA/LPNR) by connection table
+2026-12-20,Down,11,1,20156,Train,20156 NDLS-DADN,6,PF-5/PF-4,M,23:43,23:45,2026-12-20,23:36,,,OKA/LPNR,,yes,reading unclear
+2026-12-20,Down,7,1,MJOG,Train,MJOG-NDT via TKD goods (number unclear),2,,G,23:50,00:27,2026-12-21,23:10,,,OKA/LPNR,49119,yes,reading unclear
+2026-12-21,Up,7,1,12279,Train,12279 VGLJ-NZM (terminates at NZM),8,PF-7/PF-6,M,00:05,,,23:58,yes,,TKJ,,,
+2026-12-21,Up,8,1,64019,Train,64019 PWL-NDLS,2A,PF-3/PF-2,M,00:21,00:22,2026-12-21,00:16,,,TKJ,,yes,reading unclear
+2026-12-21,Up,9,1,22469,Train,22469 KURJ-NZM (terminates at NZM),3,PF-3/PF-2,M,00:25,,,00:19,yes,,TKJ,,,
+2026-12-21,Up,3,1,ACLR,Train,ACLR-PNKM goods via GZB (number unclear),1,,D/G,00:30,00:30,2026-12-21,22:42,,,TKJ,,yes,reading unclear
+2026-12-21,Down,13,1,64076,Train,64076 NDLS-PWL,6,PF-5/PF-4,M,00:33,00:34,2026-12-21,00:28,,,OKA/LPNR,,,
+2026-12-21,Up,10,1,16317,Train,16317 CAPE-SVDK,2A,PF-3/PF-2,M,00:34,00:39,2026-12-21,00:28,,,TKJ,,,
+2026-12-21,Down,12,1,BSCS,Train,BSCS+YD-SAS via TKD goods (number unclear),2,,G,00:35,01:33,2026-12-21,23:55,,,OKA/LPNR,42807,yes,reading unclear
+2026-12-21,Up,12,1,11905,Train,11905 AGC-HSX,4,,M,00:44,00:48,2026-12-21,00:40,,,TKJ,,yes,reading unclear
+2026-12-21,Up,11,1,PWL-BXG,Train,PWL-BXG goods via GZB (number unclear),1,,G,00:50,00:50,2026-12-21,00:48,,,TKJ,,yes,reading unclear
+2026-12-21,Up,13,1,ECR 22469,ECR,ECR of 22469 to SSB (arrival not written),3,PF-3/PF-2,M,,01:00,2026-12-21,,,yes,TKJ,ECR,yes,reading unclear
+2026-12-21,Down,15,1,12782,Train,"12782? to NZM (unclear, terminates)",9,PF-7/PF-6,M,01:15,,,01:08,yes,,OKA/LPNR,,yes,reading unclear
+2026-12-21,Up,14,1,ART,Train,ART for MB? (number unclear),4,,M,01:23,01:23,2026-12-21,01:20,,,TKJ,,yes,reading unclear
+2026-12-21,Up,15,1,18237,Train,18237 KRBA-ASR,1A,PF-1,G,01:35,01:48,2026-12-21,01:29,,,TKJ,,,
+2026-12-21,Up,16,1,90451,Train,90451 SGAC-NDLS,4,,M,01:36,01:36,2026-12-21,01:33,,,TKJ,,yes,reading unclear
+2026-12-21,Up,18,2,12001,Train,12001 RKMP-NDLS,4,,M,01:48,01:48,2026-12-21,01:45,,,TKJ,,,
+2026-12-21,Down,14,1,GMC,Train,GMC TKD goods for SSB yard (unclear),2,,G,01:50,02:00,2026-12-21,00:40,,,OKA/LPNR,38952,yes,reading unclear
+2026-12-21,Up,17,1,12401,Train,12401 KOTA?-DDN (unclear),1A,PF-1,G,02:00,02:10,2026-12-21,01:44,,,TKJ,,yes,reading unclear
+2026-12-21,Up,19,2,22653,Train,22653 TVC-NZM (terminates at NZM),10,PF-8,M,02:05,,,01:58,yes,,TKJ,,,
+2026-12-21,Down,17,2,SKTN-PNP,Train,SKTN-PNP goods (number unclear),2,,G,02:12,02:18,2026-12-21,01:52,,,OKA/LPNR,,yes,reading unclear
+2026-12-21,Up,20,2,20807,Train,20807? VSKP-ASR (number unclear),2A,PF-3/PF-2,M,02:19,02:21,2026-12-21,02:12,,,TKJ,,yes,reading unclear
+2026-12-21,Down,18,2,FUT-NMG,Train,FUT-NMG ADI via TKD goods (number unclear),2,,G,02:34,02:34,2026-12-21,02:13,,,OKA/LPNR,43294,yes,reading unclear
+2026-12-21,Up,21,2,19019,Train,19019 BDTS-HW,1A,PF-1,G,02:40,02:55,2026-12-21,02:33,,,TKJ,,,
+2026-12-21,Up,23,2,L/E,Engine,L/E? light engine to NZM (writing unclear) (terminates at NZM),4,,M,02:45,,,02:40,yes,,TKJ,,yes,reading unclear
+2026-12-21,Down,16,1,FN-DBKM,Train,FN-DBKM via TKD goods (number unclear),2,,E/G,02:50,02:50,2026-12-21,01:25,,,OKA/LPNR,34549,yes,reading unclear
+2026-12-21,Up,24,2,06574,Train,06574 SBC-NZM (terminates at NZM),8,PF-7/PF-6,M,02:55,,,02:48,yes,,TKJ,,,
+2026-12-21,Up,25,2,64051,Train,64051 PWL-GZB,2A,PF-3/PF-2,M,03:00,03:01,2026-12-21,02:55,,,TKJ,,,
+2026-12-21,Down,19,2,SBSP-PNP,Train,SBSP-PNP goods (number unclear),2,,G,03:00,03:00,2026-12-21,02:37,,,OKA/LPNR,32286,yes,reading unclear
+2026-12-21,Up,22,2,ASN-E-BOX,Train,ASN-E-BOX goods via GZB (number unclear),1,,D/G,03:15,03:15,2026-12-21,02:32,,,TKJ,418,yes,reading unclear
+2026-12-21,Up,26,2,11057,Train,11057 CSMT-ASR,3,PF-3/PF-2,M,03:21,03:23,2026-12-21,03:14,,,TKJ,,,
+2026-12-21,Down,21,2,L/E,Engine,L/E? light engine to TKD (writing unclear),9,PF-7/PF-6,M,,03:25,2026-12-21,,,yes,OKA/LPNR,22979,yes,reading unclear
+2026-12-21,Down,20,2,PRTP-E-BCN,Train,PRTP-E-BCN KLE goods (number unclear),2,,G,03:28,03:30,2026-12-21,03:00,,,OKA/LPNR,27974,yes,reading unclear
+2026-12-21,Up,27,2,ECR 12002,ECR,ECR? 12002 to NDLS (reading unclear),2A,PF-3/PF-2,M,03:32,03:32,2026-12-21,03:22,,,TKJ,306; ECR,yes,reading unclear
+2026-12-21,Down,22,2,KIFH-GDGH,Train,KIFH-GDGH goods (number unclear),2,,G,03:48,03:50,2026-12-21,03:30,,,OKA/LPNR,49415,yes,reading unclear
+2026-12-21,Up,28,2,20155,Train,20155 DADN-NDLS,3,PF-3/PF-2,M,04:01,04:03,2026-12-21,03:54,,,TKJ,,,
+2026-12-21,Down,23,2,HTGD-HTPP,Train,HTGD-HTPP goods (number unclear),2,,G,04:02,04:02,2026-12-21,03:50,,,OKA/LPNR,38312,yes,reading unclear
+2026-12-21,Up,30,2,22181,Train,22181 JBP-NZM (terminates at NZM),7,PF-5/PF-4,M,04:15,,,04:08,yes,,TKJ,,,
+2026-12-21,Up,29,2,PPSP-PRTP,Train,PPSP-PRTP goods via GZB (number unclear),1,,D/G,04:30,04:30,2026-12-21,03:58,,,TKJ,LV ECR 606?,yes,reading unclear
+2026-12-21,Down,24,2,12904,Train,12904 ASR-MMCT,2A,PF-3/PF-2,G,04:33,04:48,2026-12-21,04:26,,,OKA/LPNR,,yes,reading unclear
+2026-12-21,Up,31,2,12919,Train,12919 DADN-SVDK,3,PF-3/PF-2,M,04:38,04:40,2026-12-21,04:31,,,TKJ,,,
+2026-12-21,Up,32,2,22167,Train,22167 to NZM (terminates at NZM),6,PF-5/PF-4,M,04:45,,,04:38,yes,,TKJ,,yes,reading unclear
+2026-12-21,Down,25,2,L/E,Engine,L/E? light engine to TKD (writing unclear),5,,M,,04:45,2026-12-21,,,yes,OKA/LPNR,14832,yes,reading unclear
+2026-12-21,Up,34,3,12721,Train,12721 HYB-NZM (terminates at NZM),8,PF-7/PF-6,M,04:55,,,04:49,yes,,TKJ,,,
+2026-12-21,Up,35,3,12471,Train,12471 BDTS-SVDK,2A,PF-3/PF-2,M,05:05,05:07,2026-12-21,05:00,,,TKJ,,,
+2026-12-21,Down,26,3,14102,Train,14102 DDN-KOTA (unclear),1A,PF-1,G,05:08,05:22,2026-12-21,05:01,,,OKA/LPNR,,yes,reading unclear
+2026-12-21,Down,27,3,12782,Train,12782 NZM-MYS (originates),9,PF-7/PF-6,M,,05:10,2026-12-21,,,yes,OKA/LPNR,,,
+2026-12-21,Up,33,2,PYLA-BTRA,Train,PYLA-BTRA goods via GZB (number unclear),1,,G,05:12,05:12,2026-12-21,04:45,,,TKJ,418,yes,reading unclear
+2026-12-21,Up,36,3,12447,Train,12447 MKP?-NZM (terminates at NZM),7,PF-5/PF-4,M,05:15,,,05:09,yes,,TKJ,,yes,reading unclear
+2026-12-21,Down,28,3,12642,Train,12642 NZM-CAPE (originates),10,PF-8,M,,05:20,2026-12-21,,,yes,OKA/LPNR,,,
+2026-12-21,Down,29,3,18238,Train,18238 ASR-?,2A,PF-3/PF-2,G,05:30,05:42,2026-12-21,05:23,,,OKA/LPNR,,yes,reading unclear
+2026-12-21,Up,37,3,22691,Train,22691 SBC-NZM (terminates at NZM),10,PF-8,M,05:35,,,05:29,yes,,TKJ,,,
+2026-12-21,Down,30,3,12138,Train,12138 FZR-CSMT,5,,M,05:35,05:35,2026-12-21,05:29,,,OKA/LPNR,,,
+2026-12-21,Up,38,3,20805,Train,20805 VSKP-NDLS,4,,M,05:38,05:38,2026-12-21,05:35,,,TKJ,,,
+2026-12-21,Down,31,3,12618,Train,12618 NZM-ERS (originates),8,PF-7/PF-6,M,,05:38,2026-12-21,,,yes,OKA/LPNR,T as 12138,,
+2026-12-21,Down,32,3,BSCS-BVH,Train,BSCS-BVH goods (number unclear),2,,G,05:58,05:58,2026-12-21,05:42,,,OKA/LPNR,,yes,reading unclear
+2026-12-21,Up,39,3,12415,Train,12415 INDB-NDLS,2A,PF-3/PF-2,M,06:00,06:02,2026-12-21,05:55,,,TKJ,,,
+2026-12-21,Up,40,3,12279,Train,"12279? to NZM (same number as at 00:05, unclear) (terminates at NZM)",8,PF-7/PF-6,M,06:15,,,06:08,yes,,TKJ,,yes,reading unclear
+2026-12-21,Down,33,3,12002,Train,12002 to NDLS (unclear),5,,M,06:16,06:16,2026-12-21,06:13,,,OKA/LPNR,,yes,reading unclear
+2026-12-21,Down,35,3,12264,Train,12264 NZM-Pune (originates),6,PF-5/PF-4,M,,06:25,2026-12-21,,,yes,OKA/LPNR,T as 12002,,
+2026-12-21,Up,41,3,12621,Train,12621 MAS-NDLS,2A,PF-3/PF-2,M,06:30,06:32,2026-12-21,06:23,,,TKJ,,,
+2026-12-21,Down,34,3,12450,Train,12450 CDG-MAS,6,PF-5/PF-4,M,06:35,06:37,2026-12-21,06:22,,,OKA/LPNR,CRL 12264,,
+2026-12-21,Down,36,3,64062,Train,64062 NDLS-PWL,1A,PF-1,E/G,06:46,06:47,2026-12-21,06:40,,,OKA/LPNR,,,
+2026-12-21,Up,43,3,12964,Train,12964 UDZ-NZM (terminates at NZM),7,PF-5/PF-4,M,06:50,,,06:44,yes,,TKJ,,,
+2026-12-21,Up,42,3,IAGR-KIFH,Train,IAGR-KIFH goods via GZB (number unclear),1,,G,06:57,06:57,2026-12-21,06:52,,,TKJ,38672,yes,reading unclear
+2026-12-21,Down,37,3,12808,Train,12808 NZM-VSKP (originates),9,PF-7/PF-6,M,,07:00,2026-12-21,,,yes,OKA/LPNR,,,
+2026-12-21,Down,39,3,12280,Train,12280 NZM-Taj (originates),10,PF-8,ML,,07:08,2026-12-21,,,yes,OKA/LPNR,T as 12008?,yes,reading unclear
+2026-12-21,Down,38,3,64908,Train,64908 SSB-BVH,1A,PF-1,E/G,07:16,07:17,2026-12-21,07:13,,,OKA/LPNR,,,
+2026-12-21,Up,44,3,12493,Train,12493 MRJ-NZM Darshan (terminates at NZM),10,PF-8,ML,07:20,,,07:12,yes,,TKJ,,yes,reading unclear
+2026-12-21,Up,45,3,12615,Train,12615 MAS-NDLS GT,3,PF-3/PF-2,ML,07:27,07:29,2026-12-21,07:20,,,TKJ,,,
+2026-12-21,Down,40,4,20452,Train,20452? NDLS-SGNR (unclear),5,,ML,07:32,07:32,2026-12-21,07:27,,,OKA/LPNR,,yes,reading unclear
+2026-12-21,Up,46,4,64053,Train,64053 EMU (destination not written),1A,PF-1,GL EMU,07:33,07:34,2026-12-21,07:29,,,TKJ,,yes,reading unclear
+2026-12-21,Down,41,4,22654,Train,22654 NZM-TVC (originates),6,PF-5/PF-4,ML,,07:35,2026-12-21,,,yes,OKA/LPNR,,,
+2026-12-21,Up,47,4,12723,Train,12723 Telangana HYB-NDLS,2A,PF-3/PF-2,ML,07:39,07:41,2026-12-21,07:33,,,TKJ,,,
+2026-12-21,Up,50,4,C/E/G,Train,C/E/G? to NDLS (unclear),3,PF-3/PF-2,ML,,07:55,2026-12-21,,,yes,TKJ,30150,yes,reading unclear
+2026-12-21,Up,48,4,12121,Train,12121? to NZM (unclear) (terminates at NZM),3,PF-3/PF-2,ML,08:00,,,07:53,yes,,TKJ,,yes,reading unclear
+2026-12-21,Down,42,4,EMU,Train,EMU rake to TKD shed (number unclear),2,,EMU/GL,08:03,08:03,2026-12-21,07:59,,,OKA/LPNR,30432+22780,yes,reading unclear
+2026-12-21,Up,51,4,12649,Train,12649 YPR-NZM (terminates at NZM),8,PF-7/PF-6,ML,08:10,,,08:02,yes,,TKJ,,,
+2026-12-21,Up,49,4,KUN-DMFC,Train,KUN-DMFC + FCGC goods via GZB (number unclear),1,,GL/OAL,08:15,08:15,2026-12-21,07:56,,,TKJ,SCR 6698,yes,reading unclear
+2026-12-21,Up,52,4,12951,Train,12951 MMCT-NDLS,4,,ML,08:17,08:17,2026-12-21,08:14,,,TKJ,,,
+2026-12-21,Down,43,4,12650,Train,12650 NZM-YPR Karnataka Sampark Kranti (originates),9,PF-7/PF-6,ML,,08:20,2026-12-21,,,yes,OKA/LPNR,,,
+2026-12-21,Up,53,4,12213,Train,12213 DEE-? (unclear),4,,ML,08:23,08:23,2026-12-21,08:20,,,TKJ,,yes,reading unclear
+2026-12-21,Down,44,4,12050,Train,12050 NZM-VGLJ Gatimaan (originates),6,PF-5/PF-4,ML,,08:27,2026-12-21,,,yes,OKA/LPNR,"earlier 08:15 entry also written, see work items",yes,reading unclear
+2026-12-21,Down,45,4,20808,Train,20808 Hirakud?,6,PF-5/PF-4,ML,08:37,08:40,2026-12-21,08:29,,,OKA/LPNR,outside LY,yes,reading unclear
+2026-12-21,Up,54,4,64905,Train,64905 MTJ-NDLS EMU,1A,PF-1,GL EMU,08:40,08:41,2026-12-21,08:32,,,TKJ,,,
+2026-12-21,Up,55,4,11841,Train,11841 Gita? (unclear),2A,PF-3/PF-2,ML,08:47,08:49,2026-12-21,08:40,,,TKJ,,yes,reading unclear
+2026-12-21,Down,46,4,11906,Train,11906 HSX-AGC,5,,ML,08:47,08:47,2026-12-21,08:36,,,OKA/LPNR,,,
+2026-12-21,Up,56,4,12155,Train,12155 RKMP-NZM (terminates at NZM),2A,PF-3/PF-2,ML,09:00,,,08:49,yes,,TKJ,,,
+2026-12-21,Up,57,4,64903,Train,64903 MTJ-GZB EMU,1A,PF-1,GL EMU,09:01,09:02,2026-12-21,08:57,,,TKJ,,,
+2026-12-21,Down,48,4,ECR 12493,ECR,ECR 12493 to TKD,10,PF-8,ML,,09:05,2026-12-21,,,yes,OKA/LPNR,ECR,,
+2026-12-21,Up,59,4,64077,Train,64077 PWL-NDLS EMU,3,PF-3/PF-2,ML,09:09,09:10,2026-12-21,09:04,,,TKJ,,,
+2026-12-21,Down,47,4,CHA pilot,Engine,"CHA pilot engine? to NZM (unclear, line written 14, probably 1A) (terminates at NZM)",1A,PF-1,ML,09:15,,,08:52,yes,,OKA/LPNR,Diesel,yes,reading unclear
+2026-12-21,Down,49,4,ECR 12649,ECR,ECR 12649 to OKA?,8,PF-7/PF-6,ML,,09:15,2026-12-21,,,yes,OKA/LPNR,ECR,yes,reading unclear
+2026-12-21,Up,60,4,64055,Train,64055 PWL-? EMU,3,PF-3/PF-2,ML,09:18,09:19,2026-12-21,09:14,,,TKJ,,yes,reading unclear
+2026-12-21,Up,58,4,MKS-GZB,Train,MKS-GZB + PKYN goods via GZB (number unclear),1,,GL,09:20,09:20,2026-12-21,09:14,,,TKJ,60028,yes,reading unclear
+2026-12-21,Up,61,4,12405,Train,12405? to NZM (unclear) (terminates at NZM),8,PF-7/PF-6,ML,09:25,,,09:15,yes,,TKJ,,yes,reading unclear
+2026-12-21,Up,62,5,64071,Train,64071 BVH-SSB,3,PF-3/PF-2,ML,09:31,09:32,2026-12-21,09:25,,,TKJ,,,
+2026-12-21,Down,50,4,ECR 14737,ECR,ECR 14737 EMU to TKD,2,,EMU/GL,09:43,09:53,2026-12-21,09:38,,,OKA/LPNR,ECR,yes,reading unclear
+2026-12-21,Down,51,4,64078,Train,64078 PWL-NDLS,6,PF-5/PF-4,ML,09:45,09:50,2026-12-21,09:40,,,OKA/LPNR,,,
+2026-12-21,Up,63,5,14317,Train,14317 LMNR?-YNRK? (unclear),1A,PF-1,GL,09:45,10:25,2026-12-21,09:30,,,TKJ,,yes,reading unclear
+2026-12-21,Down,52,5,ECR 06574,ECR,"ECR 06574 to CDG (first attempt, line clear cancelled at 09:49)",,,DAL,,09:49,2026-12-21,,,yes,OKA/LPNR,ECR; LCC,yes,reading unclear; line not written
+2026-12-21,Up,64,5,12953,Train,12953 August Kranti Rajdhani to NZM (terminates at NZM),10,PF-8,ML,09:50,,,09:40,yes,,TKJ,,,
+2026-12-21,Down,55,5,ECR 12721,ECR,ECR 12721 to TKD,9,PF-7/PF-6,ML,,09:55,2026-12-21,,,yes,OKA/LPNR,ECR,,
+2026-12-21,Up,65,5,12217,Train,12217 TVC-CDG,3,PF-3/PF-2,ML,09:57,09:59,2026-12-21,09:50,,,TKJ,,,
+2026-12-21,Down,53,5,ECR 64077,ECR,ECR 64077 EMU to TKD,2,,EMU/GL,10:03,10:03,2026-12-21,09:52,,,OKA/LPNR,ECR,yes,reading unclear
+2026-12-21,Up,66,5,22221,Train,22221 CSMT-NZM Rajdhani (terminates at NZM),6,PF-5/PF-4,ML,10:13,,,10:08,yes,,TKJ,,,
+2026-12-21,Down,54,5,ECR 64727,ECR,ECR 64727 EMU to TKD,2,,EMU/GL,10:15,10:20,2026-12-21,10:10,,,OKA/LPNR,ECR,yes,reading unclear
+2026-12-21,Up,67,5,14211,Train,14211 AGC-NDLS,7,PF-5/PF-4,ML,10:23,10:25,2026-12-21,10:16,,,TKJ,,,
+2026-12-21,Up,68,5,12925,Train,12925 Paschim,3,PF-3/PF-2,ML,10:28,10:38,2026-12-21,10:23,,,TKJ,,,
+2026-12-21,Down,58,5,ECR 12155,ECR,ECR 12155 to TKD,2A,PF-3/PF-2,GL,,10:30,2026-12-21,,,yes,OKA/LPNR,ECR,,
+2026-12-21,Up,69,5,12907,Train,12907 BDTS-NZM (terminates at NZM),10,PF-8,ML,10:35,,,10:28,yes,,TKJ,,yes,reading unclear
+2026-12-21,Down,56,5,64462,Train,64462 EMU to EMU siding (shunted),1A,PF-1,EMU,10:35,,,10:20,,,OKA/LPNR,To EMU siding,yes,reading unclear
+2026-12-21,Down,59,5,ECR 06574,ECR,ECR 06574 to CDG,5,,ML/DAL,,10:35,2026-12-21,,,yes,OKA/LPNR,ECR,,
+2026-12-21,Up,71,5,12439,Train,12439 NDLS-SGNR (unclear),4,,ML,10:38,10:40,2026-12-21,10:33,,,TKJ,,yes,reading unclear
+2026-12-21,Down,57,5,ECR 12229,ECR,ECR 12229 EMU to TKD,2,,EMU/GL,10:40,11:05,2026-12-21,10:33,,,OKA/LPNR,ECR,yes,reading unclear
+2026-12-21,Up,73,5,64491,Train,64491 EMU (destination not written),2A,PF-3/PF-2,GL,10:54,10:55,2026-12-21,10:50,,,TKJ,,,
+2026-12-21,Up,70,5,Railcar,Train,Railcar (DAL EMU) to NDLS (number not written),1,,DAL EMU,10:55,10:55,2026-12-21,10:50,,,TKJ,,yes,reading unclear
+2026-12-21,Up,72,5,12189,Train,12189 Mahakaushal to NZM (terminates at NZM),10,PF-8,ML,11:00,,,10:41,yes,,TKJ,,,
+2026-12-21,Up,75,5,12433,Train,12433 Rajdhani to NZM (terminates at NZM),8,PF-7/PF-6,M,11:08,,,10:59,yes,,TKJ,,,
+2026-12-21,Up,74,5,NDT-PNKM,Train,NDT-PNKM goods via GZB (number unclear),1,,DAL/GAL,11:10,11:10,2026-12-21,10:55,,,TKJ,BLGS 60205,yes,reading unclear
+2026-12-21,Up,76,5,12627,Train,12627 KK (Karnataka),2A,PF-3/PF-2,ML,11:16,11:18,2026-12-21,11:08,,,TKJ,,,
+2026-12-21,Up,77,5,12285,Train,12285 SC-NZM Duronto (terminates at NZM),3,PF-3/PF-2,ML,11:25,,,11:15,yes,,TKJ,,,
+2026-12-21,Down,60,5,ECR 15308,ECR,ECR 15308? to BRSA? (unclear),1A,PF-1,EMU/DAL,11:25,11:35,2026-12-21,11:21,,,OKA/LPNR,ECR,yes,reading unclear
+2026-12-21,Down,61,5,64012,Train,64012 SSB-PWL,6,PF-5/PF-4,ML,11:27,11:28,2026-12-21,11:20,,,OKA/LPNR,,,
+2026-12-21,Up,78,5,22605,Train,22605 YPR-CDG,2A,PF-3/PF-2,ML,11:33,11:35,2026-12-21,11:28,,,TKJ,,,
+2026-12-21,Down,63,5,22126,Train,22126 ASR-NGP,5,,ML,11:40,11:40,2026-12-21,11:37,,,OKA/LPNR,,yes,reading unclear
+2026-12-21,Down,62,5,ECR 64567,ECR,ECR 64567 EMU to TKD,2,,EMU/GL,11:43,11:45,2026-12-21,11:30,,,OKA/LPNR,ECR,yes,reading unclear
+2026-12-21,Up,80,6,ECR 12392,ECR,ECR (for 12392) to NDLS (reading unclear),6,PF-5/PF-4,ML,,11:45,2026-12-21,,,yes,TKJ,ECR,yes,reading unclear
+2026-12-21,Down,64,6,ECR 64491,ECR,ECR 64491 EMU to NZM EMU siding (shunted),1A,PF-1,EMU,11:55,,,11:50,,,OKA/LPNR,ECR; To EMU siding,yes,reading unclear
+2026-12-21,Down,65,6,ECR 12433,ECR,ECR 12433 to TKD,8,PF-7/PF-6,ML,,11:55,2026-12-21,,,yes,OKA/LPNR,ECR,yes,reading unclear
+2026-12-21,Up,79,6,12192,Train,12192 JBP-NZM (terminates at NZM),8,PF-7/PF-6,ML,12:00,,,11:44,yes,,TKJ,,,
+2026-12-21,Up,81,6,CHG pilot,Engine,CHG pilot engine to NDLS (1=2?) (unclear),4,,M,,12:00,2026-12-21,,,yes,TKJ,Diesel,yes,reading unclear
+2026-12-21,Up,82,6,12059,Train,12059 KOTA-NZM Jan Shatabdi (terminates at NZM),7,PF-5/PF-4,ML,12:10,,,12:05,yes,,TKJ,,,
+2026-12-21,Down,66,6,64038,Train,64038 DLI-FDB EMU,2A,PF-3/PF-2,EMU/ML,12:11,12:12,2026-12-21,12:05,,,OKA/LPNR,,,
+2026-12-21,Down,67,6,11078,Train,11078 Jhelum JAT-PUNE,5,,M,12:26,12:26,2026-12-21,12:23,,,OKA/LPNR,,,
+2026-12-21,Down,68,6,12060,Train,12060 NZM-KOTA Jan Shatabdi (originates),7,PF-5/PF-4,ML,,12:45,2026-12-21,,,yes,OKA/LPNR,,,
+2026-12-21,Up,83,6,64057,Train,64057 PWL-? via GZB (EMU),7,PF-5/PF-4,ML,12:52,12:53,2026-12-21,12:48,,,TKJ,,yes,reading unclear
+2026-12-21,Down,69,6,12190,Train,12190 NZM-JBP Mahakaushal (originates),10,PF-8,ML,,12:53,2026-12-21,,,yes,OKA/LPNR,,,
+2026-12-21,Up,84,6,12715,Train,12715 NED-ASR Sachkhand,2A,PF-3/PF-2,ML,13:02,13:04,2026-12-21,12:57,,,TKJ,,,
+2026-12-21,Down,70,6,22660,Train,22660 YNRK-? (unclear),2A,PF-3/PF-2,GL/ML,13:15,13:30,2026-12-21,13:10,,,OKA/LPNR,,yes,reading unclear
+2026-12-21,Up,86,6,BHT-SKB,Train,BHT-SKB via GZB goods (number unclear),1,,DAL/GL,13:23,13:25,2026-12-21,13:11,,,TKJ,,yes,reading unclear
+2026-12-21,Up,85,6,PYALA-AO,Train,PYALA-AO via GZB goods (number unclear),1,,GL,13:40,13:45,2026-12-21,13:27,,,TKJ,62253,yes,reading unclear
+2026-12-21,Down,71,6,04006,Train,04006 NDLS-SBC special via MTJ AGC JHS,5,,ML,13:40,13:40,2026-12-21,13:34,,,OKA/LPNR,,,
+2026-12-21,Up,87,6,22413,Train,22413 MAO-NZM Rajdhani (terminates at NZM),10,PF-8,ML,13:50,,,13:41,yes,,TKJ,,,
+2026-12-21,Down,72,6,12716,Train,12716 Sachkhand ASR-NED,5,,ML,13:52,13:52,2026-12-21,13:45,,,OKA/LPNR,,,
+2026-12-21,Down,73,6,64052,Train,64052 GZB-PWL EMU,7,PF-5/PF-4,ML,13:57,13:58,2026-12-21,13:50,,,OKA/LPNR,,,
+2026-12-21,Down,74,6,12191,Train,12191 NZM-JBP (originates),8,PF-7/PF-6,ML,,14:05,2026-12-21,,,yes,OKA/LPNR,,,
+2026-12-21,Up,89,6,20171,Train,20171 RKMP-NZM Vande Bharat (terminates at NZM),6,PF-5/PF-4,ML,14:14,,,14:06,yes,,TKJ,,,
+2026-12-21,Up,88,6,FDB-MB,Train,FDB-MB via GZB goods (number unclear),1,,GL,14:15,14:15,2026-12-21,13:55,,,TKJ,33084 33252,yes,reading unclear
+2026-12-21,Down,75,6,19804,Train,19804? SVDK-KOTA? (unclear),5,,ML,14:25,14:25,2026-12-21,14:22,,,OKA/LPNR,,yes,reading unclear
+2026-12-21,Down,76,6,22544,Train,22544 BDTS-? (unclear),2A,PF-3/PF-2,GL,14:35,14:45,2026-12-21,14:20,,,OKA/LPNR,,yes,reading unclear
+2026-12-21,Up,90,6,12908,Train,12908 (destination unclear),1A,PF-1,GL,14:37,14:52,2026-12-21,14:30,,,TKJ,,yes,reading unclear
+2026-12-21,Up,91,6,64037,Train,64037 FDB-DLI EMU,7,PF-5/PF-4,ML,14:44,14:45,2026-12-21,14:37,,,TKJ,,,
+2026-12-21,Down,77,6,CWCN-GJMB,Train,CWCN-GJMB via TKD goods (number unclear),2,,GL,14:45,14:55,2026-12-21,14:40,,,OKA/LPNR,42125,yes,reading unclear
+2026-12-21,Down,79,6,20172,Train,20172 NZM-RKMP Vande Bharat (originates),6,PF-5/PF-4,ML,,14:55,2026-12-21,,,yes,OKA/LPNR,,,
+2026-12-21,Down,78,6,NBD-HAPA,Train,NBD-HAPA goods (number unclear),2,,GL/GL,15:05,15:25,2026-12-21,14:50,,,OKA/LPNR,,yes,reading unclear
+2026-12-21,Down,80,7,12410,Train,12410 Gondwana NZM-RKP? (originates),8,PF-7/PF-6,ML,,15:05,2026-12-21,,,yes,OKA/LPNR,,,
+2026-12-21,Up,92,7,12625,Train,12625 Kerala TVC-NDLS,2A,PF-3/PF-2,ML,15:08,15:10,2026-12-21,14:55,,,TKJ,,,
+2026-12-21,Up,93,7,64013,Train,64013 PWL-SSB EMU,1A,PF-1,GL EMU,15:12,15:13,2026-12-21,15:07,,,TKJ,,,
+2026-12-21,Down,81,7,12780,Train,12780 Goa NZM-VSG (originates),3,PF-3/PF-2,M,,15:15,2026-12-21,,,yes,OKA/LPNR,TOS 12615; E/L ECR 12649,,
+2026-12-21,Up,94,7,ECR 64419,ECR,ECR 64419 to NZM EMU (terminates at NZM),1A,PF-1,GL,15:35,,,15:30,yes,,TKJ,ECR; T,,
+2026-12-21,Down,82,7,64016,Train,64016 SSB-PWL EMU,6,PF-5/PF-4,M,15:35,15:45,2026-12-21,15:29,,,OKA/LPNR,,,
+2026-12-21,Down,84,7,12612,Train,12612 NZM-MAS Garib Rath (originates),7,PF-5/PF-4,M,,15:35,2026-12-21,,,yes,OKA/LPNR,,,
+2026-12-21,Down,83,7,RAY-PNP,Train,RAY-PNP goods (number unclear),2,,GL/DAL,15:39,15:41,2026-12-21,15:33,,,OKA/LPNR,,yes,reading unclear
+2026-12-21,Up,95,7,ECR 12649,ECR,ECR 12649 to NZM (terminates at NZM),9,PF-7/PF-6,M,15:45,,,15:35,yes,,TKJ,ECR; T,,
+2026-12-21,Up,97,7,64419,Train,64419 EMU to HNG? (originates),1A,PF-1,EMU,,15:45,2026-12-21,,,yes,TKJ,,yes,reading unclear
+2026-12-21,Down,85,7,20494,Train,20494? CDG-MDU (unclear),2A,PF-3/PF-2,GL,15:50,16:00,2026-12-21,15:44,,,OKA/LPNR,,yes,reading unclear
+2026-12-21,Up,96,7,00761,Train,00761 RU?-NZM special (terminates at NZM),9,PF-7/PF-6,M,16:00,,,15:47,yes,,TKJ,,yes,reading unclear
+2026-12-21,Down,86,7,12286,Train,12286 NZM-SC Secunderabad Duronto (originates),8,PF-7/PF-6,M,,16:00,2026-12-21,,,yes,OKA/LPNR,LALR up to adv placement,yes,reading unclear
+2026-12-21,Up,98,7,ECR 12559,ECR,ECR 12559 to NDLS,1,,DAL EMU,16:10,16:10,2026-12-21,16:00,,,TKJ,NC P.car 243034; ECR,,
+2026-12-21,Up,100,7,ECR 64491,ECR,ECR 64491 EMU (light engine) to NDLS,1A,PF-1,E/L,,16:20,2026-12-21,,,yes,TKJ,ECR,yes,reading unclear
+2026-12-21,Down,87,7,18478,Train,18478 Utkal YNRK-PURI,2A,PF-3/PF-2,GL,16:20,16:53,2026-12-21,16:14,,,OKA/LPNR,halt about 33 min,yes,reading unclear
+2026-12-21,Down,88,7,12794,Train,12794? (unclear),5,,M,16:22,16:22,2026-12-21,16:19,,,OKA/LPNR,,yes,reading unclear
+2026-12-21,Down,89,8,12616,Train,12616? GT NDLS-MAS (unclear),5,,M,16:28,16:29,2026-12-21,16:26,,,OKA/LPNR,,yes,reading unclear
+2026-12-21,Down,90,8,12408,Train,"12408? (originates, unclear)",10,PF-8,M,,16:32,2026-12-21,,,yes,OKA/LPNR,TOS 12616,yes,reading unclear
+2026-12-21,Up,101,8,ECR 12581,ECR,ECR 12581? to NDLS (unclear),1,,DE?,16:35,16:35,2026-12-21,16:25,,,TKJ,ECR,yes,reading unclear
+2026-12-21,Up,99,7,ECR 12156,ECR,ECR 12156 to NZM (terminates at NZM),9,PF-7/PF-6,M,16:45,,,16:06,yes,,TKJ,ECR; T,,
+2026-12-21,Up,102,8,ECR 14728,ECR,ECR 14728? (destination unclear),1A,PF-1,GL,16:50,17:25,2026-12-21,16:40,,,TKJ,ECR,yes,reading unclear
+2026-12-21,Down,92,8,12926,Train,12926 Paschim ASR-MMCT,6,PF-5/PF-4,M,16:55,17:22,2026-12-21,16:49,,,OKA/LPNR,,,
+2026-12-21,Down,93,8,22222,Train,22222 NZM-CSMT Rajdhani (originates),7,PF-5/PF-4,M,,16:55,2026-12-21,,,yes,OKA/LPNR,,,
+2026-12-21,Down,94,8,12952,Train,12952 NDLS-MMCT,5,,M,17:10,17:10,2026-12-21,17:07,,,OKA/LPNR,,,
+2026-12-21,Up,103,8,CHIB-PRTP,Train,CHIB-PRTP via GZB goods (number unclear),1,,DAL/GL,17:12,17:14,2026-12-21,17:03,,,TKJ,NFR 14822,yes,reading unclear
+2026-12-21,Down,95,8,12954,Train,12954 August Kranti NZM-MMCT (originates),2A,PF-3/PF-2,M,,17:15,2026-12-21,,,yes,OKA/LPNR,,,
+2026-12-21,Down,91,8,HSPG-KKU,Train,HSPG-KKU via TKP goods (number unclear),2,,GL/GL,17:18,17:40,2026-12-21,16:51,,,OKA/LPNR,33727,yes,reading unclear
+2026-12-21,Down,97,8,22182,Train,22182 NZM-JBP (originates),3,PF-3/PF-2,M,,17:45,2026-12-21,,,yes,OKA/LPNR,,,
+2026-12-21,Up,105,8,ECR 64568,ECR,ECR 64568 EMU (destination not written),2A,PF-3/PF-2,GL/ML,17:50,17:52,2026-12-21,17:44,,,TKJ,ECR,yes,reading unclear
+2026-12-21,Down,99,8,12122,Train,12122 MP Sampark Kranti NZM-? (originates),10,PF-8,M,,17:55,2026-12-21,,,yes,OKA/LPNR,,yes,reading unclear
+2026-12-21,Up,106,8,ECR 14738,ECR,ECR 14738 EMU,1,,GL EMU,18:00,18:15,2026-12-21,17:55,,,TKJ,ECR,yes,reading unclear
+2026-12-21,Down,96,8,KKC-PNP,Train,KKC-PNP goods (number unclear),2,,GL/DAL,18:00,18:02,2026-12-21,17:54,,,OKA/LPNR,60414,yes,reading unclear
+2026-12-21,Up,107,8,64015,Train,64015 PWL-SSB EMU,2A,PF-3/PF-2,M,18:01,18:02,2026-12-21,17:55,,,TKJ,,,
+2026-12-21,Down,98,8,14212,Train,14212 NDLS-AGC,6,PF-5/PF-4,M,18:09,18:10,2026-12-21,18:03,,,OKA/LPNR,,,
+2026-12-21,Up,109,8,64461,Train,64461 EMU to HNK (originates),1A,PF-1,EMU,,18:10,2026-12-21,,,yes,TKJ,,,
+2026-12-21,Up,108,8,ECR 12229,ECR,ECR 12229 to TKD,4,,M,18:13,18:13,2026-12-21,18:10,,,TKJ,ECR,,
+2026-12-21,Down,100,8,64492,Train,64492 NDLS-PWL EMU,6,PF-5/PF-4,M,18:18,18:19,2026-12-21,18:08,,,OKA/LPNR,,,
+2026-12-21,Up,104,8,ECR 12429,ECR,ECR 12429 to NDLS,1A,PF-1,DAL EMU,18:24,18:24,2026-12-21,17:20,,,TKJ,NR Po..; ECR,yes,reading unclear
+2026-12-21,Down,102,8,12463,Train,12463 Mewar NZM-UDZ (originates),7,PF-5/PF-4,M,,18:25,2026-12-21,,,yes,OKA/LPNR,,,
+2026-12-21,Down,101,8,64904,Train,64904 GZB-MTJ EMU,3,PF-3/PF-2,M,18:27,18:32,2026-12-21,18:21,,,OKA/LPNR,TOS 12964,,
+2026-12-21,Down,103,8,11842,Train,11842 KKDE-KLK?,6,PF-5/PF-4,M,18:43,18:45,2026-12-21,18:36,,,OKA/LPNR,,yes,reading unclear
+2026-12-21,Down,104,8,BSCS-BVH,Train,BSCS-BVH goods (number unclear),2,,GL/GL,18:46,18:46,2026-12-21,18:39,,,OKA/LPNR,27416,yes,reading unclear
+2026-12-21,Down,105,8,64082,Train,64082 NDLS-PWL EMU,6,PF-5/PF-4,M,18:55,19:00,2026-12-21,18:45,,,OKA/LPNR,,,
+2026-12-21,Up,110,8,12651,Train,12651? MDU-NZM Sampark Kranti (unclear) (terminates at NZM),10,PF-8,M,19:00,,,18:47,yes,,TKJ,,yes,reading unclear
+2026-12-21,Up,112,9,E/L,Engine,"E/L light engine to NDLS for 12418 (line written 14, probably 1A)",1A,PF-1,M,,19:20,2026-12-21,,,yes,TKJ,392..,yes,reading unclear
+2026-12-21,Down,106,9,19020,Train,19020 HW-BDTS,2A,PF-3/PF-2,GL,19:20,19:35,2026-12-21,19:14,,,OKA/LPNR,,,
+2026-12-21,Up,111,9,12617,Train,12617 Mangala ERS-NZM (terminates at NZM),9,PF-7/PF-6,M,19:22,,,19:15,yes,,TKJ,,,
+2026-12-21,Up,113,9,ECR 20156,ECR,ECR 20156 to NDLS,4,,M,19:40,20:45,2026-12-21,19:33,,,TKJ,ECR,,
+2026-12-21,Up,114,9,12049,Train,12049 Gatimaan VGLJ-NZM (terminates at NZM),6,PF-5/PF-4,M,19:45,,,19:40,yes,,TKJ,,,
+2026-12-21,Down,108,9,22692,Train,22692 NZM-SBC Rajdhani (originates),7,PF-5/PF-4,M,,19:50,2026-12-21,,,yes,OKA/LPNR,,,
+2026-12-21,Down,107,9,64906,Train,64906 GZB-PWL EMU,2A,PF-3/PF-2,M/GL,19:54,19:55,2026-12-21,19:45,,,OKA/LPNR,,,
+2026-12-21,Down,110,9,12448,Train,12448 UP Sampark Kranti NZM-? (originates),8,PF-7/PF-6,M,,20:00,2026-12-21,,,yes,OKA/LPNR,,yes,reading unclear
+2026-12-21,Down,109,9,PRTP-ASE,Train,PRTP-ASE goods (number unclear),2,,GL/DAL,20:05,20:15,2026-12-21,20:00,,,OKA/LPNR,32159 wait for LIC,yes,reading unclear
+2026-12-21,Down,111,9,20806,Train,20806 NDLS-VSKP,5,,M,20:14,20:14,2026-12-21,20:11,,,OKA/LPNR,,,
+2026-12-21,Up,115,9,16031,Train,16031 Andaman MAS-JAT,2A,PF-3/PF-2,M,20:25,20:27,2026-12-21,20:19,,,TKJ,,,
+2026-12-21,Down,112,9,HSPG-BVH,Train,HSPG-BVH+KKU via TKD goods (number unclear),2,,GL/GL,20:34,21:00,2026-12-21,20:20,,,OKA/LPNR,42535 42058,yes,reading unclear
+2026-12-21,Down,113,9,12628,Train,12628 Karnataka NDLS-SBC,5,,M,20:35,20:35,2026-12-21,20:31,,,OKA/LPNR,,,
+2026-12-21,Up,116,9,E/L,Engine,E/L light engine NZM-NDLS (12562),9,PF-7/PF-6,M,,20:38,2026-12-21,,,yes,TKJ,3785,yes,reading unclear
+2026-12-21,Down,115,9,12156,Train,12156 Shatabdi NZM-RKMP (originates),10,PF-8,M,,20:40,2026-12-21,,,yes,OKA/LPNR,,,
+2026-12-21,Down,114,9,12920,Train,12920 Malwa SVDK-DADN,5,,M,20:48,20:48,2026-12-21,20:43,,,OKA/LPNR,,,
+2026-12-21,Up,117,9,12807,Train,12807? Samata VSKP-NZM (written 12009) (terminates at NZM),9,PF-7/PF-6,M,20:58,,,20:46,yes,,TKJ,,yes,reading unclear
+2026-12-21,Down,116,9,11058,Train,11058 Amritsar ASR-CSMT,6,PF-5/PF-4,M,20:58,21:00,2026-12-21,20:52,,,OKA/LPNR,,,
+2026-12-21,Up,118,9,18237,Train,18237 Chhattisgarh KRBA-ASR,1A,PF-1,GL,21:06,21:21,2026-12-21,20:59,,,TKJ,,,
+2026-12-21,Up,120,9,11077,Train,11077 Jhelum PUNE-JAT,3,PF-3/PF-2,M,21:07,21:09,2026-12-21,21:01,,,TKJ,,,
+2026-12-21,Up,119,9,ECR T-18,ECR,ECR T-18? MTC via GZB (unclear),1,,DAL/GL,21:14,21:15,2026-12-21,20:51,,,TKJ,T-40; ECR,yes,reading unclear
+2026-12-21,Up,121,9,12137,Train,12137 Punjab Mail CSMT-FZR,2A,PF-3/PF-2,M,21:16,21:18,2026-12-21,21:10,,,TKJ,,yes,reading unclear
+2026-12-21,Down,117,9,12622,Train,12622 Tamil Nadu NDLS-MAS? (written NDLS-SBC),5,,M,21:19,21:19,2026-12-21,21:16,,,OKA/LPNR,,yes,reading unclear
+2026-12-21,Up,123,9,ECR 12722,ECR,ECR 12722 to NZM (terminates at NZM),8,PF-7/PF-6,M,21:30,,,21:24,yes,,TKJ,ECR; T,,
+2026-12-21,Down,118,9,BBA-SSA,Train,BBA-SSA+STD via SSB goods (number unclear),2,,GL/DAL,21:35,21:57,2026-12-21,21:28,,,OKA/LPNR,27439 27798,yes,reading unclear
+2026-12-21,Up,125,10,12279,Train,12279 Taj VGLJ-NZM (terminates at NZM),3,PF-3/PF-2,M,21:35,,,21:30,yes,,TKJ,,,
+2026-12-21,Up,124,9,ECR ANVT,ECR,ECR to ANVT (number not written),1A,PF-1,DAL/GL,21:48,21:50,2026-12-21,21:20,,,TKJ,ECR,yes,reading unclear
+2026-12-21,Up,122,9,ODC,Train,Goods ODC A-class (BoBira?-RWL) via GZB (unclear),1,,GL,22:00,00:10,2026-12-22,21:47,,,TKJ,38211 T-409,yes,reading unclear
+2026-12-21,Down,119,10,12416,Train,12416 NDLS-INDB,6,PF-5/PF-4,M,22:08,22:10,2026-12-21,22:01,,,OKA/LPNR,,yes,reading unclear
+2026-12-21,Up,126,10,12645,Train,12645 Millennium ERS-NZM (terminates at NZM),10,PF-8,M,22:10,,,21:58,yes,,TKJ,,yes,reading unclear
+2026-12-21,Down,125,10,12626,Train,12626 NDLS-TVC Kerala (arrival time cut off in the scan),5,,M,22:12,23:16,2026-12-21,,,,OKA/LPNR,,yes,reading unclear
+2026-12-21,Up,127,10,18477,Train,18477 Puri-YNRK Kalinga Utkal,1A,PF-1,GL,22:15,22:50,2026-12-21,22:08,,,TKJ,,,
+2026-12-21,Up,128,10,20451,Train,20451 SGAC-NDLS,4,,M,22:17,22:17,2026-12-21,22:14,,,TKJ,,,
+2026-12-21,Down,120,10,12476,Train,12476 ?-SVDK (unclear),5,,M,22:19,22:19,2026-12-21,22:14,,,OKA/LPNR,,yes,reading unclear
+2026-12-21,Down,122,10,12214,Train,12214 DEE-YPR Garib Rath,5,,M,22:47,22:47,2026-12-21,22:44,,,OKA/LPNR,,,
+2026-12-21,Down,121,10,64910,Train,64910 SSB EMU,2A,PF-3/PF-2,E/G,22:49,22:50,2026-12-21,22:44,,,OKA/LPNR,,yes,reading unclear
+2026-12-21,Down,123,10,12722,Train,12722 NZM-HYB (originates),8,PF-7/PF-6,M,,22:50,2026-12-21,,,yes,OKA/LPNR,,,
+2026-12-21,Down,124,10,22168,Train,"22168? NZM-SGRL (originates, unclear)",7,PF-5/PF-4,M,,23:00,2026-12-21,,,yes,OKA/LPNR,,yes,reading unclear
+2026-12-21,Down,126,11,MB-CMLK,Train,MB-CMLK via TKD goods (number unclear),2,,G,23:22,23:22,2026-12-21,23:15,,,OKA/LPNR,49108,yes,reading unclear
+2026-12-21,Up,130,11,12401,Train,12401 KOTA-DDN,1A,PF-1,G,23:35,23:52,2026-12-21,23:28,,,TKJ,,,
+2026-12-21,Down,127,11,20158,Train,20158 NDLS-DADN,6,PF-5/PF-4,M,23:43,23:45,2026-12-21,23:36,,,OKA/LPNR,,,
+2026-12-21,Up,131,11,64019,Train,64019 PWL-NDLS,3,PF-3/PF-2,M,23:47,23:58,2026-12-21,23:42,,,TKJ,,,
+2026-12-21,Down,128,11,12422,Train,12422 ASR-NED,5,,M,23:53,23:53,2026-12-21,23:49,,,OKA/LPNR,,,
+2026-12-21,Up,132,11,12001,Train,12001 to NDLS (RKMP-NDLS),4,,M,23:55,23:55,2026-12-21,23:52,,,TKJ,,,
+2026-12-22,Down,129,11,TSLJ-FDSG,Train,TSLJ-FDSG via TKD goods (number unclear),2,,G,00:11,01:03,2026-12-22,00:04,,,OKA/LPNR,,yes,reading unclear
+2026-12-22,Up,133,11,ECR 12423,ECR,ECR 12423 to NZM (terminates at NZM),10,PF-8,M,00:15,,,00:08,yes,,TKJ,ECR; T,yes,reading unclear
+2026-12-22,Up,129,10,KKU-BAD,Train,KKU-BAD+ANDI TIVRA-11 for GZB goods (number unclear),1,,D/GL,00:20,00:38,2026-12-22,22:30,,,TKJ,L. 222..,yes,reading unclear
+2026-12-22,Down,130,11,64026,Train,64026 NDLS-PWL EMU,6,PF-5/PF-4,M,00:35,00:36,2026-12-22,00:30,,,OKA/LPNR,,,
+2026-12-22,Up,135,11,64051,Train,64051 PWL-GZB,3,PF-3/PF-2,M,00:47,00:48,2026-12-22,00:42,,,TKJ,,,
+2026-12-22,Up,134,11,DCPG-PKYN,Train,DCPG-PKYN via GZB goods (number unclear),1,,G,00:54,00:54,2026-12-22,00:47,,,TKJ,3351 3324,yes,reading unclear
+2026-12-22,Up,136,11,ECR 12493,ECR,ECR 12493 to NZM (terminates at NZM),10,PF-8,M,01:10,,,01:03,yes,,TKJ,ECR; T,,
+2026-12-22,Up,137,11,TLW,Train,TLW? to NZM (unclear) (terminates at NZM),1A,PF-1,G,01:15,,,01:10,yes,,TKJ,,yes,reading unclear
+2026-12-22,Up,138,11,19019,Train,19019 BDTS-HW,1A,PF-1,G,02:47,02:57,2026-12-22,02:40,,,TKJ,,,
+2026-12-22,Down,131,11,T/W,Train,T/W tower wagon to TKD (originates),2A,PF-3/PF-2,M,,02:50,2026-12-22,,,yes,OKA/LPNR,,yes,reading unclear
+2026-12-22,Up,139,11,BSCS-GZB,Train,BSCS-GZB goods (number unclear),1,,G,03:12,03:12,2026-12-22,02:56,,,TKJ,5100,yes,reading unclear
+2026-12-22,Up,141,11,11057,Train,11057 CSMT-ASR,3,PF-3/PF-2,M,03:20,03:22,2026-12-22,03:14,,,TKJ,,,
+2026-12-22,Down,132,11,L/E,Engine,L/E? to NZM (unclear) (terminates at NZM),9,PF-7/PF-6,M,03:25,,,03:18,yes,,OKA/LPNR,,yes,reading unclear
+2026-12-22,Up,142,11,CNA-MXX,Train,CNA-MXX+PRI via GZB goods (number unclear),1,,D/G,03:34,03:34,2026-12-22,03:20,,,TKJ,,yes,reading unclear
+2026-12-22,Down,133,11,ECR 22470,ECR,ECR 22470? to NZM (terminates at NZM),9,PF-7/PF-6,M,03:40,,,03:32,yes,,OKA/LPNR,ECR; T,yes,reading unclear
+2026-12-22,Down,134,11,FN-TKD,Train,FN-TKD (number unclear),5,,M,03:50,03:50,2026-12-22,03:42,,,OKA/LPNR,270,yes,reading unclear
+2026-12-22,Up,140,11,BVH-SAIL,Train,BVH-SAIL via GZB goods (number unclear),1,,G,03:55,03:55,2026-12-22,03:48,,,TKJ,42..,yes,reading unclear
