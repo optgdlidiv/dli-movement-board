@@ -1,0 +1,64 @@
+#!/usr/bin/env python3
+"""Turn the hand-transcribed DEC (Delhi Cantt) double line train register rows (tools/dec_register_rows.txt)
+into data/dec_register_2026-12-21.csv and data/dec_work_items_2026-12-21.csv. Edit the rows file, then rerun.
+Row format: sheet(U/D)|date|page|train|description|line|kind|arrive|depart|entered_section|remark|verify(v)
+Times are HHMM. The 8 pages alternate Up, Down, Up, Down ... in time order (06:00 to 24:00 on 21 Dec).
+Up sheet: from PTNR to PM (left to right in the layout), uses lines 1, 2, 4, 5, 6. Down sheet: from PM to PTNR, lines 3, 4, 5, 7.
+Column 6 (train out of section signal sent) is blank in this register, so:
+  arrive = col 5 (train entering section signal received from the previous station)
+  depart = col 14 (private number received from the next station, which is written like a time)
+  line   = col 9 (circled digit on pages 3 to 8)
+A 'T' in the kind column means 'Thru' was written in col 6 (train ran through).
+"""
+import csv, json, pathlib
+root = pathlib.Path(__file__).resolve().parent.parent
+rows = [l.rstrip('\n').split('|') for l in open(root/'tools/dec_register_rows.txt', encoding='utf8') if l.strip()]
+lay = json.load(open(root/'data/layouts/DEC.json'))
+plat = {l['id']: '/'.join(l['platforms']) for l in lay['lines']}
+R = lay['connections']['right']
+UP_OK = set().union(*[set(s['out_of_station']) for s in R])   # lines that reach PM going L-R
+DN_OK = set().union(*[set(s['into_station']) for s in R])     # lines that PM trains can enter
+hm = lambda t: t[:2] + ':' + t[2:] if t.strip() else ''
+nextday = lambda d: '%d-%02d-%02d' % (int(d[:4]), int(d[5:7]), int(d[8:]) + 1)
+mins = lambda t: int(t[:2]) * 60 + int(t[2:])
+out = []; sn = {'U': 0, 'D': 0}
+for r in rows:
+    assert len(r) == 12, r
+    sheet, date, page, train, desc, ln, kind, arr, dep, ent, rem, ver = r
+    sn[sheet] += 1
+    ecr = train.upper().startswith('ECR') or 'ECR' in desc.upper().split()
+    eng = kind.lower() == 'engine'
+    reasons = ['reading unclear'] if ver.strip() == 'v' else []
+    if ln and ln not in plat: reasons.append('line not in DEC layout')
+    if ln in plat and ln not in (UP_OK if sheet == 'U' else DN_OK): reasons.append('line not allowed on this sheet by connection table')
+    if not ln: reasons.append('line not written')
+    if not arr and not dep: reasons.append('no times')
+    ddate = date
+    if arr and dep and dep < arr:
+        if mins(arr) - mins(dep) > 720: ddate = nextday(date)
+        else: reasons.append('departure before arrival')
+    code = 'T' if kind == 'T' else ''
+    out.append({'date': date, 'sheet': 'Up' if sheet == 'U' else 'Down', 'sn': sn[sheet], 'page': page, 'train': train,
+      'type': 'ECR' if ecr else 'Engine' if eng else 'Train', 'description': desc, 'line': ln, 'platform': plat.get(ln, ''), 'code': code,
+      'arrive': hm(arr), 'depart': hm(dep), 'depart_date': ddate if dep else '', 'entered_section': hm(ent),
+      'terminates': 'yes' if arr and not dep else '', 'originates': 'yes' if dep and not arr else '',
+      'sent_to': ('PM' if sheet == 'U' else 'PTNR') if dep else '', 'remark': rem,
+      'verify': 'yes' if reasons else '', 'verify_reason': '; '.join(reasons)})
+out.sort(key=lambda x: (x['date'], x['arrive'] or x['depart']))
+with open(root/'data/dec_register_2026-12-21.csv', 'w', newline='', encoding='utf8') as f:
+    w = csv.DictWriter(f, fieldnames=list(out[0])); w.writeheader(); w.writerows(out)
+work = [
+ ('2026-12-21', 'Which station', 'The station stamp on every page says Delhi Cantt (DEC). Up sheet = PTNR to PM, Down sheet = PM to PTNR. Lines used match the DEC layout: Up on 1, 2, 4, 5, 6 and Down on 3, 4, 5, 7.', 1, ''),
+ ('2026-12-21', 'Times used', 'Column 6 (train out of section signal sent) is blank. Arrival is column 5 (entering section signal received) and sent on is column 14 (private number received from the next station, written like a time). Both are close to the real times but are not exact.', 1, 'yes'),
+ ('2026-12-21', 'Shift handover', 'Handover notes at about 06:40 on page 1 (names Vinod Kumar Meena off duty), around 14:00 on page 3, around 22:15 on page 7 (Vinod Kumar Meena on duty) and about 22:20 on page 8 (Abhilesh Kumar Mishra SM/DEC). Names read from handwriting, unconfirmed.', 1, 'yes'),
+ ('2026-12-21', 'Not trains, left out of the rows', 'Page 1 around 10:05: a movement on line 2 (written Sen pmt, red TFC Ln 8) and a UTV machine on line 5. Page 3 about 10:37: UTV machine on line 6. Page 4 about 14:30: UTV/machine, red note shifted to line no 11. Page 7 about 22:24: E/E-PT line 6, struck out as wrong entry.', 3, 'yes'),
+ ('2026-12-21', 'Line direction changes', 'Red notes record direction changes of the North line at 13:00 (page 4), 17:13 (page 5), 18:45 (page 6), 19:40 (page 7) and about 00:05 on 22 Dec (page 8).', 5, ''),
+ ('2026-12-21', 'Other red notes', 'Petrolman visits (05:40 and 23:40), IPS inverter load permit 12:30 to 12:40 (page 3), relay room key handed over 15:35 for MSDAC (page 5), night inspection at PTNR (page 7), OHE key given at 00:05 (page 8).', 1, ''),
+ ('2026-12-21', 'Coverage', 'The 8 pages run from about 05:37 to 23:59 on 21 Dec. The first rows (page 2) begin before the 06:00 handover. No gap between pages.', 1, ''),
+]
+with open(root/'data/dec_work_items_2026-12-21.csv', 'w', newline='', encoding='utf8') as f:
+    w = csv.writer(f); w.writerow(['date', 'from', 'to', 'item', 'detail', 'register_page', 'verify'])
+    for d, item, det, pg, v in work: w.writerow([d, '', '', item, det, pg, v])
+print(len(out), 'rows;', sn['U'], 'up,', sn['D'], 'down;', sum(1 for o in out if o['verify']), 'flagged;', sum(1 for o in out if o['type']=='ECR'), 'ECR;', sum(1 for o in out if o['type']=='Engine'), 'engine;', sum(1 for o in out if o['terminates']), 'terminate;', sum(1 for o in out if o['originates']), 'originate')
+for o in out:
+    if any(k in o['verify_reason'] for k in ('allowed', 'before', 'not in', 'no times')): print(' check', o['sheet'], o['train'], o['line'], o['arrive'], o['depart'], o['verify_reason'])
