@@ -33,7 +33,6 @@ for r in rows:
     ecr = train.startswith('ECR')
     reasons = []
     if ver.strip() == 'v': reasons.append('reading unclear')
-    if ecr: reasons.append('ECR meaning unconfirmed')
     line = LN.get(ln, '')
     if line:
         if sheet == 'U' and line not in OK_IN['U'] and ln: reasons.append('line not allowed on arrival by connection table')
