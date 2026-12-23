@@ -72,6 +72,13 @@ work = [
  ('2026-12-21', 'Stabled rake', 'ECR 12953 rake stabled on III ML (line 3) at 10:15. ECR 12612 rake stabled on III ML at 11:25 and removed at 14:55. ECR 22182 removed from III ML at 16:58. ECR 12963 removed from III ML at 17:40.', 5, 'yes'),
  ('2026-12-21', 'Cancelled line clear', 'Attempts that were not permitted or cancelled: ECR 06574 for CDG (LCC 09:49), BSCS-GZB goods (18:25, 22:15 and 23:55), DCPG-PKYN goods (00:20 on 22 Dec). A first entry for 12050 Gatimaan at 08:15 and a PYLA-BTRA goods entry at 03:19 are also struck out.', 4, 'yes'),
  ('2026-12-21', 'Note', 'Hindi note at the top of pages: do not use a mobile phone for personal reasons while on duty.', 3, ''),
+ ('2026-12-22', 'Shift handover', 'Kirty Gupta SM/NZM relieved at 07:05 (22 Dec) by the next SM (name not legible); the note says charge taken over by Kirty Gupta at 07:05, and SM Sunita Devi took charge at 15:00.', 13, 'yes'),
+ ('2026-12-22', 'Shift handover', 'SM Sunita Devi relieved at 22:10 on 22 Dec. Name of the next SM not legible.', 18, 'yes'),
+ ('2026-12-22', 'Traffic block', 'T/Block on UP ML for rail dolly work, Nzm to TKJ at km 1531/13 to 1532/13, 10:10 to 10:50 (cancelled 10:50). T/Block at PF 3 NZM yard for rail levelling and welding 10:50 to 11:50; an earlier PF 3 block was cancelled at 11:50.', 14, ''),
+ ('2026-12-22', 'Stabled rake', 'ECR 12963 rake stabled on III ML (line 3) at 09:45 and removed at 17:45. ECR 22182 rake removed from III ML at 16:50. ECR 22102? rake stabled on III ML at 11:20. 12618 rake stabled on III ML at 22:15.', 14, 'yes'),
+ ('2026-12-22', 'Cancelled line clear', 'Not permitted by CHC/DLI: MBMB-ATLP goods via GZB at 14:15, 16:40 and 18:32 (it ran later at 18:59), JSWT-GZB goods at 14:15, DGPG-MXX goods at 21:07 (ran at 00:23 on 23 Dec).', 16, ''),
+ ('2026-12-22', 'Disconnection', 'Points T-189 AT and T-199 AT disconnected 22:00 to 22:20; T-36 and T-178 AT 22:20 to 22:40; T-171 AT and T-186 AT 22:40 to 23:00; T-186 BT, T-174 BT 23:00 to 23:20; T-174 AT 23:20 to 23:40.', 19, 'yes'),
+ ('2026-12-23', 'Traffic block', 'OHE block TKJ to OKA Dn ML 00:40 to 01:30. T/Block on Up ML 01:10 to 02:40 for rail change.', 19, ''),
 ]
 with open(root/'data/nzm_work_items_2026-12-21.csv', 'w', newline='', encoding='utf8') as f:
     w = csv.writer(f); w.writerow(['date', 'from', 'to', 'item', 'detail', 'register_page', 'verify'])
