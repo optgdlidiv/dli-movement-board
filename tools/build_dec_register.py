@@ -2,7 +2,7 @@
 """Turn the hand-transcribed DEC (Delhi Cantt) double line train register rows (tools/dec_register_rows.txt)
 into data/dec_register_2026-12-21.csv and data/dec_work_items_2026-12-21.csv. Edit the rows file, then rerun.
 Row format: sheet(U/D)|date|page|train|description|line|kind|arrive|depart|entered_section|remark|verify(v)
-Times are HHMM. The 8 pages alternate Up, Down, Up, Down ... in time order (06:00 to 24:00 on 21 Dec).
+Times are HHMM. The 8 pages alternate Up, Down, Up, Down ... in time order (21 Dec, and from the 22 Dec scan 22 Dec 01:15 to 23 Dec 04:24).
 Up sheet: from PTNR to PM (left to right in the layout), uses lines 1, 2, 4, 5, 6. Down sheet: from PM to PTNR, lines 3, 4, 5, 7.
 Column 6 (train out of section signal sent) is blank in this register, so:
   arrive = col 5 (train entering section signal received from the previous station)
@@ -54,6 +54,10 @@ work = [
  ('2026-12-21', 'Not trains, left out of the rows', 'Page 1 around 10:05: a movement on line 2 (written Sen pmt, red TFC Ln 8) and a UTV machine on line 5. Page 3 about 10:37: UTV machine on line 6. Page 4 about 14:30: UTV/machine, red note shifted to line no 11. Page 7 about 22:24: E/E-PT line 6, struck out as wrong entry.', 3, 'yes'),
  ('2026-12-21', 'Line direction changes', 'Red notes record direction changes of the North line at 13:00 (page 4), 17:13 (page 5), 18:45 (page 6), 19:40 (page 7) and about 00:05 on 22 Dec (page 8).', 5, ''),
  ('2026-12-21', 'Other red notes', 'Petrolman visits (05:40 and 23:40), IPS inverter load permit 12:30 to 12:40 (page 3), relay room key handed over 15:35 for MSDAC (page 5), night inspection at PTNR (page 7), OHE key given at 00:05 (page 8).', 1, ''),
+ ('2026-12-22', 'Second scan (22 Dec)', 'A 9-page scan of the same register (serials 67 to 71, stamp Delhi Cantt, dated 22.12.2026) was added. Pages alternate Down, Up, Down, Up, Down, Up, Down, Up, Down. Pages 1 to 9 run from about 01:15 on 22 Dec to 04:24 on 23 Dec. Gaps between pages: Up sheet 11:15 to 12:15, 16:10 to 16:35 and 21:10 to 21:35 are not on any page; Down sheet 10:58 to 11:18 and 16:30 to 17:22. Same column rules as 21 Dec (arrive = col 5, sent on = col 14).', 1, 'yes'),
+ ('2026-12-22', 'Not trains, left out of the rows', 'Page 1 about 04:50: UTV DEC on line 7, ended at PF 11. Page 3 about 07:33: direction change of North line. Page 4 about 12:45: UTV machine on line 5 (sent 12:45). Page 5 about 16:30: UTV/DRG on line 4, schedule line no 11. Only the first 04:50 and the 16:30 ones are machines, the rest are red notes.', 1, 'yes'),
+ ('2026-12-22', 'Rows to check', 'Row 14030 at 10:36 (page 2) has no column 5, arrival taken from column 3. TTM+R/Van line 6 at 10:20 sent on read as 1308, taken as 10:38. FUT/MNAR goods at 14:40 sent on read 1700 (may be 14:50). ECR 74032 at 09:40 has Transfer line (8) in red, followed by a line 6 row with no arrival at 09:40 (read as ADI). Page 7 ECR DMU on line 2 and page 9 DEC-EBN on line 6 are lines the Down sheet should not use. 12457 on 23 Dec (page 8) sent on read as 03:10 against arrival 02:20.', 1, 'yes'),
+ ('2026-12-22', 'Red notes', 'Direction changes of North line at 07:33 (page 3), 09:08 (page 2), 13:20 (page 5), 14:05 (page 4), 14:55 (page 7), 20:20 (page 6). OHE disconnection permits on page 5 (point 108 11:30 to 11:45, point 107 12:00 to 12:20). Traffic block of DMT at MRC yard 15:00 to 16:00 (page 4), 16:50 to 17:50 and about 17:40 (page 7). RLDA OHE/TFC block 23:30 to 02:30 on 23 Dec (page 9). Petrolman visits 23:40 and 03:10 on 23 Dec (page 8). Handover to Vinod Kumar Meena about 22:00 (page 8) and to Abhilesh Kumar Mishra at 22:20 (page 9).', 1, ''),
  ('2026-12-21', 'Coverage', 'The 8 pages run from about 05:37 to 23:59 on 21 Dec. The first rows (page 2) begin before the 06:00 handover. No gap between pages.', 1, ''),
 ]
 with open(root/'data/dec_work_items_2026-12-21.csv', 'w', newline='', encoding='utf8') as f:
