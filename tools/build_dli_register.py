@@ -9,6 +9,12 @@ start at DLI). Platform is mapped to a DLI layout line with the same table as to
 kind = col 7 as written (ML, SL, NL, WL, or the NDLS line such as 4ML, 6ML).
 Up sheet = trains from SZM, DKZ, DEE (towards NDLS). Down sheet = trains from ND (NDLS) to SZM, DKZ, DEE.
 Many rows are guesses (blurred photos), so every row is flagged for verification.
+
+Second register (rows with kind DSA, pages DSA-1 to DSA-7, one 7-page scan dated 22 and 23 Dec 2026): the DLI to DSA line double line
+register. Up sheet = trains received from DSA, Down sheet = trains sent to DSA. Up rows: entered_section = col 5, arrive = col 7 (time
+written beside the private number, read as arrival at the DLI platform), depart = col 8 (time written beside the initials, read as the
+train leaving the platform). Down rows: depart = col 15 (train entering section signal sent); no arrival is written. The circled number
+in col 9 is the DLI platform. Per the DLI connection table DSA reaches every line except 15, 28, 29, 30 (PF-4, PF-3, PF-2, PF-1).
 """
 import csv, json, pathlib, re
 root = pathlib.Path(__file__).resolve().parent.parent
@@ -38,7 +44,8 @@ for r in rows:
     line = DLI_PF.get(pf, '')
     if not pf or pf == '-': reasons.append('platform not written')
     elif not line: reasons.append('platform not in DLI layout')
-    if not arr and not dep: reasons.append('no times')
+    if kind == 'DSA' and pf in ('1', '2', '3', '4'): reasons.append('platform not reachable from DSA per connection table')
+    if not arr and not dep: reasons.append('no times' if not ent else 'no arrival or departure time')
     elif arr and not dep: reasons.append('departure missing')
     ddate = date
     if arr and dep and dep < arr:
@@ -48,7 +55,7 @@ for r in rows:
       'type': 'ECR' if ecr else 'Engine' if eng else 'Train', 'description': desc, 'line': line, 'platform': ('PF-' + pf) if pf and pf != '-' else '', 'code': kind,
       'arrive': hm(arr), 'depart': hm(dep), 'depart_date': ddate if dep else '', 'entered_section': hm(ent),
       'terminates': '', 'originates': 'yes' if (not arr and dep) else '',
-      'sent_to': 'NDLS' if sheet == 'U' else 'SZM/DKZ/DEE', 'remark': rem,
+      'sent_to': ('DKZ/DEE' if sheet == 'U' else 'DSA') if kind == 'DSA' else 'NDLS' if sheet == 'U' else 'SZM/DKZ/DEE', 'remark': rem,
       'verify': 'yes' if reasons else '', 'verify_reason': '; '.join(reasons)})
 out.sort(key=lambda x: (x['date'], x['arrive'] or x['depart']))
 with open(root/'data/dli_register_2026-12-21.csv', 'w', newline='', encoding='utf8') as f:
@@ -58,6 +65,11 @@ work = [
  ('2026-12-21', 'Block', 'SL (slow line) block back notes at 06:52, 07:55 and 08:15 on page 24 to 35. Details not legible.', 35, 'yes'),
  ('2026-12-20', 'Note', 'Page for 20 Dec 23:40 to 23:55 sits just before the 21 Dec 00:00 handover, so these two rows are dated 20 Dec.', 30, 'yes'),
  ('2026-12-21', 'Data gap', 'No rows between 22:55 and 24:00 on 21 Dec in the photos supplied. Some photos are blurred or repeated, so a few rows were read from the clearer copy.', 14, 'yes'),
+ ('2026-12-22', 'DSA line register', 'A separate 7-page register of the DLI to DSA line (Up = received from DSA, Down = sent to DSA) covers 22 Dec 00:04 to 23 Dec 08:32. Up arrival and departure times are read from the two time-like entries beside col 7 and col 8, Down trains have only the col 15 time. The onward side of Up trains is not written, so sent_to is assumed to be DKZ/DEE.', 1, 'yes'),
+ ('2026-12-22', 'Shift handover', 'Roy Kumar SM DLI took over at about 06:14 on 22 Dec, relieved at about 14:00 (note to Rakesh Kumar SS/DLI), Ghanshyam Yadav at about 22:00 (Rakesh Kumar relieved), then Sushil Kumar SM DLI at about 06:00 on 23 Dec. Names from handwriting, unconfirmed.', 5, 'yes'),
+ ('2026-12-22', 'Trains held outside', 'Between 16:30 and 18:50 on 22 Dec many Up trains waited outside the DLI home signal behind other trains (remarks ahead 64904, 64107, 64024, ECR 64583, 19270, 64906, 64151), with 40 to 90 minutes between section entry and arrival. Candidate lapse to look at.', 4, 'yes'),
+ ('2026-12-22', 'Direction changes', 'Direction permitted 06:18 (P.No DSA/65, DLI/69), direction back at 06:42, direction permitted 18:53 (DLI/26, DSA/39), cancelled 19:29 (DLI/81, DSA/80). Signal down 23:20 on 22 Dec.', 2, 'yes'),
+ ('2026-12-22', 'Platforms', 'Several circled platform numbers are 17, 18 or 24, which are not in the DLI layout, and some Down rows have no platform. The DLI connection table says DSA does not reach PF-1 to PF-4 (lines 15, 28, 29, 30), so no DSA trains were read on those.', 1, 'yes'),
 ]
 with open(root/'data/dli_work_items_2026-12-21.csv', 'w', newline='', encoding='utf8') as f:
     w = csv.writer(f); w.writerow(['date', 'from', 'to', 'item', 'detail', 'register_page', 'verify'])
