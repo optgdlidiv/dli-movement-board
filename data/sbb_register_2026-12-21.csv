@@ -352,3 +352,132 @@ date,sheet,sn,page,train,type,description,line,platform,arrive,depart,depart_dat
 2026-12-22,Up,169,18R,SMPB,Train,SMPB+YARD via SMAC (unclear),6,PF-3,00:25,00:20,2026-12-22,00:20,ML,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear; departure before arrival
 2026-12-22,Down,183,12,12401,Train,KOTA/DDN (unclear),3,,00:26,00:26,2026-12-22,00:17,GAL,GZB,GZB line I,yes,reading unclear
 2026-12-22,Down,184,12,MFI-SOSB,Train,"MFI-SOSB (unclear, row not completed)",5,PF-2,00:45,,,00:21,ML,GZB,row left incomplete,yes,reading unclear; arrival or departure time missing
+2026-12-22,Down,185,22-8,18102,Train,JAT/TMTN? (unclear),4,,07:19,07:19,2026-12-22,07:13,ML,GZB,,yes,reading unclear
+2026-12-22,Down,186,22-8,19031,Train,DLI/YNRK? (unclear),2,PF-1,07:30,07:47,2026-12-22,07:21,ML,GZB,,yes,reading unclear
+2026-12-22,Down,188,22-8,12038,Train,NDLS/KGM (Delhi Kathgodam?),3,,07:45,07:45,2026-12-22,07:42,ML,GZB,remark: X 12038 12876,yes,reading unclear
+2026-12-22,Down,187,22-8,12876,Train,ANVT/PURI,8,PF-5,07:48,07:48,2026-12-22,07:41,AT,GZB,,,
+2026-12-22,Down,189,22-8,12171,Train,LTT/? (unclear),4,,07:54,07:54,2026-12-22,07:40,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,191,22-8,15484,Train,ANVT? (unclear),3,,08:15,08:15,2026-12-22,08:11,ML,GZB,,yes,reading unclear
+2026-12-22,Down,190,22-8,12820,Train,ANVT/BBS,7,,08:16,08:16,2026-12-22,08:10,AT,GZB,,,
+2026-12-22,Down,192,22-8,12488,Train,ANVT/ (unclear),7,,08:27,08:27,2026-12-22,08:20,AT,GZB,,yes,reading unclear
+2026-12-22,Down,193,22-8,GOODS JHL-FCIP,Train,goods JHL-FCIP,4,,08:28,08:34,2026-12-22,08:20,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,194,22-8,GOODS NRCW-BGSN,Train,goods NRCW-BGSN,4,,08:45,08:45,2026-12-22,08:34,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,195,22-8,64402,Train,DLI/JBB? (64411 written beside),7,,08:53,09:27,2026-12-22,08:42,ML,GZB,held 34 min on line 7,yes,reading unclear
+2026-12-22,Down,197,22-8,15910,Train,LGH/DBRG,3,,08:57,08:57,2026-12-22,08:54,ML,GZB,,,
+2026-12-22,Down,196,22-8,GOODS MBMB-ATLP,Train,goods MBMB-ATLP,4,,09:03,09:03,2026-12-22,08:48,GAL,GZB,,,
+2026-12-22,Down,198,22-8,64053,Train,DLI/GZB,2,PF-1,09:06,09:10,2026-12-22,09:03,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,199,22-8,64152,Train,DLI/ALJN,2,PF-1,09:19,09:20,2026-12-22,09:10,ML,GZB,,yes,reading unclear
+2026-12-22,Down,200,22-7,GOODS LFSG-ANDL,Train,goods LFSG-ANDL/BRYC,4,,09:23,09:23,2026-12-22,09:15,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,201,22-7,64414,Train,DLI/GZB,2,PF-1,10:05,10:06,2026-12-22,09:58,ML,GZB,,yes,reading unclear
+2026-12-22,Down,203,22-7,20411,Train,DLI/JRE,4,,10:12,10:12,2026-12-22,10:06,ML,GZB,,yes,reading unclear
+2026-12-22,Down,202,22-7,64472,Train,PGM? (unclear),2,PF-1,10:16,10:18,2026-12-22,09:58,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,204,22-7,GOODS KNL-PRNA,Train,goods KNL-PRNA,4,,10:24,10:24,2026-12-22,10:15,GAL,GZB,,,
+2026-12-22,Down,205,22-7,64406,Train,DLI/GZB,2,PF-1,10:30,10:32,2026-12-22,10:25,ML,GZB,,,
+2026-12-22,Down,206,22-7,GOODS BHUL-BPOB,Train,goods BHUL-BPOB,3,,10:48,10:48,2026-12-22,10:39,GAL,GZB,,,
+2026-12-22,Down,207,22-7,GOODS KDLP-MBT,Train,goods KDLP-MBT/CH,3,,11:20,11:24,2026-12-22,11:10,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,208,22-7,64055,Train,DLI/GZB,2,PF-1,11:26,11:28,2026-12-22,11:20,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,209,22-7,64408,Train,DLI/GZB,2,PF-1,11:38,11:40,2026-12-22,11:28,ML,GZB,,,
+2026-12-22,Down,211,22-7,64426,Train,NDLS/GZB,2,PF-1,11:57,11:59,2026-12-22,11:52,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,212,22-7,20504,Train,NDLS/DBRG,4,,12:04,12:04,2026-12-22,11:57,GAL,GZB,,,
+2026-12-22,Down,210,22-7,64903,Train,MTJ/GZB,2,PF-1,12:10,12:11,2026-12-22,11:44,ML,GZB,arrival 12:10 after entering at 11:44,yes,reading unclear
+2026-12-22,Down,213,22-7,64404,Train,DLI/GZB,2,PF-1,12:22,12:36,2026-12-22,12:08,ML,GZB,held 14 min on line 2,yes,reading unclear
+2026-12-22,Down,214,22-7,E-STOCK TKD-PMKM,Train,TKD-PMKM E stock,3,,12:30,12:30,2026-12-22,12:22,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,215,22-7,15128,Train,NDLS/BSB?,4,,12:39,12:39,2026-12-22,12:36,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,216,22-7,64430,Train,NDLS/GZB,2,PF-1,12:50,13:08,2026-12-22,12:42,GAL,GZB,held 18 min on line 2,yes,reading unclear
+2026-12-22,Down,217,22-6,12398,Train,NDLS/JAJN?,4,,12:55,12:55,2026-12-22,12:50,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,218,22-6,02570,Train,NDLS/DBG,4,,13:02,13:02,2026-12-22,12:58,GAL,GZB,,,
+2026-12-22,Down,219,22-6,64112,Train,SSB/DPDE? (unclear),2,PF-1,13:20,13:22,2026-12-22,13:10,ML,GZB,,yes,reading unclear
+2026-12-22,Down,220,22-6,12566,Train,NDLS/DBG,4,,13:22,13:22,2026-12-22,13:18,GAL,GZB,,,
+2026-12-22,Down,221,22-6,12368,Train,ANVT/BHP,7,,13:32,13:32,2026-12-22,13:25,AT,GZB,,,
+2026-12-22,Down,222,22-6,12392,Train,NDLS/RJNT?,3,,13:38,13:38,2026-12-22,13:34,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,223,22-6,13258,Train,ANVT/DNR,7,,13:52,13:52,2026-12-22,13:45,AT,GZB,,,
+2026-12-22,Down,226,22-6,14521,Train,DLI/UMB,3,,14:08,14:08,2026-12-22,14:05,ML,GZB,,,
+2026-12-22,Down,224,22-6,GOODS BHUL-LKU,Train,goods BHUL-LKU,4,,14:11,14:11,2026-12-22,13:57,GAL,GZB,,,
+2026-12-22,Down,225,22-6,64434,Train,NDLS/GZB,2,PF-1,14:14,14:20,2026-12-22,14:06,GAL,GZB,,,
+2026-12-22,Down,227,22-6,ECR 64424,ECR,ECR 64424 NDLS/SSB,7,,14:28,16:42,2026-12-22,14:14,GAL,GZB,NR 143228 52/15 written in remarks; departure time hard to read,yes,reading unclear
+2026-12-22,Down,228,22-6,64559,Train,DLI/SRE,2,PF-1,14:28,14:30,2026-12-22,14:21,ML,GZB,,,
+2026-12-22,Down,229,22-6,GOODS T/E-GZB,Train,goods T/E GZB,4,,14:34,14:36,2026-12-22,14:28,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,230,22-6,12903,Train,MMCT/ASR,4,,14:48,14:48,2026-12-22,14:44,GAL,GZB,,,
+2026-12-22,Down,231,22-6,64584,Train,TAD? (unclear),2,PF-1,14:49,14:51,2026-12-22,14:42,ML,GZB,"arrival written 14:39, read as 14:49",yes,reading unclear
+2026-12-22,Down,232,22-6,12420,Train,NDLS/LKO,4,,14:57,14:57,2026-12-22,14:52,GAL,GZB,,,
+2026-12-22,Down,233,22-6,64057,Train,DLI/GZB,2,PF-1,15:08,15:10,2026-12-22,15:02,ML,GZB,,,
+2026-12-22,Down,234,22-5,64432,Train,NDLS/GZB,2,PF-1,15:25,15:35,2026-12-22,15:18,GAL,GZB,,,
+2026-12-22,Down,235,22-5,12274,Train,NDLS/HWH? (unclear),4,,15:32,15:32,2026-12-22,15:26,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,236,22-5,12055,Train,NDLS/DDN,4,,15:47,15:47,2026-12-22,15:42,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,237,22-5,14322,Train,(no destination written),3,,15:47,15:47,2026-12-22,15:43,ML,GZB,,,
+2026-12-22,Down,238,22-5,04014,Train,ANVT/LKG,8,PF-5,15:58,15:58,2026-12-22,15:50,AT,GZB,,yes,reading unclear
+2026-12-22,Down,239,22-5,12558,Train,ANVT/MFP,4,,16:09,16:09,2026-12-22,16:01,AT,GZB,out-of-section time (col 16) blank,yes,reading unclear
+2026-12-22,Down,240,22-5,GOODS ASE-APLP,Train,goods ASE-APLP,3,,16:17,16:17,2026-12-22,16:07,GAL,GZB,SR-04 in remarks; departure read as 16:17,yes,reading unclear
+2026-12-22,Down,241,22-5,GOODS BXC-SV,Train,goods BXC-SV,3,,16:33,16:33,2026-12-22,16:26,ML,GZB,,,
+2026-12-22,Down,243,22-5,12878,Train,NDLS/RNC,4,,16:40,16:40,2026-12-22,16:34,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,242,22-5,14008,Train,RXL,8,PF-5,16:50,16:53,2026-12-22,16:44,AT,GZB,,yes,reading unclear
+2026-12-22,Down,244,22-5,12424,Train,NDLS/DBRG,4,,16:50,16:50,2026-12-22,16:44,GAL,GZB,,,
+2026-12-22,Down,245,22-5,12314,Train,SDAH,4,,17:01,17:01,2026-12-22,16:55,GAL,GZB,,,
+2026-12-22,Down,246,22-5,15304,Train,NDLS/KSG,2,PF-1,17:10,17:12,2026-12-22,17:05,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,247,22-5,GOODS BXC-MGS,Train,goods BXC-MGS,3,,17:20,17:20,2026-12-22,17:07,ML,GZB,,,
+2026-12-22,Down,248,22-4,12302,Train,NDLS/HWH,4,,17:21,17:21,2026-12-22,17:14,GAL,GZB,,,
+2026-12-22,Down,250,22-4,64657,Train,SRE? (unclear),2,PF-1,17:28,17:29,2026-12-22,17:22,ML,GZB,,yes,reading unclear
+2026-12-22,Down,251,22-4,22824,Train,BBS?,4,,17:33,17:33,2026-12-22,17:27,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,249,22-4,12436,Train,ANVT/? (unclear),7,,17:42,17:47,2026-12-22,17:37,AT,GZB,entered time faint,yes,reading unclear
+2026-12-22,Down,252,22-4,12310,Train,NDLS/RGPB,4,,17:44,17:44,2026-12-22,17:38,GAL,GZB,,,
+2026-12-22,Down,254,22-4,12394,Train,NDLS/RGPB,4,,18:03,18:03,2026-12-22,17:57,GAL,GZB,,,
+2026-12-22,Down,253,22-4,22407,Train,ANVT/DDN,7,,18:04,18:06,2026-12-22,17:57,AT,GZB,,,
+2026-12-22,Down,255,22-4,15706,Train,KIR? (unclear),3,,18:10,18:14,2026-12-22,18:12,ML,GZB,entered 18:12 but arrival 18:10,yes,reading unclear; entered section after arrival
+2026-12-22,Down,257,22-4,12382,Train,NDLS/? (unclear),4,,18:16,18:16,2026-12-22,18:08,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,256,22-4,14006,Train,ANVT/? (unclear),7,,18:19,18:19,2026-12-22,18:12,AT,GZB,,yes,reading unclear
+2026-12-22,Down,259,22-4,14661,Train,SHALIMAR? (unclear),3,,18:23,18:23,2026-12-22,18:17,ML,GZB,,yes,reading unclear
+2026-12-22,Down,258,22-4,03600,Train,GZB? (unclear),3,,18:34,18:34,2026-12-22,18:22,GAL,GZB,departure read 18:34 (written 19:32/19:36?),yes,reading unclear
+2026-12-22,Down,260,22-4,02764,Train,BGO?,4,,18:40,18:40,2026-12-22,18:30,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,262,22-4,14303,Train,NLD? (unclear),2,PF-1,18:40,18:42,2026-12-22,18:32,ML,GZB,,yes,reading unclear
+2026-12-22,Down,261,22-4,64110,Train,ALGN?,5,PF-2,18:48,18:49,2026-12-22,18:40,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,263,22-4,15708,Train,ASR/KIR?,4,,18:53,18:53,2026-12-22,18:42,ML,GZB,,yes,reading unclear
+2026-12-22,Down,266,22-3,14206,Train,DLI/AMC?,2,PF-1,19:02,19:02,2026-12-22,18:53,ML,GZB,,yes,reading unclear
+2026-12-22,Down,264,22-4,18477,Train,UHL? (unclear),4,,19:03,19:18,2026-12-22,18:49,GAL,GZB,held 15 min; remark X 22420 / 64114,yes,reading unclear
+2026-12-22,Down,265,22-3,22420,Train,ANVT/GKP,7,,19:08,19:08,2026-12-22,19:02,AT,GZB,,,
+2026-12-22,Down,267,22-3,64114,Train,ALGN?,5,PF-2,19:11,19:13,2026-12-22,19:00,GAL,GZB,entered time faint,yes,reading unclear
+2026-12-22,Down,268,22-3,00428,Train,SINA/DHN? (unclear),2,PF-1,19:20,19:24,2026-12-22,19:10,GAL,GZB,V/G MB in remarks,yes,reading unclear
+2026-12-22,Down,269,22-3,64410,Train,NDLS/GZB,5,PF-2,19:27,19:28,2026-12-22,19:18,GAL,GZB,,,
+2026-12-22,Down,271,22-3,54423,Train,DNS? (unclear),5,PF-2,19:36,19:46,2026-12-22,19:28,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,270,22-3,14681,Train,SUNAR? (unclear),3,,19:38,19:38,2026-12-22,19:20,ML,GZB,,yes,reading unclear
+2026-12-22,Down,273,22-3,22362,Train,RGPB?,4,,19:42,19:42,2026-12-22,19:34,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,272,22-3,64106,Train,DLI/KRG?,2,PF-1,19:46,19:50,2026-12-22,19:35,ML,GZB,,yes,reading unclear
+2026-12-22,Down,274,22-3,64419,Train,NZM/GZB,7,,19:50,19:55,2026-12-22,19:44,ML,GZB,,,
+2026-12-22,Down,275,22-3,GOODS MBMB-ATLP,Train,goods MBMB-ATLP,3,,20:00,20:00,2026-12-22,19:50,GAL,GZB,,,
+2026-12-22,Down,276,22-3,64582,Train,DLI/HRF,2,PF-1,20:00,20:04,2026-12-22,19:54,ML,GZB,,yes,reading unclear
+2026-12-22,Down,277,22-3,64568,Train,BSC?,2,PF-1,20:18,20:23,2026-12-22,20:10,ML,GZB,,yes,reading unclear
+2026-12-22,Down,278,22-3,64418,Train,NDLS/GZB,7,,20:18,20:37,2026-12-22,20:11,GAL,GZB,held 19 min on line 7; X 64418 in remarks,yes,reading unclear
+2026-12-22,Down,279,22-3,12260,Train,BKN/SDAH,4,,20:24,20:24,2026-12-22,20:12,GAL,GZB,,,
+2026-12-22,Down,281,22-3,14208,Train,DLI/MADP,3,,20:30,20:30,2026-12-22,20:27,ML,GZB,,,
+2026-12-22,Down,280,22-3,12444,Train,ULZ? (unclear),5,PF-2,20:41,20:42,2026-12-22,20:36,AT,GZB,code written AG/AT; line digit overwritten,yes,reading unclear
+2026-12-22,Down,282,22-2,54411,Train,MAN? (unclear),2,PF-1,20:42,20:44,2026-12-22,20:32,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,283,22-2,12560,Train,NDLS/DDN? (unclear),4,,20:48,20:48,2026-12-22,20:38,GAL,GZB,entered time faint,yes,reading unclear
+2026-12-22,Down,284,22-2,64102,Train,MGN? (unclear),2,PF-1,20:52,20:54,2026-12-22,20:36,ML,GZB,,yes,reading unclear
+2026-12-22,Down,285,22-2,12874,Train,ANVT/? (unclear),7,,21:02,21:02,2026-12-22,20:56,AT,GZB,,yes,reading unclear
+2026-12-22,Down,287,22-2,12226,Train,DLI/ASR? (unclear),4,,21:06,21:06,2026-12-22,20:59,ML,GZB,,yes,reading unclear
+2026-12-22,Down,286,22-2,GOODS ASE-HPCM,Train,goods ASE-HPCM,3,,21:14,21:14,2026-12-22,20:52,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,288,22-2,64534,Train,RHP/GZB?,2,PF-1,21:19,21:21,2026-12-22,21:11,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,289,22-2,15566,Train,LL? (unclear),4,,21:23,21:23,2026-12-22,21:12,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,290,22-2,18237,Train,DSR/BSR?,2,PF-1,21:32,21:34,2026-12-22,21:20,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,291,22-2,20802,Train,NDLS/IPR,4,,21:38,21:38,2026-12-22,21:33,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,292,22-2,64108,Train,KRO? (unclear),2,PF-1,21:46,21:48,2026-12-22,21:38,ML,GZB,,yes,reading unclear
+2026-12-22,Down,293,22-2,12562,Train,NDLS/DRG?,4,,21:46,21:46,2026-12-22,21:40,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,294,22-2,14089,Train,ANVT/KRW? (unclear),7,,22:00,22:00,2026-12-22,21:55,AT,GZB,,yes,reading unclear
+2026-12-22,Down,295,22-2,14218,Train,CDG/PRYG,2,PF-1,22:04,22:06,2026-12-22,21:57,ML,GZB,,,
+2026-12-22,Down,296,22-2,27422,Train,BSB?,4,,22:05,22:06,2026-12-22,22:00,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,298,22-2,20493,Train,MDU/CDG?,3,,22:24,22:24,2026-12-22,22:20,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,297,22-2,12428,Train,ANVT/REWA,7,,22:26,22:26,2026-12-22,22:20,AT,GZB,,yes,reading unclear
+2026-12-22,Down,299,22-1,12230,Train,NDLS/LKO,3,,22:33,22:33,2026-12-22,22:26,GAL,GZB,,,
+2026-12-22,Down,300,22-1,12418,Train,PRYG,4,,22:44,22:44,2026-12-22,22:28,GAL,GZB,,,
+2026-12-22,Down,302,22-1,12556,Train,NDLS/GKP,4,,22:57,22:57,2026-12-22,22:50,GAL,GZB,,,
+2026-12-22,Down,301,22-1,12802,Train,ANVT/PURI,7,,23:02,23:02,2026-12-22,22:55,AT,GZB,,,
+2026-12-22,Down,304,22-1,14341,Train,SSB/DDN? (unclear),3,,23:06,23:06,2026-12-22,23:03,ML,GZB,,yes,reading unclear
+2026-12-22,Down,305,22-1,15716,Train,ANVT/KNE,3,,23:11,23:11,2026-12-22,23:08,ML,GZB,,,
+2026-12-22,Down,303,22-1,GOODS ACLR-PMKM,Train,goods ACLR-PMKM,4,,23:14,23:14,2026-12-22,23:03,GAL,GZB,SECR BOXN 61266 23/10/61 in remarks,yes,reading unclear
+2026-12-22,Down,306,22-1,22582,Train,BUI?,4,,23:26,23:26,2026-12-22,23:17,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,307,22-1,22438,Train,PRYG,7,,23:34,23:34,2026-12-22,23:30,AT,GZB,,,
+2026-12-22,Down,308,22-1,15013,Train,KGM,2,PF-1,23:36,23:38,2026-12-22,23:24,ML,GZB,,,
+2026-12-22,Down,309,22-1,04164,Train,SSB/? (unclear),3,,23:36,23:43,2026-12-22,23:27,GAL,GZB,,yes,reading unclear
+2026-12-22,Down,310,22-1,14154,Train,ANVT/CNB?,7,,23:49,23:49,2026-12-22,23:40,AT,GZB,,yes,reading unclear
+2026-12-22,Down,312,22-1,12430,Train,NDLS/LKO,4,,23:55,23:55,2026-12-22,23:46,GAL,GZB,,,
+2026-12-22,Down,311,22-1,15558,Train,DBG,3,,23:59,23:59,2026-12-22,23:50,AT,GZB,,,
+2026-12-23,Down,313,22-1,14118,Train,KALINDI (unclear),3,,00:05,00:05,2026-12-23,00:00,ML,GZB,,yes,reading unclear
