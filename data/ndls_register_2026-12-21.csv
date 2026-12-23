@@ -126,3 +126,88 @@ date,sheet,sn,page,train,type,description,line,platform,code,arrive,depart,depar
 2026-12-21,Up,62,8,12018,Train,12018,11,PF-11,,22:51,,,22:46,yes,,,20451 EY,,
 2026-12-21,Up,64,8,20802,Train,20802,8,PF-8,,,23:00,2026-12-21,,,yes,,LY 20802 entry signal 136,yes,reading unclear
 2026-12-21,Up,63,8,22435,Train,22435 (likely 22436 arriving),16,PF-16,,23:05,,,23:00,yes,,,,yes,reading unclear
+2026-12-22,Down,64,3,10016,Train,10016 Ajmer,2,PF-2,6L,22:45,,,22:30,yes,,,"B/R 12012 PF 1 written in red against the departure columns, times not clear",yes,reading unclear
+2026-12-22,Down,65,3,12486,Train,12486,7,PF-7,5L,23:22,,,23:12,yes,,,,yes,reading unclear
+2026-12-23,Up,108,6,12561,Train,12561,7,PF-7,,,,,15:40,,,,entered 15:40 only,yes,reading unclear; no times
+2026-12-23,Up,109,6,12024,Train,12024 CNB,10,PF-10,,,,,,,,,"line only, no time readable",yes,reading unclear; no times
+2026-12-23,Down,66,3,22480,Train,22480,11,PF-11,5L,02:30,,,02:10,yes,,,KOS-DUNA LY (red),yes,reading unclear
+2026-12-23,Down,67,3,ECR 20155,ECR,ECR 20155 sent to TKD,7,PF-7,6L,,04:58,2026-12-23,,,yes,,ECR,,
+2026-12-23,Down,68,3,12555,Train,12555,5,PF-5,6L,05:18,05:33,2026-12-23,,,,,RIP 12002 (red),yes,reading unclear
+2026-12-23,Down,69,3,12015,Train,12015,10,PF-10,6L,,06:10,2026-12-23,,,yes,,,,
+2026-12-23,Down,73,1,12017,Train,12017,,,,,06:45,2026-12-23,,,yes,,,yes,line not written
+2026-12-23,Down,72,1,12275,Train,12275,8,PF-8,,06:46,,,06:41,yes,,,,,
+2026-12-23,Down,71,3,12138,Train,12138,3,PF-3,6L,07:12,,,07:00,yes,,,,,
+2026-12-23,Down,74,1,12417,Train,12417 PRYAG,14,PF-14,,07:13,,,07:08,yes,,,,,
+2026-12-23,Up,82,4,ECR 12621,ECR,ECR 12621 DEE,5,PF-5,5L,,07:25,2026-12-23,,,yes,,ECR,,
+2026-12-23,Down,75,1,64417,Train,64417 GZB DLI,13,PF-13,,07:27,,,07:22,yes,,,,,
+2026-12-23,Down,70,3,ECR 22823,ECR,ECR 22823 NDLS,12,PF-12,5L,07:28,,,06:50,yes,,,ECR,yes,reading unclear
+2026-12-23,Down,76,1,15565,Train,15565 NAIL,9,PF-9,,07:33,,,07:30,yes,,,,,
+2026-12-23,Down,77,1,unreadable,Train,Row not legible (reads like C61MAS from SPR),10,PF-10,,07:40,,,07:35,yes,,,,yes,reading unclear
+2026-12-23,Down,78,1,12397,Train,12397 Mahabodhi,9,PF-9,,07:51,,,07:47,yes,,,"line circled, read as 9",yes,reading unclear
+2026-12-23,Up,84,4,ECR 04088,ECR,ECR (04088?) DEE,1A,,5L,,07:55,2026-12-23,,,yes,,ECR,yes,reading unclear
+2026-12-23,Up,83,4,12957,Train,12957 ADI Rajdhani,1,PF-1,6L,08:03,,,07:54,yes,,,,,
+2026-12-23,Down,80,1,64053,Train,64053 PWL GZB,11,PF-11,,08:10,08:20,2026-12-23,,,,,"arrival and entered struck out, 08:10 taken from column 7",yes,reading unclear
+2026-12-23,Up,85,4,ECR 12415,ECR,ECR 12415 DEE,4,PF-4,6L,,08:10,2026-12-23,,,yes,,ECR,,
+2026-12-23,Down,79,1,12309,Train,12309 RAT,7,PF-7,,08:15,,,08:10,yes,,,,,
+2026-12-23,Up,86,4,ECR 20805,ECR,ECR 20805 DEE,6,PF-6,5L,,08:15,2026-12-23,,,yes,,ECR,yes,reading unclear
+2026-12-23,Up,87,4,ECR 15565,ECR,ECR 15565 PTNR,9,PF-9,5L,,08:43,2026-12-23,,,yes,,ECR,,
+2026-12-23,Down,81,1,64439,Train,64439 GZB DLI,11,PF-11,,08:59,,,08:55,yes,,,,,
+2026-12-23,Down,82,1,04163,Train,04163 NDBR SSB,7,PF-7,,09:08,09:25,2026-12-23,09:03,,,,departure from the Up sheet page 4,,
+2026-12-23,Down,83,1,64474,Train,64474 DNB,13,PF-13,,09:16,,,09:13,yes,,,arrival read as 09:16,yes,reading unclear
+2026-12-23,Down,84,1,12229,Train,12229 LKO Mail,15,PF-15,,09:29,,,09:25,yes,,,,,
+2026-12-23,Down,86,1,64472,Train,64472 PGM,10,PF-10,,,09:39,2026-12-23,,,yes,,arrival 09:31 in column 7 only,yes,reading unclear
+2026-12-23,Down,85,1,14030,Train,14030 MMR,9,PF-9,,09:43,,,09:36,yes,,,,,
+2026-12-23,Up,65,2,unreadable,Train,Row not legible (for ECR DVR?),9,PF-9,,09:49,,,09:43,yes,,,read from line mark 6 or 9,yes,reading unclear
+2026-12-23,Up,66,2,12429,Train,12429 LKO AC,6,PF-6,,09:50,,,09:46,yes,,,,,
+2026-12-23,Up,67,2,12303,Train,12303 Poorva,6,PF-6,,10:00,10:25,2026-12-23,09:55,,,,departure from page 4,,
+2026-12-23,Up,68,2,64109,Train,64109 DWD SSB,10,PF-10,,10:06,,,10:01,yes,,,,,
+2026-12-23,Up,69,2,12393,Train,12393,16,PF-16,,10:16,,,10:13,yes,,,,,
+2026-12-23,Up,88,4,64912,Train,64912 JIND,1,PF-1,6L,10:22,,,10:14,yes,,,,,
+2026-12-23,Up,70,2,12559,Train,12559 SG,7,PF-7,,10:26,,,10:21,yes,,,NER PICAR 252619,,
+2026-12-23,Up,89,4,ECR 12429,ECR,ECR 12429 D/A,8,PF-8,5L,,10:29,2026-12-23,,,yes,,"LCC at 10:29, read as departure",yes,reading unclear
+2026-12-23,Up,71,2,64031,Train,64031,10,PF-10,,10:30,,,10:25,yes,,,,,
+2026-12-23,Up,72,2,ECR 12225,ECR,ECR 12225 TWD,15,PF-15,,,10:30,2026-12-23,,,yes,,ECR,yes,reading unclear
+2026-12-23,Up,90,4,64515,Train,64515 NDLS JIND,1,PF-1,6L,,10:32,2026-12-23,,,yes,,,,
+2026-12-23,Up,74,2,64055,Train,64055 PWL SZB,13,PF-13,,,10:38,2026-12-23,,,yes,,arrival 10:28 in column 7 only,yes,reading unclear
+2026-12-23,Up,73,2,22417,Train,22417 Mail,6,PF-6,,10:40,,,10:33,yes,,,,,
+2026-12-23,Up,75,2,64411,Train,64411 SSB DLI,11,PF-11,,10:49,,,10:44,yes,,,,,
+2026-12-23,Up,76,2,64426,Train,64426 GZB (64105 struck out),15,PF-15,,10:55,11:10,2026-12-23,10:50,,,,,yes,reading unclear
+2026-12-23,Up,91,4,ECR 12423,ECR,ECR 12423 D/A,8,PF-8,5L,,11:05,2026-12-23,,,yes,,ECR,yes,reading unclear
+2026-12-23,Up,77,2,02569,Train,02569 DBSN,11,PF-11,,11:07,,,11:02,yes,,,,,
+2026-12-23,Up,78,2,12301,Train,12301 HWH,14,PF-14,,11:16,,,11:11,yes,,,,,
+2026-12-23,Up,79,2,22581,Train,22581 Balia,8,PF-8,,11:24,,,11:19,yes,,,,,
+2026-12-23,Up,80,2,15303,Train,15303 KSJ,10,PF-10,5L,11:38,12:00,2026-12-23,11:26,,,,read 15305 on page 4,yes,reading unclear
+2026-12-23,Down,87,5,20504,Train,20504 DBRG Rajdhani,16,PF-16,,,11:52,2026-12-23,,,yes,,,,
+2026-12-23,Up,81,2,12056,Train,12056,2,PF-2,,11:53,,,11:46,yes,,,"arrival read 11:43, taken as 11:53",yes,reading unclear
+2026-12-23,Down,88,5,12313,Train,12313 SDAH,13,PF-13,,12:00,,,11:55,yes,,,,,
+2026-12-23,Down,90,5,ECR 22442,ECR,ECR 22442 TLS,15,PF-15,6L,,12:15,2026-12-23,,,yes,,ECR,yes,reading unclear
+2026-12-23,Down,89,5,64430,Train,64430 (64423 struck out),11,PF-11,,12:17,12:45,2026-12-23,12:12,,,,,yes,reading unclear
+2026-12-23,Up,92,4,ECR 12559,ECR,ECR 12559 D/A,7,PF-7,6L,,12:20,2026-12-23,,,yes,,ECR,,
+2026-12-23,Down,91,5,02563,Train,02563 BARM,14,PF-14,,12:25,,,12:20,yes,,,,,
+2026-12-23,Down,92,5,12398,Train,12398 Mahabodhi,6,PF-6,,,12:25,2026-12-23,,,yes,,,,
+2026-12-23,Up,94,4,T/LO,Train,T/LO to PTNR,,,,12:35,,,,yes,,,"light engine, line not clear",yes,reading unclear; line not written
+2026-12-23,Down,93,5,12033,Train,12033 CNB,10,PF-10,,12:41,,,12:36,yes,,,,,
+2026-12-23,Down,95,5,12566,Train,12566 Bihar,16,PF-16,,,12:45,2026-12-23,,,yes,,,,
+2026-12-23,Down,94,5,82501,Train,82501 Tejas,11,PF-11,,12:50,,,12:44,yes,,,,,
+2026-12-23,Down,96,5,64434,Train,64434 GZB,5,PF-5,,,12:50,2026-12-23,,,yes,,arrival 12:42 in column 7 only; TPS 12566,,
+2026-12-23,Up,93,4,15308,Train,15308 SSA TKJ,4,PF-4,5L,12:54,,,12:35,yes,,,,yes,reading unclear
+2026-12-23,Down,97,5,12392,Train,12392,8,PF-8,,,13:10,2026-12-23,,,yes,,,,
+2026-12-23,Down,98,5,12077,Train,12077 RNC,14,PF-14,,13:18,,,13:13,yes,,,,,
+2026-12-23,Down,99,5,12423,Train,12423,15,PF-15,,13:25,,,13:20,yes,,,,,
+2026-12-23,Down,101,5,12420,Train,12420 Gomti,12,PF-12,,,13:35,2026-12-23,,,yes,,,,
+2026-12-23,Down,100,5,12625,Train,12625 Kerala,5,PF-5,,13:40,,,13:34,yes,,,,,
+2026-12-23,Down,103,5,02570,Train,02570 DBG,13,PF-13,,,13:40,2026-12-23,,,yes,,,,
+2026-12-23,Down,102,5,20801,Train,20801 MAS,1,PF-1,,13:55,,,13:50,yes,,,,,
+2026-12-23,Up,96,6,22415,Train,22415,12,PF-12,,14:10,,,13:55,yes,,,,,
+2026-12-23,Up,97,6,64057,Train,64057,4,PF-4,,14:11,,,14:06,yes,,,,,
+2026-12-23,Up,98,6,ECR 04088,ECR,ECR 04088 NDLS,16,PF-16,6L,14:20,,,14:15,yes,,,ECR,,
+2026-12-23,Up,99,6,22361,Train,22361,14,PF-14,,14:40,,,14:35,yes,,,,,
+2026-12-23,Up,100,6,20505,Train,20505,15,PF-15,,14:44,,,14:39,yes,,,,,
+2026-12-23,Up,101,6,64013,Train,64013,1,PF-1,,14:52,,,14:47,yes,,,1500 written against departure columns,yes,reading unclear
+2026-12-23,Up,103,6,22416,Train,22416 Vande Bharat,12,PF-12,,,15:00,2026-12-23,,,yes,,,,
+2026-12-23,Up,95,4,16032,Train,16032,6,PF-6,5L,15:01,,,14:48,yes,,,,yes,reading unclear
+2026-12-23,Up,102,6,12449,Train,12449,4,PF-4,,15:03,,,14:50,yes,,,,,
+2026-12-23,Up,104,6,12715,Train,12715 SACH,9,PF-9,,15:12,,,15:07,yes,,,,,
+2026-12-23,Up,105,6,12055,Train,12055 DDN,9,PF-9,,,15:20,2026-12-23,,,yes,,,,
+2026-12-23,Up,106,6,82502,Train,82502 Tejas,11,PF-11,,,15:30,2026-12-23,,,yes,,,yes,reading unclear
+2026-12-23,Up,107,6,22823,Train,22823 BBS,12,PF-12,,15:35,,,15:30,yes,,,,,
