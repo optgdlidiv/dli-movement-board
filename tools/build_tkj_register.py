@@ -1,0 +1,59 @@
+#!/usr/bin/env python3
+"""Turn the hand-transcribed TKJ (Tilak Bridge) double line train register rows (tools/tkj_register_rows.txt)
+into data/tkj_register_2026-12-22.csv and data/tkj_work_items_2026-12-22.csv. Edit the rows file, then rerun.
+Row format: sheet(U/D)|date|page|train|description|section_line|arrive|depart|entered_section|received_from|sent_to|remark|verify(v)
+Times are HHMM.
+Up sheet: NDLS -> TKJ -> DSBP or NZM. Down sheet: DSBP or NZM -> TKJ -> NDLS, DSBP or NZM (some Down trains go from NZM to DSBP, or the reverse).
+arrive = col 6 (train out of section signal sent, train reached TKJ), depart = col 16 (train out of section signal received, train sent on),
+entered_section = col 5. The register has no TKJ line (7, 6, 4 ...) so `line` is left blank; the column `section_line` holds what is written
+in col 7/8: GAL, ML, or 5TH / 6TH / EMU for trains that start from or use those TKJ yard lines.
+"""
+import csv, pathlib
+root = pathlib.Path(__file__).resolve().parent.parent
+rows = [l.rstrip('\n').split('|') for l in open(root/'tools/tkj_register_rows.txt', encoding='utf8') if l.strip()]
+hm = lambda t: t[:2] + ':' + t[2:] if t.strip() else ''
+mins = lambda t: int(t[:2]) * 60 + int(t[2:])
+nextday = lambda d: '%d-%02d-%02d' % (int(d[:4]), int(d[5:7]), int(d[8:]) + 1)
+out = []; sn = {'U': 0, 'D': 0}
+for r in rows:
+    assert len(r) == 13, r
+    sheet, date, page, train, desc, sl, arr, dep, ent, frm, to, rem, ver = r
+    sn[sheet] += 1
+    reasons = ['reading unclear'] if ver.strip() == 'v' else []
+    if not arr and not dep: reasons.append('no sent time' if ent else 'no times')
+    ddate = date
+    if arr and dep and dep < arr:
+        if mins(arr) - mins(dep) > 720: ddate = nextday(date)
+        else: reasons.append('departure before arrival')
+    ecr = train.upper().startswith('ECR')
+    eng = train == 'LE' or any(k in desc.lower() for k in ('engine', 'pilot', 'machine'))
+    out.append({'date': date, 'sheet': 'Up' if sheet == 'U' else 'Down', 'sn': sn[sheet], 'page': page, 'train': train,
+      'type': 'ECR' if ecr else 'Engine' if eng else 'Train', 'description': desc, 'line': '', 'section_line': sl, 'platform': '',
+      'arrive': hm(arr), 'depart': hm(dep), 'depart_date': ddate if dep else '', 'entered_section': hm(ent),
+      'received_from': frm, 'terminates': 'yes' if arr and not dep else '', 'originates': 'yes' if dep and not arr else '',
+      'sent_to': to if dep else '', 'remark': rem, 'verify': 'yes' if reasons else '', 'verify_reason': '; '.join(reasons)})
+out.sort(key=lambda x: (x['date'], x['arrive'] or x['depart'] or x['entered_section']))
+with open(root/'data/tkj_register_2026-12-22.csv', 'w', newline='', encoding='utf8') as f:
+    w = csv.DictWriter(f, fieldnames=list(out[0])); w.writeheader(); w.writerows(out)
+work = [
+ ('', 'Which station and sheets', 'Station stamp says Tilak Bridge (TKJ), date 22/12/2026, pages continue to 00:50 on 23 Dec. Up sheet: from NDLS, sent to DSBP/NZM. Down sheet: received from DSBP/NZM, sent to NDLS, DSBP or NZM.', 1, ''),
+ ('', 'No TKJ line in the register', 'The register shows only the section line used (GAL or ML in columns 7 and 8), not TKJ lines 7, 6, 4 and so on. So the TKJ line column is blank and section_line holds GAL, ML, 5TH, 6TH or EMU.', 1, ''),
+ ('', 'Station codes read', 'BP was read as DSBP and NZ/NM as NZM. A few destination codes are smudged and marked unclear.', 1, 'yes'),
+ ('', 'Missing pages', 'The scan jumps in time. Down sheet serial pages 29, 32, 34 and 36 are not in it, and the Up sheet has gaps too: Up 04:15 to 08:16, 10:25 to 12:25, 14:18 to 16:35, 18:17 to 20:40. Down 05:54 to 07:59, 10:37 to 12:18, 14:27 to 16:44, 18:06 to 20:50. Counts for these hours are incomplete until those pages are scanned.', 1, 'yes'),
+ ('2026-12-22', 'Traffic block', 'TFC block on UP GAL at TKJ yard (km 1533/30 to 1532/96) for OTV work, 00:45 to 02:45 (page 1).', 1, ''),
+ ('2026-12-22', 'Power and traffic blocks', 'Block on E/S 2336 and 401 between NZM-TKJ-NZM on DN GAL and EMU line 01:15 to 02:15. Block on E/S 2182 between TKJ and BPAL on DN GAL 01:40 to 02:40 (cancelled 02:15 and 02:40). Down sheet: block on UP GAL between BPAL and TKJ (km 1/87 to 1/89) for rail change and plating work 00:45 to 02:15; E/S 2203 block between BPAL and TKJ on UP GAL km 3-4 about 01:00 to 02:00, cancelled 01:35.', 1, 'yes'),
+ ('2026-12-22', 'Night inspection and gantry block', 'Night inspection by SS/NZM 01:30 to 05:00. Gantry block between NZM-TKJ-NDLS E/S 2921, 2923, 2925 on EMU and 5th line; 2590, 2592, 2594 on DN ML; 2901, 2903, 2905 on UP ML; 453 on 3rd ML; 2313 on DN DAL and 2302 on UP GAL, 01:55 to 02:55, cancelled 02:45 and 02:55 (page 1 Down).', 1, 'yes'),
+ ('2026-12-22', 'OTV block', 'TFC block on DN GAL between TKJ and BPAL for OTV work 04:10 to 05:20, OTV machine sent to BPAL at 04:15, block cancelled 05:20. HTPP-HTGLD (goods via GZB) held at TKJ by this block, arrived 05:34 against entry 04:11.', 2, 'yes'),
+ ('2026-12-22', 'Shift handover', 'Relieved and charge handed over to Sanjay Kumar at 08:00 (page 3 Up). Down page 3 has a matching note for 08:00 signed by Deepak Kumar SM/TKJ.', 3, 'yes'),
+ ('2026-12-22', 'Relay room', 'Relay room opened by ESM/TKJ for Kavach staff (page 4, block cancelled 10:25) and closed 14:10 by ESM (page 5).', 4, 'yes'),
+ ('2026-12-22', 'ECR 64470', 'ECR 64470 arrived Up from NDLS at 10:20 on ML, was regulated at TKJ till evening, and left Down for NDLS at 17:02 (page 6). Remark beside it mentions ECR 14737.', 4, 'yes'),
+ ('2026-12-22', 'ECRs formed at TKJ', 'ECR 14727 rake and ECR 14737 rake came Up to TKJ (terminating, ECR to TKD). ECR 15207 came Up and waited on the 5th line (ready 17:25), 15207 TKJ-SSA went out at 17:35. 14728 TKJ-SGNR originated at TKJ 17:55, 64568 TKJ-ASE originated at 18:15 and ECR 12430 left from the 6th line at 22:02.', 6, 'yes'),
+ ('2026-12-22', 'Shift handover', 'Charge handed over by Roshan Singh SM at about 22:30 to 23:10 (Up page 7 note, Down page 7 note). Names read from handwriting, unconfirmed.', 7, 'yes'),
+ ('2026-12-23', 'End of register', 'Pages end at about 00:53 on 23 Dec. Last two Down rows (SLSP-PMRG, PUX-CCIJ) have no times yet.', 8, ''),
+]
+with open(root/'data/tkj_work_items_2026-12-22.csv', 'w', newline='', encoding='utf8') as f:
+    w = csv.writer(f); w.writerow(['date', 'from', 'to', 'item', 'detail', 'register_page', 'verify'])
+    for d, item, det, pg, v in work: w.writerow([d, '', '', item, det, pg, v])
+print(len(out), 'rows;', sn['U'], 'up,', sn['D'], 'down;', sum(1 for o in out if o['verify']), 'flagged;', sum(1 for o in out if o['type']=='ECR'), 'ECR;', sum(1 for o in out if o['type']=='Engine'), 'engine')
+for o in out:
+    if any(k in o['verify_reason'] for k in ('before', 'no ')): print(' check', o['sheet'], o['train'], o['arrive'], o['depart'], o['verify_reason'])
