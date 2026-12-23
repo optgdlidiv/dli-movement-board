@@ -44,10 +44,11 @@ with open(root/'data/szm_register_2026-12-21.csv', 'w', newline='', encoding='ut
 work = [
  ('2026-12-20', 'Shift handover', 'Staff relieved at about 23:15 on 20 Dec, new duty SM/SZM took over. Names not legible.', 1, 'yes'),
  ('2026-12-21', 'Shift handover', 'Relieved at 08:00 (21 Dec). Name not legible.', 2, 'yes'),
- ('2026-12-21', 'Shift handover', 'Relieved at 16:00 (21 Dec), taken over at 16:00 by a Sharma (first name not legible).', 4, 'yes'),
- ('2026-12-21', 'Shift handover', 'Relieved at 23:30 (21 Dec), Sunil Kumar SM/SZM on duty from 23:30.', 5, ''),
+ ('2026-12-21', 'Shift handover', 'Relieved at 16:15 (21 Dec), taken over at 16:15 by a Sharma (first name not legible). Clearer rescan sent 23 Dec.', 4, 'yes'),
+ ('2026-12-21', 'Shift handover', 'Relieved at 23:35 (21 Dec), Sunil Kumar SM/SZM on duty from 23:35 (clearer rescan of 23 Dec).', 6, ''),
  ('2026-12-21', 'Stabled rake', 'Down sheet page 3: line 3 has ECR/DLI and ECR engine DLI stabled at 11:10.', 3, 'yes'),
- ('2026-12-21', 'ECR movement', 'ECR 15658 arrived Up on line 4 at about 13:35 and was sent Down to DLI at 17:49.', 3, 'yes'),
+ ('2026-12-21', 'ECR movement', 'ECR 15658 came Up (line 1) at 14:43, left at 14:50, stabled on line 4 and was sent Down to DLI at 18:25 (clearer rescan; earlier reading said 13:35 and 17:49).', 4, 'yes'),
+ ('2026-12-22', 'Note', 'Red note on Down sheet, 05:50: MATS (unclear) to be applied for by CNK/DDK at 05:50.', 6, 'yes'),
  ('2026-12-21', 'Note', 'Hindi note at the top of Up pages: do not use mobile phone during duty.', 3, ''),
 ]
 with open(root/'data/szm_work_items_2026-12-21.csv', 'w', newline='', encoding='utf8') as f:
