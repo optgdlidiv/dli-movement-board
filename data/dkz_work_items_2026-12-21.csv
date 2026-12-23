@@ -5,4 +5,9 @@ date,from,to,item,detail,register_page,verify
 2026-12-21,,,Relay room,"Relay room opened at 10:20 for MSDAC description (DKZ 63, CNL 17), closed at 12:15 (page 3).",3,yes
 2026-12-22,,,Night inspection,Night inspection by SS DKZ noted around 02:00 (page 9).,9,yes
 2026-12-21,,,Shunting,"Red rows are shunting movements between DEE and DKZ via point 38, mostly with ECR rakes. They appear as engine or ECR rows with a line 1 and no real train number.",1,
+2026-12-22,,,Shift handover,"Jay Mangal SM DKZ relieved at 08:15 by K N Pandey. At 16:15 relieved again (note says taken over at 15:45 by a Sm DKZ, name unclear). At 00:15 on 23 Dec K N Pandey took charge (name of the SM relieved unclear). Names read from handwriting, unconfirmed.",2,yes
+2026-12-22,,,Track disconnection,"Disconnection of track no. 06 AT/BT/CT for MTS from 08:50, reconnected at 09:20 (page 2).",2,
+2026-12-23,,,Point disconnection,"Disconnection of point no. 150 A/B for MTS from 01:28, reconnected at 01:55 (page 5).",5,
+2026-12-22,,,Long halts,"ECR 12691 Up line 3 08:38 to 10:30, ECR 74109 Up line 3 10:30 to 12:15, ECR 15308 Down line 5 13:33 to 14:01, ECR 15565 Down line 5 15:16 to 16:02.",3,
+2026-12-22,,,Data note,"Page 1 of the 22-12-2026 scan is serial 10 (already loaded from the 21 Dec scan), so only pages 2 to 5 (serial 11 to 14) were added. Up rows have a gap 16:42 to 18:12 on 22 Dec; check the register for missing entries.",4,yes
 2026-12-21,,,Data gap,"No Down rows between 07:10 and 08:16, and no Up rows between 16:56 and 17:58 in the pages supplied.",3,yes
