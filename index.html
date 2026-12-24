@@ -262,10 +262,10 @@ textarea{width:100%;min-height:240px;font-size:14px;font-family:ui-monospace,Con
 </section>
 
 <section class="view" id="v-dsj">
-<h2>DSJ register, 21 and 22 Dec 2026</h2>
-<p class="lead">Hand-written DSJ (Delhi Safdarjung) double line train register (two 5-page scans, 21 Dec and 22 Dec, Up and Down sheets), read into <code>data/dsj_register_2026-12-21.csv</code> and drawn on the 8 DSJ lines. Each bar runs from the time the train reached DSJ to the time it was sent on. Blue = Up sheet (from LPNR towards BRSQ), amber = Down sheet (from BRSQ towards LPNR), violet = ECR (empty coaching rake). Dashed outline = reading is uncertain, please verify. The number in column 7 is read as the DSJ line. Up trains should use lines 1, 2, 4, 5, 6 and Down trains 1, 3, 4, 5, 6 (connection tables); two Up rows show line 3 and are flagged. The scan ends at 23:55, so the last hour of the day is missing.</p>
+<h2>DSJ register, 21 to 23 Dec 2026</h2>
+<p class="lead">Hand-written DSJ (Delhi Safdarjung) double line train register (scans for 21, 22 and 23 Dec, Up and Down sheets), read into <code>data/dsj_register_2026-12-21.csv</code> and drawn on the 8 DSJ lines. Each bar runs from the time the train reached DSJ to the time it was sent on. Blue = Up sheet (from LPNR towards BRSQ), amber = Down sheet (from BRSQ towards LPNR), violet = ECR (empty coaching rake). Dashed outline = reading is uncertain, please verify. The number in column 7 is read as the DSJ line. Up trains should use lines 1, 2, 4, 5, 6 and Down trains 1, 3, 4, 5, 6 (connection tables); two Up rows show line 3 and are flagged. The scan ends at 23:55, so the last hour of the day is missing.</p>
 <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-bottom:10px">
-<label class="m">Day <select id="jday"><option value="2026-12-22">22 Dec (whole day, 5 pages)</option><option value="2026-12-23">23 Dec (00:00 to 00:11)</option><option value="2026-12-21">21 Dec (whole day)</option><option value="2026-12-20">20 Dec (evening, same pages)</option></select></label>
+<label class="m">Day <select id="jday"><option value="2026-12-23">23 Dec (whole day, 4 pages)</option><option value="2026-12-22">22 Dec (whole day, 5 pages)</option><option value="2026-12-21">21 Dec (whole day)</option><option value="2026-12-20">20 Dec (evening, same pages)</option></select></label>
 <label class="m"><input type="checkbox" id="jup" checked> Up</label><label class="m"><input type="checkbox" id="jdn" checked> Down</label>
 <label class="m"><input type="checkbox" id="jecr"> Only ECR</label><label class="m"><input type="checkbox" id="jvo"> Only uncertain rows</label><span id="jmsg" class="m"></span></div>
 <div class="panel scroll" id="jplot"></div>
