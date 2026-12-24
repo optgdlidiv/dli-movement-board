@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Turn the hand-transcribed TKJ (Tilak Bridge) double line train register rows (tools/tkj_register_rows.txt)
-into data/tkj_register_2026-12-22.csv and data/tkj_work_items_2026-12-22.csv. Edit the rows file, then rerun.
+into data/tkj_register_2026-12-22.csv and data/tkj_work_items_2026-12-22.csv (22 Dec 00:10 to 24 Dec 00:41, from two scans). Edit the rows file, then rerun.
 Row format: sheet(U/D)|date|page|train|description|section_line|arrive|depart|entered_section|received_from|sent_to|remark|verify(v)
 Times are HHMM.
 Up sheet: NDLS -> TKJ -> DSBP or NZM. Down sheet: DSBP or NZM -> TKJ -> NDLS, DSBP or NZM (some Down trains go from NZM to DSBP, or the reverse).
@@ -49,7 +49,12 @@ work = [
  ('2026-12-22', 'ECR 64470', 'ECR 64470 arrived Up from NDLS at 10:20 on ML, was regulated at TKJ till evening, and left Down for NDLS at 17:02 (page 6). Remark beside it mentions ECR 14737.', 4, 'yes'),
  ('2026-12-22', 'ECRs formed at TKJ', 'ECR 14727 rake and ECR 14737 rake came Up to TKJ (terminating, ECR to TKD). ECR 15207 came Up and waited on the 5th line (ready 17:25), 15207 TKJ-SSA went out at 17:35. 14728 TKJ-SGNR originated at TKJ 17:55, 64568 TKJ-ASE originated at 18:15 and ECR 12430 left from the 6th line at 22:02.', 6, 'yes'),
  ('2026-12-22', 'Shift handover', 'Charge handed over by Roshan Singh SM at about 22:30 to 23:10 (Up page 7 note, Down page 7 note). Names read from handwriting, unconfirmed.', 7, 'yes'),
- ('2026-12-23', 'End of register', 'Pages end at about 00:53 on 23 Dec. Last two Down rows (SLSP-PMRG, PUX-CCIJ) have no times yet.', 8, ''),
+ ('2026-12-23', 'Second scan (DocScanner 24 Dec, 11 pages)', 'Continues the register from 22 Dec 23:38 to 24 Dec 00:41. The overlap to 00:53 was already loaded and is not repeated. SLSP-PMRG and PUX-CCIJ now have their times. Register pages 9 to 19 in this file are the 11 pages of this second scan.', 9, ''),
+ ('2026-12-23', 'Missing pages in second scan', 'Down sheet jumps from 18:23 to 20:22 and the Up sheet from 18:05 to 20:39, so one pair of pages (about 18:05 to 20:40) is not in the scan. Up sheet also has quiet gaps with no entries at 04:31 to 06:04, 08:35 to 09:32 and 14:37 to 15:07, probably no trains but worth a check against the book.', 9, 'yes'),
+ ('2026-12-23', 'Shift handovers', 'Handover at 08:00 (Sanjay Kumar SM/TKJ relieved Roshan Singh SM/TKJ), at about 16:00 to 16:17 and at about 23:15 to 23:45 (Roshan Singh SM takes charge again). Names read from handwriting, unconfirmed.', 12, 'yes'),
+ ('2026-12-23', 'Fog', 'Foggy weather noted at 23:15 on 23 Dec, visibility 60 metres, MATS started 23:20. Trains after that show longer hold times (for example 12452 held 17 minutes, 12556 13 minutes). Page 19.', 19, 'yes'),
+ ('2026-12-23', 'ECRs at TKJ on 23 Dec', 'ECR 14737 and ECR 14727 came Up about 10:00 to 10:25 and terminated (for TKD), ECR 64470 came Up 10:45 and was regulated at TKJ till 16:48, when it left Down for NDLS. ECR 64567 terminated 11:18, ECR 22446 held at TKJ for scheduled maintenance and watering from 12:25. ECR 54424 went Up 13:45 (sent 16:05) and came back Down 17:50. ECR 12307 terminated at TKJ 17:03, ECR 14728 and ECR 64568 terminated 17:53 and 18:10. ECR 22962, 12430 and 15207 train formed at TKJ evening. ECR Tejas left TKJ 6th line at 00:40 on 24 Dec. Several ECR numbers are unclear.', 13, 'yes'),
+ ('2026-12-24', 'End of register', 'Pages end at about 00:41 on 24 Dec. KNL-BPRD and BL-FN (Down) have only an entry time written.', 19, ''),
 ]
 with open(root/'data/tkj_work_items_2026-12-22.csv', 'w', newline='', encoding='utf8') as f:
     w = csv.writer(f); w.writerow(['date', 'from', 'to', 'item', 'detail', 'register_page', 'verify'])
