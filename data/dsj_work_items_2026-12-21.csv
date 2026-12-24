@@ -32,3 +32,14 @@ date,from,to,item,detail,register_page,verify
 2026-12-22,21:45,22:00,Relay room opened,"Relay room opened by ESM Sh Shivshankar due to fire alarm buzzing at 21:45. Closed again around 22:00 (unclear).",4,yes
 2026-12-22,23:00,,Shift handover,"Prashant Singh off duty at 23:00. Abhishek Sethi on duty at 23:00.",5,
 2026-12-22,23:00,23:30,Disconnection Track 119 AT,"Disconnection of Track 119-AT permitted 23:00, reconnection received 23:30 (bottom of the Down sheet, cut off).",5,
+2026-12-23,00:10,00:40,"Disconnection SH-77, SH-78","Disconnection of SH-77 and SH-78 permitted 00:10, reconnection received 00:40.",1,
+2026-12-23,00:20,02:40,Patrolling Down DAL,"Patrolling started by patrolmen Tarun and Diwan from km 8/0 to 6/0 at 00:20, returned to DSJ at 02:40.",1,yes
+2026-12-23,08:00,,Shift handover,"Abhishek Sethi (SM) off duty at 08:00, Naveen Chand Pandey (SM/DSJ) took over at 08:00.",2,
+2026-12-23,12:15,,VIP move,"VIP move noted on page 2 header at 12:15.",2,yes
+2026-12-23,10:50,11:20,Disconnection Track A43T,"Disconnection of Track A43T for perimeter check 10:50 to 11:20 (Down sheet, page 2).",2,
+2026-12-23,14:35,16:05,"Power and traffic block DSJ yard lines 4, 5, 6","Block on DSJ yard lines 4, 5 and 6 for IRCON work 14:35 to 16:05. Written as cancelled at 16:15 (Down sheet, page 3).",3,
+2026-12-23,15:10,15:40,Disconnection Track 06T,"Disconnection of Track 06T for perimeter check 15:10 to 15:40.",3,
+2026-12-23,16:00,,Shift handover,"Naveen Chand Pandey relieved at 16:00 by Prashant Singh (SM/DSJ).",3,
+2026-12-23,16:30,17:15,Disconnection Point 112,"Disconnection of Point No. 112 allowed 16:30, reconnection received 17:15.",3,
+2026-12-23,17:30,18:00,Disconnection Track 114T,"Disconnection of Track 114T allowed 17:30, reconnection received 18:00.",3,
+2026-12-23,23:00,,Shift handover,"Prashant Singh off duty at 23:00. Abhishek Sethi on duty at 23:00.",4,
