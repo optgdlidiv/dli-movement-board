@@ -1,0 +1,123 @@
+date,sheet,sn,page,train,type,description,line,platform,arrive,depart,depart_date,entered_section,terminates,originates,sent_to,remark,verify,verify_reason
+2026-12-23,Up,31,4,ECR 41960,ECR,"ECR for DSJ, power E/E 357039",,,,,,16:43,,,,line not readable,yes,reading unclear; line not readable or not in layout
+2026-12-23,Up,1,1,54809,Train,Passenger (unclear),1,PF-1,05:17,05:20,2026-12-23,05:12,,,PTNR/DBSI,,yes,reading unclear
+2026-12-23,Down,1,1,20474,Train,name not readable,8,PF-4/PF-5,05:31,,,05:23,yes,,,,yes,reading unclear
+2026-12-23,Up,2,1,15014,Train,Ranikhet,1,PF-1,05:35,05:38,2026-12-23,05:29,,,PTNR/DBSI,arrival and sent-on times hard to read,yes,reading unclear
+2026-12-23,Down,2,1,22481,Train,Jodhpur (unclear),7,PF-4/PF-5,05:40,,,05:32,yes,,,,,
+2026-12-23,Up,3,1,ENGINE,Engine,Engine to DEE (number not readable),,,05:44,,,05:34,yes,,,line not readable,yes,reading unclear; line not readable or not in layout
+2026-12-23,Down,3,1,22464,Train,name not readable,3,,06:08,,,06:01,yes,,,line hard to read,yes,reading unclear
+2026-12-23,Down,4,1,UNREAD-D1,Train,"Bikaner (unclear), number not readable",4,PF-2/PF-3,06:22,,,06:17,yes,,,,yes,reading unclear
+2026-12-23,Up,4,1,12015,Train,Shatabdi,3,,06:26,06:26,2026-12-23,06:24,,,PTNR/DBSI,line hard to read (2 or 3),yes,reading unclear
+2026-12-23,Down,5,1,ECR 22481,ECR,ECR 22481 for DKZ,7,PF-4/PF-5,,06:33,2026-12-23,,,yes,DLI,,,
+2026-12-23,Up,6,1,14714,Train,DEE-BKN,5,PF-2/PF-3,,06:50,2026-12-23,,,yes,PTNR/DBSI,,,
+2026-12-23,Up,5,1,54085,Train,DLI (unclear),1,PF-1,06:52,06:59,2026-12-23,06:47,,,PTNR/DBSI,,,
+2026-12-23,Down,6,1,22491,Train,Mandor,5,PF-2/PF-3,07:05,07:05,2026-12-23,06:52,,,DLI,,,
+2026-12-23,Up,7,1,ECR 12481,ECR,ECR 12481 DEE,3,,07:17,,,06:51,yes,,,,,
+2026-12-23,Up,8,1,22421,Train,DEE-JU,4,PF-2/PF-3,,07:20,2026-12-23,,,yes,PTNR/DBSI,,,
+2026-12-23,Down,7,1,12957,Train,Rajdhani,4,PF-2/PF-3,07:44,07:44,2026-12-23,07:40,,,DLI,,,
+2026-12-23,Up,9,1,TOWER WAGON,Tower wagon,Tower wagon,2,,07:54,07:54,2026-12-23,07:48,,,PTNR/DBSI,train number not written,yes,reading unclear
+2026-12-23,Down,8,1,74004,Train,RE-DLI,4,PF-2/PF-3,08:32,08:33,2026-12-23,08:22,,,DLI,,,
+2026-12-23,Up,10,1,E/E DEE,Engine,"Empty engine DEE, for 14088",1,PF-1,08:37,,,08:31,yes,,,,,
+2026-12-23,Up,11,1,22472,Train,DEE-BKN,8,PF-4/PF-5,,08:40,2026-12-23,,,yes,PTNR/DBSI,,,
+2026-12-23,Up,12,1,ECR 12415,ECR,ECR 12415 DEE,6,,08:53,,,08:44,yes,,,,,
+2026-12-23,Down,9,1,74032,Train,DMU (unclear)-DEE,3,,08:53,,,08:42,yes,,,,,
+2026-12-23,Up,13,1,ECR 20805,ECR,ECR 20805 DEE (number hard to read),,,09:10,,,08:55,yes,,,line hard to read,yes,reading unclear; line not readable or not in layout
+2026-12-23,Up,14,2,19604,Train,Udaipur (unclear),1,PF-1,09:19,09:19,2026-12-23,09:11,,,PTNR/DBSI,,yes,reading unclear
+2026-12-23,Up,16,2,ECR DMU,ECR,ECR DMU for DEC,7,PF-4/PF-5,,09:24,2026-12-23,,,yes,PTNR/DBSI,for PTNR; train number not written,yes,reading unclear
+2026-12-23,Down,10,2,54414,Train,,4,PF-2/PF-3,09:33,09:35,2026-12-23,09:22,,,DLI,,,
+2026-12-23,Up,15,2,14087,Train,name not readable,1,PF-1,09:38,09:38,2026-12-23,09:33,,,PTNR/DBSI,,yes,reading unclear
+2026-12-23,Down,11,2,12456,Train,BKN-DEE,7,PF-4/PF-5,09:41,,,09:37,yes,,,entered time hard to read,yes,reading unclear
+2026-12-23,Up,17,2,ECR 04088,ECR,ECR 04088 for DSJ,2,,,09:45,2026-12-23,,,yes,PTNR/DBSI,number hard to read,yes,reading unclear
+2026-12-23,Down,12,2,ECR 12456,ECR,ECR 12456 for DKZ,6,,,10:04,2026-12-23,,,yes,DLI,number hard to read,yes,reading unclear
+2026-12-23,Down,13,2,12915,Train,Ashram,4,PF-2/PF-3,10:07,10:07,2026-12-23,10:01,,,DLI,,,
+2026-12-23,Down,14,2,ECR (unclear),ECR,"ECR DSJ to DEE, number not written",7,PF-4/PF-5,10:18,,,10:03,yes,,,,yes,reading unclear
+2026-12-23,Up,18,2,L/ENG 30206+30608,Engine,Light engines,6,,,10:22,2026-12-23,,,yes,PTNR/DBSI,numbers hard to read,yes,reading unclear
+2026-12-23,Up,19,2,ECR 12436,ECR,ECR 12436 DEE,,,10:32,,,10:20,yes,,,"washing line (WL), not in layout",yes,reading unclear; line not readable or not in layout
+2026-12-23,Down,15,2,ECR (unclear) DKZ,ECR,"ECR for DKZ, number not readable",7,PF-4/PF-5,,10:36,2026-12-23,,,yes,DLI,,yes,reading unclear
+2026-12-23,Down,16,2,14088,Train,name not readable,4,PF-2/PF-3,11:02,11:02,2026-12-23,10:58,,,DLI,,,
+2026-12-23,Up,20,2,ECR (unclear),ECR,ECR DEE (number not readable),,,11:05,,,10:50,yes,,,"washing line (WL), not in layout",yes,reading unclear; line not readable or not in layout
+2026-12-23,Down,17,2,12985,Train,Double Decker,5,PF-2/PF-3,11:12,,,11:04,yes,,,stabled on line 5 at 12:45,,
+2026-12-23,Down,18,2,ECR 12415,ECR,ECR 12415 for DKZ,6,,,11:36,2026-12-23,,,yes,DLI,,,
+2026-12-23,Up,21,2,54421,Train,DLI-RE Pass,1,PF-1,11:46,11:47,2026-12-23,11:41,,,PTNR/DBSI,first train after PT no. 116 reconnection,,
+2026-12-23,Down,19,2,12216,Train,Garib Rath,7,PF-4/PF-5,11:57,,,11:48,yes,,,,,
+2026-12-23,Down,20,2,15308,Train,name not readable,4,PF-2/PF-3,12:17,12:19,2026-12-23,12:07,,,DLI,,,
+2026-12-23,Down,21,2,12065,Train,ALL-DEE (unclear),4,PF-2/PF-3,12:28,,,12:15,yes,,,number hard to read,yes,reading unclear
+2026-12-23,Down,22,2,19403,Train,Bhuj-DLI (unclear),6,,12:35,12:35,2026-12-23,12:26,,,DLI,,yes,reading unclear
+2026-12-23,Up,22,2,ECR 12559,ECR,ECR 12559 for PTNR,1,PF-1,12:46,13:07,2026-12-23,12:41,,,PTNR/DBSI,sent on 21 min after arrival,,
+2026-12-23,Down,23,2,14036,Train,PK-DEE,8,PF-4/PF-5,13:02,,,12:55,yes,,,,,
+2026-12-23,Down,25,2,20983,Train,Bhuj-DLI,4,PF-2/PF-3,13:19,,,13:11,yes,,,,,
+2026-12-23,Up,23,2,ECR 14415,ECR,ECR 14415 DEE,,,13:24,,,12:47,yes,,,"washing line (WL), not in layout",yes,reading unclear; line not readable or not in layout
+2026-12-23,Up,24,2,14662,Train,Shalimar,1,PF-1,13:25,13:27,2026-12-23,13:18,,,PTNR/DBSI,,,
+2026-12-23,Down,24,2,E/E DLI,Engine,Empty engine for DLI,3,,,13:39,2026-12-23,,,yes,DLI,,,
+2026-12-23,Down,26,4,54310,Train,HSR-DLI Pass,4,PF-2/PF-3,14:07,14:09,2026-12-23,14:00,,,DLI,,,
+2026-12-23,Up,25,4,74003,Train,DLI-RE Pass (unclear),1,PF-1,14:14,14:15,2026-12-23,14:09,,,PTNR/DBSI,,,
+2026-12-23,Up,26,4,14321,Train,Bhuj Exp (unclear),1,PF-1,14:33,14:35,2026-12-23,14:28,,,PTNR/DBSI,,yes,reading unclear
+2026-12-23,Down,27,4,14312,Train,BE Exp,4,PF-2/PF-3,14:51,14:53,2026-12-23,14:42,,,DLI,,,
+2026-12-23,Up,28,4,20984,Train,DEE-Bhuj SF Exp,7,PF-4/PF-5,,15:00,2026-12-23,,,yes,PTNR/DBSI,,,
+2026-12-23,Up,27,4,12916,Train,Ashram,1,PF-1,15:13,15:13,2026-12-23,15:09,,,PTNR/DBSI,,,
+2026-12-23,Up,29,4,ECR 12621,ECR,ECR 12621 from DKZ,,,15:44,,,15:30,yes,,,line not readable,yes,reading unclear; line not readable or not in layout
+2026-12-23,Down,28,4,ECR 14036,ECR,ECR 14036 DKZ for shunt,8,PF-4/PF-5,,16:04,2026-12-23,,,yes,DLI,,,
+2026-12-23,Up,32,4,12066,Train,DEE Jan Shatabdi,1,PF-1,,16:15,2026-12-23,,,yes,PTNR/DBSI,sent-on read as 16:15,,
+2026-12-23,Down,29,4,14029,Train,SHNR Exp DLI,4,PF-2/PF-3,16:23,16:25,2026-12-23,16:14,,,DLI,,,
+2026-12-23,Up,30,4,15715,Train,name not readable,1,PF-1,16:28,16:29,2026-12-23,15:54,,,PTNR/DBSI,reached the track 15:54 but could not be received until 12066 was placed from line 2 to line 1,,
+2026-12-23,Down,30,5,14661,Train,Shalimar Exp,4,PF-2/PF-3,16:38,16:40,2026-12-23,16:29,,,DLI,,,
+2026-12-23,Up,34,5,ECR 14036,ECR,ECR 14036 DEE-DKZ after shunt,,,16:40,,,16:31,yes,,,line not readable,yes,reading unclear; line not readable or not in layout
+2026-12-23,Up,33,5,12323,Train,HWH-BME Exp SF,2,,16:43,16:43,2026-12-23,16:39,,,PTNR/DBSI,,,
+2026-12-23,Up,35,5,19404,Train,Bhuj Exp (unclear),2,,16:55,16:55,2026-12-23,16:52,,,PTNR/DBSI,,yes,reading unclear
+2026-12-23,Up,36,5,E/E 20806,Engine,Empty engine DEE (20806),7,PF-4/PF-5,17:15,,,17:04,yes,,,,,
+2026-12-23,Down,31,5,22477,Train,LMH-DEE Exp (unclear),8,PF-4/PF-5,17:24,,,17:14,yes,,,,yes,reading unclear
+2026-12-23,Up,37,5,12986,Train,Double Decker DEE-JP,5,PF-2/PF-3,,17:25,2026-12-23,,,yes,PTNR/DBSI,,,
+2026-12-23,Down,32,5,ECR 74032,ECR,ECR DMU 74032,5,PF-2/PF-3,17:43,,,17:34,yes,,,,,
+2026-12-23,Up,38,5,54417,Train,DLI-RE Pass,1,PF-1,17:48,17:49,2026-12-23,17:41,,,PTNR/DBSI,,,
+2026-12-23,Up,39,5,E/E 12416,Engine,Empty engine 30206,5,PF-2/PF-3,18:00,,,17:54,yes,,,,,
+2026-12-23,Up,40,5,15307,Train,name not readable,1,PF-1,18:15,18:17,2026-12-23,18:09,,,PTNR/DBSI,,,
+2026-12-23,Down,33,5,ECR (unclear),ECR,"ECR NZM-NDLS for DEE, number not written",7,PF-4/PF-5,18:18,,,17:43,yes,,,,yes,reading unclear
+2026-12-23,Up,41,5,E/E 20473,Engine,Empty engine (3/220),2,,18:33,,,18:30,yes,,,,,
+2026-12-23,Down,34,5,ECR 20806,ECR,ECR 20806 NDLS,7,PF-4/PF-5,,18:42,2026-12-23,,,yes,DLI,,,
+2026-12-23,Up,42,5,74037,Train,DMU DEE FN,8,PF-4/PF-5,,18:48,2026-12-23,,,yes,PTNR/DBSI,line hard to read,yes,reading unclear
+2026-12-23,Down,35,6,E/E 41960,Engine,Empty engine for 41960,7,PF-4/PF-5,19:28,,,19:18,yes,,,,,
+2026-12-23,Up,43,6,20473,Train,Chetak Exp,8,PF-4/PF-5,,19:40,2026-12-23,,,yes,PTNR/DBSI,,,
+2026-12-23,Down,37,6,ECR 12455,ECR,ECR 12455 DKZ for shunt,4,PF-2/PF-3,,19:49,2026-12-23,,,yes,DLI,line written WL/04,yes,reading unclear
+2026-12-23,Down,36,6,20937,Train,PBR-DEE Exp,4,PF-2/PF-3,19:52,,,19:38,yes,,,waited outside for 20473 to leave,,
+2026-12-23,Down,38,6,ECR 12622,ECR,ECR 12622 NDLS,5,PF-2/PF-3,,20:07,2026-12-23,,,yes,DLI,line written WL/05,yes,reading unclear
+2026-12-23,Up,44,6,12958,Train,NDLS-ADI Rajdhani,1,PF-1,20:13,20:13,2026-12-23,20:10,,,PTNR/DBSI,,,
+2026-12-23,Up,45,6,ECR 12455,ECR,ECR 12455 DKZ-DEE after shunt,7,PF-4/PF-5,20:37,,,20:27,yes,,,,,
+2026-12-23,Down,39,6,14713,Train,Sikar-DEE Exp,7,PF-4/PF-5,20:38,,,20:29,yes,,,,,
+2026-12-23,Down,41,6,ECR 12416,ECR,ECR 12416 NDLS,7,PF-4/PF-5,,20:44,2026-12-23,,,yes,DLI,line written WL/07,yes,reading unclear
+2026-12-23,Down,40,6,E/E CPL 22401,Engine,Engine 39141+30344,7,PF-4/PF-5,21:05,,,20:34,yes,,,,,
+2026-12-23,Down,42,6,74002,Train,RE-DLI Pass,,,21:12,21:13,2026-12-23,20:59,,,DLI,line not readable,yes,reading unclear; line not readable or not in layout
+2026-12-23,Down,43,6,15013,Train,Ranikhet,4,PF-2/PF-3,21:26,21:28,2026-12-23,21:18,,,DLI,,,
+2026-12-23,Up,47,6,12463,Train,RJ Sampark Kranti,5,PF-2/PF-3,,21:29,2026-12-23,,,yes,PTNR/DBSI,,,
+2026-12-23,Up,46,6,22492,Train,Mandor Exp,2,,21:43,21:43,2026-12-23,21:40,,,PTNR/DBSI,,,
+2026-12-23,Up,48,7,74004,Train,Pass (unclear),1,PF-1,22:12,22:14,2026-12-23,22:10,,,PTNR/DBSI,scrawled page,yes,reading unclear
+2026-12-23,Down,44,7,12413,Train,name not readable,4,PF-2/PF-3,22:13,22:13,2026-12-23,22:07,,,DLI,scrawled page,yes,reading unclear
+2026-12-23,Down,45,7,E/E 14035,Engine,Empty engine DEE,,,22:20,,,,yes,,,scrawled page,yes,reading unclear; line not readable or not in layout
+2026-12-23,Up,49,7,UNREAD-U1,Train,"Originated, train number not readable",,,,22:32,2026-12-23,,,yes,PTNR/DBSI,,yes,reading unclear; line not readable or not in layout
+2026-12-23,Up,51,7,UNREAD-U2,Train,"Originated, number hard to read",,,,22:45,2026-12-23,,,yes,PTNR/DBSI,,yes,reading unclear; line not readable or not in layout
+2026-12-23,Down,46,7,22416,Train,name not readable,4,PF-2/PF-3,22:45,22:45,2026-12-23,22:34,,,DLI,scrawled page,yes,reading unclear
+2026-12-23,Up,50,7,E/E 14035,Engine,Empty engine DEE,,,22:50,,,22:40,yes,,,scrawled page,yes,reading unclear; line not readable or not in layout
+2026-12-23,Up,53,7,22412,Train,Jodhpur (unclear),1,PF-1,,23:00,2026-12-23,,,yes,PTNR/DBSI,scrawled page,yes,reading unclear
+2026-12-23,Down,47,7,22422,Train,Jodhpur (unclear),6,,23:04,,,22:56,yes,,,scrawled page,yes,reading unclear
+2026-12-23,Up,52,7,19032,Train,name not readable,2,,23:11,23:11,2026-12-23,23:08,,,PTNR/DBSI,scrawled page,yes,reading unclear
+2026-12-23,Down,48,7,54086,Train,Pass,4,PF-2/PF-3,23:17,23:19,2026-12-23,23:08,,,DLI,scrawled page,yes,reading unclear
+2026-12-23,Up,54,7,14035,Train,Jodhpur (unclear),,,,23:20,2026-12-23,,,yes,PTNR/DBSI,scrawled page,yes,reading unclear; line not readable or not in layout
+2026-12-23,Up,55,7,12457,Train,name not readable,5,PF-2/PF-3,,23:35,2026-12-23,,,yes,PTNR/DBSI,scrawled page,yes,reading unclear
+2026-12-23,Down,50,7,ECR (unclear),ECR,"ECR DEE, number not readable",7,PF-4/PF-5,,23:45,2026-12-23,,,yes,DLI,scrawled page,yes,reading unclear
+2026-12-23,Down,49,7,TOWER WAGON,Tower wagon,Tower wagon DEE,7,PF-4/PF-5,23:46,,,23:31,yes,,,scrawled page,yes,reading unclear
+2026-12-24,Up,56,8,54413,Train,name not readable,1,PF-1,03:27,,,03:21,yes,,,sent-on time not readable,yes,reading unclear
+2026-12-24,Up,57,8,UNREAD-U3,Train,train number not readable,3,,05:06,05:07,2026-12-24,04:50,,,PTNR/DBSI,scrawled page,yes,reading unclear
+2026-12-24,Down,51,8,19031,Train,Yoga (unclear),4,PF-2/PF-3,05:06,05:06,2026-12-24,05:01,,,DLI,scrawled page,yes,reading unclear
+2026-12-24,Up,58,8,UNREAD-U4,Train,train number not readable (54xxx),1,PF-1,05:15,05:17,2026-12-24,05:09,,,PTNR/DBSI,scrawled page,yes,reading unclear
+2026-12-24,Down,52,8,22481,Train,Jodhpur (unclear),7,PF-4/PF-5,05:41,,,05:35,yes,,,,yes,reading unclear
+2026-12-24,Down,53,8,20474,Train,name not readable,8,PF-4/PF-5,05:55,,,05:42,yes,,,,yes,reading unclear
+2026-12-24,Up,59,8,UNREAD-U5,Train,train number not readable,1,PF-1,06:00,06:00,2026-12-24,05:51,,,PTNR/DBSI,scrawled page,yes,reading unclear
+2026-12-24,Up,60,8,12015,Train,Shatabdi,1,PF-1,06:28,06:28,2026-12-24,06:23,,,PTNR/DBSI,,,
+2026-12-24,Down,54,8,ECR 22481,ECR,ECR 22481 for DKZ (shunting movement),7,PF-4/PF-5,,06:39,2026-12-24,,,yes,DLI,,,
+2026-12-24,Up,61,8,15014,Train,Ranikhet,1,PF-1,06:45,06:47,2026-12-24,06:39,,,PTNR/DBSI,,,
+2026-12-24,Down,55,8,12458,Train,Jaipur (unclear),4,PF-2/PF-3,06:47,,,06:42,yes,,,,,
+2026-12-24,Up,62,8,E/E 12415,Engine,Empty engine 37504,1,PF-1,07:00,,,06:53,yes,,,,,
+2026-12-24,Down,56,8,22491,Train,Mandore,7,PF-4/PF-5,07:03,07:03,2026-12-24,06:51,,,DLI,,,
+2026-12-24,Up,63,8,ECR 22481,ECR,ECR 22481 DEE,3,,07:15,,,06:55,yes,,,,,
+2026-12-24,Down,57,8,12266,Train,Duronto,5,PF-2/PF-3,07:43,,,07:37,yes,,,,,
+2026-12-24,Up,64,8,22421,Train,Jodhpur,4,PF-2/PF-3,,07:45,2026-12-24,,,yes,PTNR/DBSI,line read as 4 (written 2/4),yes,reading unclear
+2026-12-24,Down,58,8,12957,Train,Rajdhani,4,PF-2/PF-3,07:56,07:57,2026-12-24,07:52,,,DLI,,,
