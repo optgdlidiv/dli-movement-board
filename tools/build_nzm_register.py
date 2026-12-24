@@ -80,6 +80,10 @@ work = [
  ('2026-12-22', 'Disconnection', 'Points T-189 AT and T-199 AT disconnected 22:00 to 22:20; T-36 and T-178 AT 22:20 to 22:40; T-171 AT and T-186 AT 22:40 to 23:00; T-186 BT, T-174 BT 23:00 to 23:20; T-174 AT 23:20 to 23:40.', 19, 'yes'),
  ('2026-12-23', 'Traffic block', 'OHE block TKJ to OKA Dn ML 00:40 to 01:30. T/Block on Up ML 01:10 to 02:40 for rail change.', 19, ''),
 ]
+# extra notes from the 23 to 24 Dec scan (pipe file: date|item|detail|page|verify)
+for l in open(root/'tools/nzm_work_items_24dec.txt', encoding='utf8'):
+    if l.strip():
+        d, item, det, pg, v = l.rstrip('\n').split('|'); work.append((d, item, det, int(pg), 'yes' if v == 'v' else ''))
 with open(root/'data/nzm_work_items_2026-12-21.csv', 'w', newline='', encoding='utf8') as f:
     w = csv.writer(f); w.writerow(['date', 'from', 'to', 'item', 'detail', 'register_page', 'verify'])
     for d, item, det, pg, v in work: w.writerow([d, '', '', item, det, pg, v])

@@ -1,0 +1,21 @@
+2026-12-23|Shift handover|SM taking over charge at 07:00 on 23 Dec (name written in Hindi, not legible).|21|v
+2026-12-23|Shift handover|SM relieved at 15:00 on 23 Dec; SM Sunita Devi took charge at 15:00.|24|
+2026-12-23|Cancelled line clear|Not permitted: MATP-HTGD goods via GZB at 10:16 (ran later, 11:10); KFIG-PMKM goods entry at 01:33 and a CHC block note at 01:40 on 23 Dec are struck out.|20|v
+2026-12-23|Stabled rake|ECR 12963 stabled on III ML at 10:20 (note partly legible); ECR 22182 removed from III ML at 16:45; 12618 rake stabled on III ML around 04:55.|23|v
+2026-12-23|Disconnection|Points T-A46T disconnected 15:30 to 15:45; T-467 15:45 to 16:00; T-A44T 16:00 to 16:15; T-A447 16:15; T-DN BT2 16:15 to 16:30; S-46/C-68 16:45 to 17:00.|25|v
+2026-12-23|Disconnection|Points T-39/99 AT disconnected 16:25 to 16:40; T-633T/AT 16:45 to 17:00.|25|
+2026-12-23|Special movement|VIP movement started at NZM from 16:45 to 16:55 on 23 Dec.|26|
+2026-12-23|Disconnection|S-46/C-68 disconnected 16:45 to 17:00 (restored 17:00); T-635T/AT 18:30 to 18:45 (restored 18:45).|26|
+2026-12-23|Cancelled line clear|Not permitted by CHC/DLI: PPBJ-NPSB goods via Smol at 17:32 (ran at 18:42).|26|
+2026-12-23|Stabled rake|ECR 12963 removed from III ML at 17:55 (12963 Mewar then left NZM 18:25 as a regular train).|26|
+2026-12-23|Disconnection|S-633 disconnected 18:45 to 19:00 (restored 19:00); S-634 19:00 to 19:15 (restored 19:15).|27|
+2026-12-23|Shift handover|SM Sunita Devi relieved at 22:00 on 23 Dec. Name of the next SM not legible (Hindi).|28|v
+2026-12-23|Traffic block|T/B on platform 7 NZM from 22:00 to 03:15 for replacement of coping stone (as written, partly legible).|28|v
+2026-12-23|Stabled rake|ECR 12618 stabled at 22:50 on III ML (note partly legible).|28|v
+2026-12-23|Disconnection|Points T-163 and T/160T disconnected 23:40 to 23:55; T/B-T 00:00 to 00:15 on 24 Dec.|28|v
+2026-12-23|Block|Block starting 23:20 between TKJ and NZM (word before it not legible).|28|v
+2026-12-24|Disconnection|Points T-166 BT disconnected 01:20 to 01:35; T-167 AT/BT 01:35 to 01:50 (24 Dec).|29|
+2026-12-24|Relay room|Relay room opened at 00:48 and closed at 01:02 at NZM station (24 Dec).|29|
+2026-12-24|Traffic block|T/B on platform 7 cancelled at 03:05 on 24 Dec.|29|
+2026-12-24|Cancelled line clear|Not permitted by CHG/DLI: MTY-KNJN goods via SMGL at 04:15 (24 Dec).|29|v
+2026-12-24|Note|The scan ends at about 05:20 on 24 Dec. The last row (12652 NZM-MDU, line 10) has no times yet and was not loaded.|29|
