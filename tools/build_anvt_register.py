@@ -7,7 +7,9 @@ inferred as ANVT (unconfirmed), so the rows use the ANVT line numbers.
 """
 import csv, json, pathlib
 root = pathlib.Path(__file__).resolve().parent.parent
-rows = [l.rstrip('\n').split('|') for l in open(root/'tools/anvt_register_rows.txt', encoding='utf8') if l.strip()]
+import datetime
+SRC = [('tools/anvt_register_rows.txt', '2026-12-20'), ('tools/anvt_register_rows_2026-12-23.txt', '2026-12-23')]
+rows = [(d, l.rstrip('\n').split('|')) for f, d in SRC for l in open(root/f, encoding='utf8') if l.strip()]
 lay = json.load(open(root/'data/layouts/ANVT.json'))
 pf2line = {p: l['id'] for l in lay['lines'] for p in l['platforms']}
 def line_of(pf):
@@ -15,19 +17,20 @@ def line_of(pf):
     return pf2line.get('PF-' + pf, pf if pf.endswith('A') else '')   # 3A, 5A are lines
 mins = lambda t: int(t[:2])*60+int(t[3:]) if t.strip() else None
 out = []
-for kind, sn, train, spf, apf, sch, act, late, rem, ver in rows:
+for day, (kind, sn, train, spf, apf, sch, act, late, rem, ver) in rows:
+    nxt = (datetime.date.fromisoformat(day) + datetime.timedelta(days=1)).isoformat()
     ver = ver.strip() == 'v'
     ecr = train.startswith('ECR')
     status = 'Cancelled' if late == 'cld' else ''
-    dact = '2026-12-20'
+    dact = day
     lm = ''
     if sch and act:
         d = mins(act) - mins(sch)
-        if d < -720: d += 1440; dact = '2026-12-21'
+        if d < -720: d += 1440; dact = nxt
         lm = d
         w = None if late in ('BT', 'RT', '') else int(late)
         if (late == 'BT' and d >= 0) or (late == 'RT' and d != 0) or (w is not None and abs(w - d) > 5): ver = True
-    out.append({'date': '2026-12-20', 'kind': 'Arrival' if kind == 'A' else 'Departure', 'sn': sn, 'train': train,
+    out.append({'date': day, 'kind': 'Arrival' if kind == 'A' else 'Departure', 'sn': sn, 'train': train,
       'type': 'ECR' if ecr else 'Coaching', 'sched_pf': spf, 'pf': apf, 'line': line_of(apf), 'sched': sch, 'actual': act,
       'date_actual': dact if act else '', 'late_min': lm, 'status': status, 'remark': rem.strip(), 'verify': 'yes' if ver else ''})
 with open(root/'data/anvt_register_2026-12-20.csv', 'w', newline='', encoding='utf8') as f:
