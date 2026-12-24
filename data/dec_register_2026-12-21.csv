@@ -191,3 +191,92 @@ date,sheet,sn,page,train,type,description,line,platform,code,arrive,depart,depar
 2026-12-23,Down,96,9,SMPV/RMLM,Train,,3,PF-2/PF-3,,03:57,03:58,2026-12-23,,,,PTNR,NIL,yes,reading unclear
 2026-12-23,Down,97,9,15623,Train,JU KYC,3,PF-2/PF-3,,04:09,04:11,2026-12-23,,,,PTNR,SL,yes,reading unclear
 2026-12-23,Down,98,9,19031,Train,SBIB YNRK,3,PF-2/PF-3,,04:22,04:24,2026-12-23,,,,PTNR,SL,yes,reading unclear
+2026-12-23,Down,99,2,20474,Train,UDZ DEE,3,PF-2/PF-3,,05:11,05:13,2026-12-23,,,,PTNR,SL,,
+2026-12-23,Up,95,1,12414,Train,JP ADI,1,PF-1,,05:20,05:22,2026-12-23,,,,PM,,,
+2026-12-23,Down,100,2,22481,Train,JU DEE,3,PF-2/PF-3,,05:21,05:23,2026-12-23,,,,PTNR,SL,,
+2026-12-23,Up,96,1,54309,Train,DLI RE,1,PF-1,,05:42,05:43,2026-12-23,,,,PM,,,
+2026-12-23,Down,101,2,19701,Train,JP DEE,4,PF-2/PF-3,,05:44,,,,yes,,,Terminate (red note); col 14 not used,yes,reading unclear
+2026-12-23,Down,102,2,22464,Train,Sampark,3,PF-2/PF-3,,05:49,05:51,2026-12-23,,,,PTNR,SL,,
+2026-12-23,Up,97,1,15014,Train,KGM JSM,1,PF-1,,05:54,05:56,2026-12-23,,,,PM,,,
+2026-12-23,Down,103,2,12458,Train,BKN DEE,3,PF-2/PF-3,,06:07,06:09,2026-12-23,,,,PTNR,SL,,
+2026-12-23,Up,98,1,12015,Train,NDLS DEE,1,PF-1,,06:41,06:43,2026-12-23,,,,PM,,,
+2026-12-23,Down,104,2,22491,Train,JU DLI,3,PF-2/PF-3,,06:41,06:43,2026-12-23,,,,PTNR,SL,,
+2026-12-23,Up,99,1,14714,Train,DEE Sikar,1,PF-1,,07:11,07:13,2026-12-23,,,,PM,,,
+2026-12-23,Up,100,1,54085,Train,(not readable),1,PF-1,,07:23,07:29,2026-12-23,,,,PM,sent on read 0729,yes,reading unclear
+2026-12-23,Down,105,2,12957,Train,SBIB NDLS,3,PF-2/PF-3,,07:28,07:30,2026-12-23,,,,PTNR,SL,,
+2026-12-23,Up,101,1,22421,Train,DEE JU,1,PF-1,,07:40,07:42,2026-12-23,,,,PM,,,
+2026-12-23,Down,106,2,20409,Train,DEC BTI,4,PF-2/PF-3,,,07:40,2026-12-23,,,yes,PTNR,originate (no arrival entered),,
+2026-12-23,Up,102,1,JBPL/EBBM,Train,JBPL/EBBM (train number not readable),1,PF-1,,08:04,08:04,2026-12-23,,,,PM,train number not readable; new row,yes,reading unclear
+2026-12-23,Down,107,2,74004,Train,RE DLI,3,PF-2/PF-3,,08:10,08:11,2026-12-23,,,,PTNR,SL,,
+2026-12-23,Down,108,2,74032,Train,FM DEE,3,PF-2/PF-3,,08:27,08:28,2026-12-23,,,,PTNR,SL,,
+2026-12-23,Down,109,2,14727,Train,RE (unclear),3,PF-2/PF-3,,08:57,08:58,2026-12-23,,,,PTNR,SL,,
+2026-12-23,Up,103,1,22472,Train,DEE BKN,1,PF-1,,09:00,09:02,2026-12-23,,,,PM,,,
+2026-12-23,Down,110,2,54414,Train,FM (unclear),3,PF-2/PF-3,,09:11,09:12,2026-12-23,,,,PTNR,SL,,
+2026-12-23,Down,111,2,12250,Train,JBM SSB,3,PF-2/PF-3,,09:17,09:20,2026-12-23,,,,PTNR,SL,,
+2026-12-23,Up,104,1,19604,Train,Sadri (unclear),1,PF-1,,09:38,09:37,2026-12-23,,,,PM,sent on read 0937,yes,reading unclear; departure before arrival
+2026-12-23,Down,112,2,12915,Train,ADI DLI,3,PF-2/PF-3,,09:49,09:51,2026-12-23,,,,PTNR,SL,,
+2026-12-23,Up,105,1,14087,Train,DEE JSM,1,PF-1,,09:56,09:58,2026-12-23,,,,PM,,,
+2026-12-23,Up,106,1,22452,Train,CDG BDTS,1,PF-1,,10:08,10:13,2026-12-23,,,,PM,,,
+2026-12-23,Up,107,1,ECR DMU,ECR,ECR DMU DEE,1,PF-1,,10:20,,,,yes,,,no sent-on time; new,yes,reading unclear
+2026-12-23,Down,113,4,14688,Train,JSM DLI,3,PF-2/PF-3,,10:48,10:50,2026-12-23,,,,PTNR,,,
+2026-12-23,Down,114,4,12985,Train,JP DEE,3,PF-2/PF-3,,10:57,10:58,2026-12-23,,,,PTNR,"col 5 blank, arrival taken from col 3",yes,reading unclear
+2026-12-23,Up,108,3,14030,Train,MNR,1,PF-1,,10:58,10:59,2026-12-23,,,,PM,,,
+2026-12-23,Down,115,4,12246,Train,BPTS DEE,3,PF-2/PF-3,,11:38,11:40,2026-12-23,,,,PTNR,,,
+2026-12-23,Down,116,4,15308,Train,SIKAR TAS,3,PF-2/PF-3,,11:55,11:57,2026-12-23,,,,PTNR,SL,,
+2026-12-23,Up,109,3,SNL/SHY,Train,SNL SHY (MPO),6,,,12:00,,,,yes,,,"no sent-on, number unclear",yes,reading unclear
+2026-12-23,Down,117,4,12065,Train,ALI DEE,3,PF-2/PF-3,,12:00,12:02,2026-12-23,,,,PTNR,"number read 12066, Down pair of Up 12066",yes,reading unclear
+2026-12-23,Down,118,4,19403,Train,BHUJ DLI,3,PF-2/PF-3,,12:10,12:10,2026-12-23,,,,PTNR,,,
+2026-12-23,Up,110,3,54421,Train,Pass (unclear),1,PF-1,,12:15,12:16,2026-12-23,,,,PM,,,
+2026-12-23,Down,119,4,20983,Train,BHUJ DEE,3,PF-2/PF-3,,13:00,13:02,2026-12-23,,,,PTNR,,,
+2026-12-23,Up,111,3,14662,Train,JAT JSM,1,PF-1,,13:47,13:49,2026-12-23,,,,PM,,,
+2026-12-23,Down,120,4,54310,Train,FSM (unclear),3,PF-2/PF-3,,13:47,13:48,2026-12-23,,,,PTNR,SL,,
+2026-12-23,Down,121,4,26481,Train,JU DEE,4,PF-2/PF-3,,14:00,,,,yes,,,terminates (no sent-on),,
+2026-12-23,Up,112,3,SNL/GHH,Train,DH Goods,6,,,,14:10,2026-12-23,,,yes,PM,originate (no arrival entered),yes,reading unclear
+2026-12-23,Down,122,4,14312,Train,BHUJ BR,3,PF-2/PF-3,,14:29,14:31,2026-12-23,,,,PTNR,,,
+2026-12-23,Up,113,3,1CAK/PDLL,Train,UP,1,PF-1,,14:35,14:38,2026-12-23,,,,PM,"sent on read 1830, taken as 1438; number unclear",yes,reading unclear
+2026-12-23,Up,114,3,14003,Train,OH PR,1,PF-1,,14:42,14:43,2026-12-23,,,,PM,train number unclear,yes,reading unclear
+2026-12-23,Down,123,6,MIG/ICMB,Train,DH Goods,3,PF-2/PF-3,,14:45,14:45,2026-12-23,,,,PTNR,NIL; train number unclear,yes,reading unclear
+2026-12-23,Up,115,5,14321,Train,BE BHUJ,1,PF-1,,14:52,14:54,2026-12-23,,,,PM,,,
+2026-12-23,Up,116,5,26482,Train,DEE JU Vande Bharat,1,PF-1,,,15:10,2026-12-23,,,yes,PM,no arrival entered,yes,reading unclear
+2026-12-23,Up,117,5,20984,Train,DEE BHUJ,1,PF-1,,15:21,15:23,2026-12-23,,,,PM,,,
+2026-12-23,Up,118,5,12916,Train,Ashram,1,PF-1,,15:33,15:35,2026-12-23,,,,PM,,,
+2026-12-23,Down,124,6,14029,Train,SGNR DLI,3,PF-2/PF-3,,16:02,16:03,2026-12-23,,,,PTNR,S/L,,
+2026-12-23,Down,125,6,14661,Train,BME JAT,3,PF-2/PF-3,,16:12,16:14,2026-12-23,,,,PTNR,S/L,,
+2026-12-23,Up,119,5,12066,Train,DEE ADI,1,PF-1,,16:34,16:36,2026-12-23,,,,PM,,,
+2026-12-23,Up,120,5,15715,Train,KNE ADI,1,PF-1,,16:46,16:48,2026-12-23,,,,PM,,,
+2026-12-23,Up,121,5,12323,Train,HWH BME,1,PF-1,,16:58,16:58,2026-12-23,,,,PM,,,
+2026-12-23,Down,126,6,22472,Train,LGH DEE,3,PF-2/PF-3,,17:00,17:02,2026-12-23,,,,PTNR,"S/L; read 22472, Down is normally 22471",yes,reading unclear
+2026-12-23,Up,122,5,19404,Train,DLI BHUJ,1,PF-1,,17:10,17:10,2026-12-23,,,,PM,,,
+2026-12-23,Down,127,6,ECR DMU,ECR,ECR DMU DEE,7,PF-4/PF-5,,,17:15,2026-12-23,,,yes,PTNR,no arrival entered; NIL,yes,reading unclear
+2026-12-23,Down,128,6,GHH/PQFS,Train,GHH PQFS,3,PF-2/PF-3,,17:30,17:30,2026-12-23,,,,PTNR,NIL; train number unclear,yes,reading unclear
+2026-12-23,Down,129,6,54411,Train,RE MOT,3,PF-2/PF-3,,17:42,17:43,2026-12-23,,,,PTNR,S/L,,
+2026-12-23,Up,123,5,12986,Train,DEE JP,1,PF-1,,17:44,17:46,2026-12-23,,,,PM,,,
+2026-12-23,Up,124,5,12249,Train,SSB JSM,1,PF-1,,17:54,17:59,2026-12-23,,,,PM,,,
+2026-12-23,Up,125,5,54417,Train,DLI RE,1,PF-1,,18:17,18:18,2026-12-23,,,,PM,,,
+2026-12-23,Up,126,5,15307,Train,Haryana Sirsa,1,PF-1,,18:43,18:45,2026-12-23,,,,PM,,,
+2026-12-23,Up,127,5,14728,Train,TKJ SGNR RNT,1,PF-1,,19:06,19:07,2026-12-23,,,,PM,,,
+2026-12-23,Up,128,5,74037,Train,DEE FM,1,PF-1,,19:15,19:16,2026-12-23,,,,PM,,,
+2026-12-23,Down,130,6,20937,Train,PBR DEE,3,PF-2/PF-3,,19:28,19:30,2026-12-23,,,,PTNR,S/L,,
+2026-12-23,Up,129,5,00290,Train,Poco DST GADT,1,PF-1,,20:00,20:05,2026-12-23,,,,PM,"times read 2040/2045, taken as 2000/2005 from row order",yes,reading unclear
+2026-12-23,Up,130,5,20473,Train,DEE GNZ,1,PF-1,,20:01,20:03,2026-12-23,,,,PM,,,
+2026-12-23,Down,131,6,FN/SSB,Train,DH Goods,5,,,20:08,21:15,2026-12-23,,,,PTNR,sent on 21:15 (long halt); number unclear,yes,reading unclear
+2026-12-23,Down,132,6,14713,Train,Sikar DEE,3,PF-2/PF-3,,20:15,20:21,2026-12-23,,,,PTNR,"circled line digit looks like 8, taken as 3; S/L",yes,reading unclear
+2026-12-23,Up,131,7,12958,Train,NDLS SBIB,1,PF-1,,20:26,20:28,2026-12-23,,,,PM,,,
+2026-12-23,Down,133,8,74002,Train,RE DLI,3,PF-2/PF-3,,20:41,20:42,2026-12-23,,,,PTNR,SL,,
+2026-12-23,Down,134,8,15013,Train,SSM KGM,3,PF-2/PF-3,,21:06,21:08,2026-12-23,,,,PTNR,SL,,
+2026-12-23,Up,132,7,20410,Train,BTI DEE,1,PF-1,,21:33,,,,yes,,,Terminate (red note),,
+2026-12-23,Up,133,7,12463,Train,DEE JU,1,PF-1,,21:47,21:49,2026-12-23,,,,PM,,,
+2026-12-23,Down,135,8,12413,Train,ALL JT,3,PF-2/PF-3,,21:58,22:00,2026-12-23,,,,PTNR,SL,,
+2026-12-23,Up,134,7,22492,Train,DLI JU Mandore,1,PF-1,,21:59,22:01,2026-12-23,,,,PM,,,
+2026-12-23,Down,136,8,12016,Train,DEE MDLS,3,PF-2/PF-3,,22:30,22:32,2026-12-23,,,,PTNR,S/L,,
+2026-12-23,Up,135,7,74001,Train,DLI RE,1,PF-1,,22:37,22:38,2026-12-23,,,,PM,,,
+2026-12-23,Down,137,8,22422,Train,JU DEE,3,PF-2/PF-3,,22:44,22:46,2026-12-23,,,,PTNR,SL,,
+2026-12-23,Down,138,8,54086,Train,STD DLI,3,PF-2/PF-3,,22:54,22:55,2026-12-23,,,,PTNR,,,
+2026-12-23,Up,136,7,22482,Train,DEE JU,1,PF-1,,23:17,23:19,2026-12-23,,,,PM,,,
+2026-12-23,Up,137,7,19032,Train,YNRK SBIB,1,PF-1,,23:29,23:31,2026-12-23,,,,PM,,,
+2026-12-23,Down,139,8,54420,Train,RE DLI,3,PF-2/PF-3,,23:45,23:46,2026-12-23,,,,PTNR,S/L,,
+2026-12-24,Up,138,7,19702,Train,DEE JP,4,PF-2/PF-3,,,00:07,2026-12-24,,,yes,PM,Originate,,
+2026-12-24,Up,139,7,12457,Train,DEE BKN,1,PF-1,,00:17,00:19,2026-12-24,,,,PM,,,
+2026-12-24,Down,140,8,GHH/ZAGR,Train,GHH ZAGR,,,,00:17,00:17,2026-12-24,,,,PTNR,line not written; S/L,yes,reading unclear; line not written
+2026-12-24,Up,140,7,SBBM/JBPL,Train,SBBM JBPL 49828,2,,,00:58,01:00,2026-12-24,,,,PM,train number unclear,yes,reading unclear
+2026-12-24,Up,141,7,41636,Train,FUT MNAR,2,,,01:20,01:28,2026-12-24,,,,PM,"sent on read 228, taken as 0128",yes,reading unclear
