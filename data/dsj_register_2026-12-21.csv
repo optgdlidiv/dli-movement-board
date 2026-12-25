@@ -196,7 +196,7 @@ date,sheet,sn,page,train,type,description,line,platform,arrive,depart,depart_dat
 2026-12-23,Down,108,4,42642,Train,MTSS-E/BOX to TKD,3,,18:54,18:57,2026-12-23,18:48,LPNR,,,
 2026-12-23,Up,88,4,34524,Train,JSBR-STPB goods,2,,18:58,19:02,2026-12-23,18:52,BRSQ,,yes,reading unclear
 2026-12-23,Up,89,4,31469,Train,ARIK-PCWD,2,,19:08,19:11,2026-12-23,19:03,BRSQ,second number 31917,,
-2026-12-23,Down,109,4,ECR 22823,ECR,"ECR 22823 for DSJ, stabled at line 4 (1945)",4,PF-2/PF-3,19:10,,,18:50,LPNR,,yes,arrival or departure time missing
+2026-12-23,Down,109,4,ECR 22823,ECR,"ECR 22823 for DSJ, stabled at line 4 (1945), despatched to NDLS 24 Dec 00:55",4,PF-2/PF-3,19:10,00:55,2026-12-24,18:50,LPNR,"Despatch shown on 24 Dec page 1, Down sheet",,
 2026-12-23,Up,90,4,C-E ENG,Engine,Engine C-E to DEE (for 22401?),2,,19:17,19:20,2026-12-23,19:12,BRSQ,loco numbers 39141 and 30344,,
 2026-12-23,Down,110,4,33298,Train,NFLD-E/BOX to TKD,3,,19:32,19:35,2026-12-23,19:16,LPNR,,,
 2026-12-23,Down,111,4,ECR 14037,ECR,"ECR 14037 (DLI area), stabled at line 5 with locos 41645 and 39032",5,PF-2/PF-3,19:45,,,19:35,LPNR,Stabled time 2030 per note,yes,arrival or departure time missing
@@ -207,3 +207,72 @@ date,sheet,sn,page,train,type,description,line,platform,arrive,depart,depart_dat
 2026-12-23,Down,114,4,41531,Train,ASHAN-E/BOX CC rake to TKD,3,,22:30,22:33,2026-12-23,22:23,LPNR,,yes,reading unclear
 2026-12-23,Up,93,4,41636,Train,FUT-NMG-MSGM,2,,23:06,23:10,2026-12-23,23:01,BRSQ,,,
 2026-12-23,Down,115,4,38168,Train,KNL-BPRD,3,,23:55,23:56,2026-12-23,23:46,LPNR,,,
+2026-12-24,Up,94,1,3X-MACHINE,Train,"3x machine for DSJ-BRSQ packing block (Up sheet arrival, left on Down sheet line 1 to TKD at 02:46)",1,PF-1,00:28,02:46,2026-12-24,00:24,BRSQ,"Arrived Up 00:28, worked the block 01:35 to 02:35, back at DSJ 02:40, despatched Down 02:46",,
+2026-12-24,Up,95,1,38587,Train,PSRS-STPB (GC),2,,02:54,02:55,2026-12-24,02:50,BRSQ,second number 38155,,
+2026-12-24,Down,116,1,32234,Engine,"Engine + BRN, power reversal at DSJ (left on Up sheet line 1 to SSB at 03:55)",1,PF-1,03:15,03:55,2026-12-24,03:10,LPNR,"Arrived Down 03:15, despatched Up 03:55",,
+2026-12-24,Up,96,1,41556,Train,HDCB-ICB,2,,03:20,03:21,2026-12-24,03:15,BRSQ,,,
+2026-12-24,Up,97,1,E/ENG-SSZ,Engine,Light engine to SSZ,2,,03:49,03:50,2026-12-24,03:45,BRSQ,number 33884 or 33847 (unclear),yes,reading unclear
+2026-12-24,Down,117,1,22942,Train,MCTM-INDB to TKD,1,PF-1,04:25,04:32,2026-12-24,04:20,LPNR,,,
+2026-12-24,Down,118,1,32159,Train,SNL-IAGR to TKD,3,,05:02,05:03,2026-12-24,04:58,LPNR,,,
+2026-12-24,Down,119,1,44337,Train,ASAN-E/BOX to TKD,3,,05:36,05:37,2026-12-24,05:32,LPNR,second number 44525,,
+2026-12-24,Up,98,1,ECR RJPB-SNP,ECR,ECR RJPB-SNP,2,,05:50,05:51,2026-12-24,05:46,BRSQ,,,
+2026-12-24,Down,120,1,33170,Train,SOG-E/BOX-CR to TKD,3,,06:02,06:03,2026-12-24,05:52,LPNR,,,
+2026-12-24,Up,99,1,20423,Train,"Patalkot Exp, SEY-FZR",1,PF-1,06:11,06:16,2026-12-24,06:07,BRSQ,,,
+2026-12-24,Down,121,1,60120,Train,BXC-E/BOX to TKD,3,,06:48,06:49,2026-12-24,06:43,LPNR,second number 60175,,
+2026-12-24,Up,100,1,20957,Train,INDB-HSR,1,PF-1,06:49,06:57,2026-12-24,06:44,BRSQ,,,
+2026-12-24,Up,101,1,32374,Train,CMLK-PCRG,2,,07:12,07:13,2026-12-24,07:08,BRSQ,,,
+2026-12-24,Down,122,1,27092,Train,ASE-APLP to UZB,3,,07:24,07:25,2026-12-24,07:20,LPNR,,,
+2026-12-24,Up,102,2,33295,Train,PSRS-STPB (GC),2,,07:45,07:46,2026-12-24,07:41,BRSQ,second number 33224,,
+2026-12-24,Down,123,2,49431,Train,DWLP-PMKM to UZB,4,PF-2/PF-3,07:58,08:34,2026-12-24,07:50,LPNR,"Moved over at 07:58, row marked ON HAND, despatched 08:34. Second number 49171",,
+2026-12-24,Up,103,2,PYALA-JAT,Train,PYALA-JAT via DUK (unclear),2,,08:12,08:13,2026-12-24,08:08,BRSQ,,yes,reading unclear
+2026-12-24,Down,124,2,ECR 20155,ECR,ECR 20155 to TKD,3,,08:14,08:15,2026-12-24,08:08,LPNR,,,
+2026-12-24,Down,125,2,43031,Train,SKG-E/BOX-CR to TKD,3,,08:25,08:29,2026-12-24,08:10,LPNR,,,
+2026-12-24,Down,126,2,27153,Train,"BXC-E/BOX-CR to TKD, yard",3,,08:41,08:45,2026-12-24,08:26,LPNR,,,
+2026-12-24,Down,127,2,28076,Train,MSGM-TPNR to GZB,3,,09:14,09:18,2026-12-24,09:08,LPNR,,,
+2026-12-24,Down,128,2,57015,Train,TUN-FCKR to TKD,3,,09:34,09:38,2026-12-24,09:28,LPNR,,,
+2026-12-24,Up,104,2,24621,Train,VSPS-ODL+CDG via DUK,2,,10:00,10:04,2026-12-24,09:51,BRSQ,A-O 10:25,,
+2026-12-24,Down,129,2,49427,Train,BHO+ANDI to GZB,3,,10:22,10:26,2026-12-24,10:17,LPNR,,,
+2026-12-24,Up,105,2,49578,Train,TKD-E/BCN-SPR,2,,10:31,10:35,2026-12-24,10:22,BRSQ,second number 42?1 (unclear),yes,reading unclear
+2026-12-24,Down,130,2,ECR 12429,ECR,"ECR 12429 (Delhi AYCG) stabled line 4, despatched to NDLS 17:03",4,PF-2/PF-3,11:10,17:03,2026-12-24,10:53,LPNR,Despatch shown on page 3 Tower row. Arrival digit reads 11:00 or 11:10,yes,reading unclear
+2026-12-24,Down,131,2,22612,Train,BTI-CUPJ to TKD,3,,11:57,12:01,2026-12-24,11:50,LPNR,second number 24450,,
+2026-12-24,Down,132,2,41689,Train,SNL to TKD,3,,12:04,12:08,2026-12-24,11:58,LPNR,second number 41837,,
+2026-12-24,Up,106,2,42594,Train,JND-MTLS (GHG),2,,13:15,13:19,2026-12-24,13:08,BRSQ,line digit hard to read,yes,reading unclear
+2026-12-24,Down,133,2,20424,Train,FZR-SEY,1,PF-1,13:39,13:49,2026-12-24,13:32,LPNR,second number 30788,,
+2026-12-24,Up,107,2,22705,Train,TPTY-JAT,1,PF-1,13:57,14:05,2026-12-24,13:51,BRSQ,second number 39622,,
+2026-12-24,Down,134,2,00134,Train,SYQK-MML Yatra SPL to TKD,1,PF-1,15:01,15:19,2026-12-24,14:52,LPNR,number 37418,,
+2026-12-24,Up,108,2,33554,Train,PSRS-STPV (GHG),2,,15:13,15:17,2026-12-24,15:06,BRSQ,second number 33705 (unclear),,
+2026-12-24,Down,135,2,12550,Train,MCTM-DURG,1,PF-1,15:27,15:36,2026-12-24,15:15,LPNR,second number 39264,,
+2026-12-24,Down,136,2,ECR 12579,ECR,ECR 12579 (Delhi AYCG) to TKD,3,,15:45,15:49,2026-12-24,15:25,LPNR,"Number reads 12559 or 12579, same ECR as 23 Dec taken as 12579",yes,reading unclear
+2026-12-24,Down,137,3,MTSS-E/BOX,Train,MTSS-E/BOX to TKD,3,,15:52,15:57,2026-12-24,15:43,LPNR,train number not clear,yes,reading unclear
+2026-12-24,Up,109,3,43519,Train,MLPM-GFPA (GH),2,,16:23,16:26,2026-12-24,16:18,BRSQ,,,
+2026-12-24,Up,110,3,32708,Train,AC-BHOLI,2,,16:34,16:37,2026-12-24,16:29,BRSQ,second number 33807,,
+2026-12-24,Down,138,3,31884,Train,OCH-VGLJ B-class box to TKD,3,,17:40,17:50,2026-12-24,17:22,LPNR,,,
+2026-12-24,Down,139,3,42145,Train,BNOCL-AC-CRB (unclear),3,,17:55,18:10,2026-12-24,17:35,LPNR,"despatch time reads 19:10 or 18:10, taken as 18:10",yes,reading unclear
+2026-12-24,Down,140,3,33726,Train,MTSS-E/BOX to TKD,3,,18:02,18:10,2026-12-24,17:48,LPNR,,,
+2026-12-24,Down,141,3,ECR 22581,ECR,"ECR 22581 (DLI area) for DSJ, engine reverse, despatched on Up sheet line 4 at 20:10",4,PF-2/PF-3,18:22,20:10,2026-12-24,18:14,LPNR,"Despatch on page 3 Up sheet (NDLS, 24200)",,
+2026-12-24,Down,142,3,04674,Train,04674 special (unclear),1,PF-1,18:28,18:34,2026-12-24,18:19,LPNR,first despatch 18:40 remark hard to read,yes,reading unclear
+2026-12-24,Down,143,3,20950,Train,20950 SF Exp (unclear),1,PF-1,18:52,19:01,2026-12-24,18:30,LPNR,,yes,reading unclear
+2026-12-24,Up,111,3,43006,Train,KRBA-NPSA via DUK,2,,19:12,19:16,2026-12-24,19:05,BRSQ,"despatch time cut short, read as 19:16",yes,reading unclear
+2026-12-24,Down,144,3,33350,Train,SOG-E/BOX to TKD,3,,19:22,19:26,2026-12-24,19:12,LPNR,,,
+2026-12-24,Up,112,3,22267,Engine,"Engine to DEE, for 12455 (unclear)",2,,19:24,19:29,2026-12-24,19:18,BRSQ,second number 22892,yes,reading unclear
+2026-12-24,Down,145,3,44429,Train,MTSS-E/BOX to TKD,3,,19:37,19:41,2026-12-24,19:30,LPNR,,,
+2026-12-24,Up,113,3,41847,Train,DFLKA-STPB (GH) (unclear),2,,19:50,19:53,2026-12-24,19:43,BRSQ,second number 38865,yes,reading unclear
+2026-12-24,Down,146,3,44188,Train,BAT-TPGY to TKD,3,,19:55,19:58,2026-12-24,19:48,LPNR,,,
+2026-12-24,Down,147,3,27229,Train,SOG-E/BOX to TKD,3,,20:18,20:21,2026-12-24,20:03,LPNR,second number 28444,,
+2026-12-24,Up,114,3,31141,Train,PSRS-STPB (GH),2,,20:28,20:31,2026-12-24,20:23,BRSQ,second number 31140,,
+2026-12-24,Down,148,3,27202,Train,PCWD-KPFP to TKD,3,,20:42,20:52,2026-12-24,20:34,LPNR,,,
+2026-12-24,Up,115,3,31861,Train,KTL-PNP,2,,20:43,20:46,2026-12-24,20:38,BRSQ,second number 31958,,
+2026-12-24,Down,149,4,33185,Train,STD-BSCS to TKD,4,PF-2/PF-3,20:52,21:17,2026-12-24,20:44,LPNR,"Remark about section failure, hard to read",,
+2026-12-24,Up,116,3,42652,Engine,Engine to PTNR,2,,20:55,20:58,2026-12-24,20:50,BRSQ,,,
+2026-12-24,Up,117,4,00441,Train,Special 00441 NZM-KZH (unclear),2,,21:05,21:08,2026-12-24,20:58,BRSQ,remark text hard to read,yes,reading unclear
+2026-12-24,Up,118,4,00441,Train,"Special 00441 second entry, CP-BPSTNR (unclear)",2,,21:21,21:39,2026-12-24,21:16,BRSQ,number 44208. Move of President of India 21:15 to 21:35 noted above this row,yes,reading unclear
+2026-12-24,Down,150,4,31017,Train,ASAN-E/BOX to TKD,3,,21:50,21:58,2026-12-24,21:41,LPNR,,,
+2026-12-24,Up,119,4,57023,Train,ROMK-STPB (SM),2,,21:56,21:59,2026-12-24,21:48,BRSQ,,,
+2026-12-24,Up,120,4,43818,Train,ROTA-E/BCN-SPR,2,,22:07,22:10,2026-12-24,22:00,BRSQ,,,
+2026-12-24,Up,121,4,60192,Train,KTH-PNP,2,,22:27,22:30,2026-12-24,22:22,BRSQ,,,
+2026-12-24,Down,151,4,32374,Train,PCRG-TECD to TKD,3,,23:10,23:13,2026-12-24,23:02,LPNR,,,
+2026-12-24,Up,122,4,49340,Train,PRI-E/BCN-SPR,2,,23:50,23:52,2026-12-24,23:46,BRSQ,,,
+2026-12-25,Down,152,4,49341,Train,BHOLI-BPOB to GZB,4,PF-2/PF-3,00:33,00:57,2026-12-25,00:21,LPNR,second number 37749,,
+2026-12-25,Down,153,4,ECR 22811,ECR,ECR 22811 to NDLS,3,,00:39,00:40,2026-12-25,00:33,LPNR,number 37749,,
+2026-12-25,Down,154,4,32566,Train,BQZ-E/CONCOR-AST to TKD,3,,00:48,00:49,2026-12-25,00:43,LPNR,,,
+2026-12-25,Down,155,4,42550,Engine,Engine C/F to NDLS,3,,01:13,01:14,2026-12-25,00:55,LPNR,second number 39565. Page cuts off below this row,,
