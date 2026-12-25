@@ -49,6 +49,10 @@ work = [
  ('2026-12-21', 'Stabled rake', 'Down sheet page 3: line 3 has ECR/DLI and ECR engine DLI stabled at 11:10.', 3, 'yes'),
  ('2026-12-21', 'ECR movement', 'ECR 15658 came Up (line 1) at 14:43, left at 14:50, stabled on line 4 and was sent Down to DLI at 18:25 (clearer rescan; earlier reading said 13:35 and 17:49).', 4, 'yes'),
  ('2026-12-22', 'Note', 'Red note on Down sheet, 05:50: MATS (unclear) to be applied for by CNK/DDK at 05:50.', 6, 'yes'),
+ ('2026-12-23', 'Shift handover', 'Relieved at 23:15 (23 Dec), Sunil Kumar SM/SZM on duty. Off duty 08:10 on 24 Dec (relief name not legible), next relief 16:0x on 24 Dec, Sunil Kumar again on duty from 23:25 on 24 Dec. Scan of 24 Dec 2026.', 1, 'yes'),
+ ('2026-12-24', 'ECR movement', 'ECR 22430 DLI came Up 01:24 and stabled on line 4 (power 22945). ECR 15658 came Up 14:19, stabled and left Down to DLI 17:50. ECR 22492? DLI left Down 18:23 (possibly the 22430 rake). ECR RCKN left Down to NDLS 19:40 (destination changed from DLI). ECR LDH/HWH came Down line 3 at 23:26 and stayed.', 3, 'yes'),
+ ('2026-12-24', 'Signal note', 'Up signal C-2 calling-on disconnected about 10:25 to 10:50 and reconnected 10:50 (Up page 2, reading unclear).', 2, 'yes'),
+ ('2026-12-24', 'Note', 'MATS clear at 10:40 (Down page 2).', 2, 'yes'),
  ('2026-12-21', 'Note', 'Hindi note at the top of Up pages: do not use mobile phone during duty.', 3, ''),
 ]
 with open(root/'data/szm_work_items_2026-12-21.csv', 'w', newline='', encoding='utf8') as f:
