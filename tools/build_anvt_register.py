@@ -8,7 +8,7 @@ inferred as ANVT (unconfirmed), so the rows use the ANVT line numbers.
 import csv, json, pathlib
 root = pathlib.Path(__file__).resolve().parent.parent
 import datetime
-SRC = [('tools/anvt_register_rows.txt', '2026-12-20'), ('tools/anvt_register_rows_2026-12-23.txt', '2026-12-23')]
+SRC = [('tools/anvt_register_rows.txt', '2026-12-20'), ('tools/anvt_register_rows_2026-12-23.txt', '2026-12-23'), ('tools/anvt_register_rows_2026-12-24.txt', '2026-12-24')]
 rows = [(d, l.rstrip('\n').split('|')) for f, d in SRC for l in open(root/f, encoding='utf8') if l.strip()]
 lay = json.load(open(root/'data/layouts/ANVT.json'))
 pf2line = {p: l['id'] for l in lay['lines'] for p in l['platforms']}
@@ -26,7 +26,9 @@ for day, (kind, sn, train, spf, apf, sch, act, late, rem, ver) in rows:
     lm = ''
     if sch and act:
         d = mins(act) - mins(sch)
-        if d < -720: d += 1440; dact = nxt
+        if d < -720:
+            d += 1440
+            dact = day if rem.startswith('ARR.on') else nxt   # 'ARR.on PD': booked the previous day, arrived on this sheet's day
         lm = d
         w = None if late in ('BT', 'RT', '') else int(late)
         if (late == 'BT' and d >= 0) or (late == 'RT' and d != 0) or (w is not None and abs(w - d) > 5): ver = True

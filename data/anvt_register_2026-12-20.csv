@@ -23,7 +23,7 @@ date,kind,sn,train,type,sched_pf,pf,line,sched,actual,date_actual,late_min,statu
 2026-12-20,Arrival,22,12801,Coaching,6,5,5,03:50,04:00,2026-12-20,10,,,
 2026-12-20,Arrival,23,22437,Coaching,7,7,7,06:25,06:25,2026-12-20,0,,,
 2026-12-20,Arrival,24,12487,Coaching,6,6,6,20:50,21:00,2026-12-20,10,,,
-2026-12-20,Arrival,25,14021,Coaching,7,1,1,23:10,01:05,2026-12-21,115,,ARR.on PD,yes
+2026-12-20,Arrival,25,14021,Coaching,7,1,1,23:10,01:05,2026-12-20,115,,ARR.on PD,yes
 2026-12-20,Arrival,26,ECR,ECR,5A,5A,5A,02:35,,,,,17=34 (04074) LHB; actual time struck out and unreadable,yes
 2026-12-20,Arrival,27,ECR (12802),ECR,5A,5A,5A,,19:40,2026-12-20,,,"12802 rake, line 5A",yes
 2026-12-20,Arrival,28,ECR,ECR,3A,3A,3A,23:00,,,,,DBB; train number not written,yes
@@ -117,3 +117,61 @@ date,kind,sn,train,type,sched_pf,pf,line,sched,actual,date_actual,late_min,statu
 2026-12-23,Departure,30,04046,Coaching,6,6,6,15:40,15:40,2026-12-23,0,,LKO/MB,
 2026-12-23,Departure,31,ECR,ECR,,,,03:45,13:25,2026-12-23,580,,B2A; columns unclear,yes
 2026-12-23,Departure,32,ECR,ECR,,,,08:20,,,,,12801 rake; time column unclear,yes
+2026-12-24,Arrival,1,14011,Coaching,4,2,2,18:50,03:00,2026-12-24,490,,ARR.on PD,
+2026-12-24,Arrival,2,22425,Coaching,1,1,1,23:40,00:35,2026-12-24,55,,ARR.on Tues; booked time and day do not fit a Thursday sheet,yes
+2026-12-24,Arrival,3,12875,Coaching,6,4,4,21:20,02:15,2026-12-24,295,,"ARR.on PD; 21:20 + 5:55 would be 03:15, actual may read 03:15",yes
+2026-12-24,Arrival,4,12505,Coaching,2,2,2,21:50,22:00,2026-12-24,10,,ARR.on PD,
+2026-12-24,Arrival,5,14153,Coaching,1,1,1,04:50,05:05,2026-12-24,15,,,
+2026-12-24,Arrival,6,12367,Coaching,3,3,3,07:35,10:10,2026-12-24,155,,,
+2026-12-24,Arrival,7,13257,Coaching,4,4,4,10:25,15:35,2026-12-24,310,,,
+2026-12-24,Arrival,8,12583,Coaching,6,,,13:00,,,,Cancelled,,
+2026-12-24,Arrival,9,15059,Coaching,7,,,10:40,,,,Cancelled,,
+2026-12-24,Arrival,10,12557,Coaching,2,4,4,07:45,12:05,2026-12-24,260,,late written 8:20 but times differ by 4:20,yes
+2026-12-24,Arrival,11,14015,Coaching,4,7,7,04:45,05:55,2026-12-24,70,,,
+2026-12-24,Arrival,12,22411,Coaching,6,5,5,11:30,22:20,2026-12-24,650,,"ARR.on MON; actual time overwritten, read as 22:20",yes
+2026-12-24,Arrival,13,22459,Coaching,5,9,8,06:45,08:35,2026-12-24,110,,ARR.on PD,
+2026-12-24,Arrival,14,15273,Coaching,4,3,3,09:10,19:50,2026-12-24,640,,,
+2026-12-24,Arrival,15,14005,Coaching,1,5,5,04:15,07:35,2026-12-24,200,,,
+2026-12-24,Arrival,16,22419,Coaching,6,1,1,07:55,10:40,2026-12-24,165,,,
+2026-12-24,Arrival,17,12571,Coaching,7,,,08:25,,,,Cancelled,,
+2026-12-24,Arrival,18,12817,Coaching,2,7,7,13:10,15:00,2026-12-24,110,,,
+2026-12-24,Arrival,19,14090,Coaching,3,6,6,04:35,05:25,2026-12-24,50,,,
+2026-12-24,Arrival,20,12427,Coaching,2,2,2,06:55,07:50,2026-12-24,55,,,
+2026-12-24,Arrival,21,12801,Coaching,6,3,3,03:50,04:50,2026-12-24,60,,,
+2026-12-24,Arrival,22,22437,Coaching,7,7,7,06:25,09:40,2026-12-24,195,,,
+2026-12-24,Arrival,23,12487,Coaching,6,6,6,20:50,21:00,2026-12-24,10,,,
+2026-12-24,Arrival,24,15529,Coaching,7,7,7,18:15,21:20,2026-12-24,185,,,
+2026-12-24,Arrival,25,ECR,ECR,1,1,1,03:20,,,,,rake 22426 in actual column,yes
+2026-12-24,Arrival,26,CP,Coaching,,,,04:30,,,,,remark DEE 6=12; type of entry unclear,yes
+2026-12-24,Arrival,27,ECR,ECR,,,,06:00,,,,,rake 22425; PF not written,yes
+2026-12-24,Arrival,28,04013,Coaching,,9,8,03:40,08:45,2026-12-24,305,,booked PF not written,yes
+2026-12-24,Arrival,29,04073,Coaching,,8,10,,09:55,2026-12-24,,,no booked time written,yes
+2026-12-24,Arrival,30,ECR,ECR,1A,1A,1A,19:40,,,,,rake 12801,yes
+2026-12-24,Departure,1,14022,Coaching,5,5,5,05:00,09:40,2026-12-24,280,,LA-LD,
+2026-12-24,Departure,2,22426,Coaching,1,1,1,06:10,06:10,2026-12-24,0,,,
+2026-12-24,Departure,3,12816,Coaching,6,6,6,07:30,07:30,2026-12-24,0,,,
+2026-12-24,Departure,4,12506,Coaching,4,4,4,07:40,07:40,2026-12-24,0,,,
+2026-12-24,Departure,5,12488,Coaching,1,1,1,08:10,08:10,2026-12-24,0,,,
+2026-12-24,Departure,6,12368,Coaching,3,3,3,13:15,13:15,2026-12-24,0,,,
+2026-12-24,Departure,7,13258,Coaching,4,4,4,13:35,17:30,2026-12-24,235,,LA-LD,
+2026-12-24,Departure,8,12584,Coaching,6,,,14:05,,,,Cancelled,,
+2026-12-24,Departure,9,15060,Coaching,7,,,14:15,,,,Cancelled,,
+2026-12-24,Departure,10,12558,Coaching,1,1,1,14:35,15:10,2026-12-24,35,,written late 25 but times differ by 35,yes
+2026-12-24,Departure,11,14008,Coaching,3,3,3,16:30,16:30,2026-12-24,0,,,
+2026-12-24,Departure,12,22412,Coaching,1,1,1,16:45,16:45,2026-12-24,0,,,
+2026-12-24,Departure,13,12236,Coaching,6,6,6,17:20,17:20,2026-12-24,0,,,
+2026-12-24,Departure,14,15274,Coaching,5,5,5,17:30,22:55,2026-12-24,325,,LA-LD,
+2026-12-24,Departure,15,14006,Coaching,1,1,1,18:00,18:00,2026-12-24,0,,,
+2026-12-24,Departure,16,22420,Coaching,4,4,4,18:50,18:50,2026-12-24,0,,,
+2026-12-24,Departure,17,12572,Coaching,5,,,20:00,,,,Cancelled,,
+2026-12-24,Departure,18,12818,Coaching,1,1,1,20:45,20:45,2026-12-24,0,,,
+2026-12-24,Departure,19,14089,Coaching,3,3,3,21:45,21:45,2026-12-24,0,,,
+2026-12-24,Departure,20,12428,Coaching,1,1,1,22:10,22:10,2026-12-24,0,,ACP,
+2026-12-24,Departure,21,12802,Coaching,4,4,4,22:45,22:45,2026-12-24,0,,,
+2026-12-24,Departure,22,22438,Coaching,3,3,3,23:15,23:15,2026-12-24,0,,,
+2026-12-24,Departure,23,14154,Coaching,6,6,6,23:25,23:25,2026-12-24,0,,,
+2026-12-24,Departure,24,15530,Coaching,7,7,7,23:45,23:45,2026-12-24,0,,,
+2026-12-24,Departure,25,04014,Coaching,6,6,6,15:40,15:40,2026-12-24,0,,LKO/MB,
+2026-12-24,Departure,26,ECR,ECR,,,,04:00,,,,,row struck through; rake 22425 also struck,yes
+2026-12-24,Departure,27,ECR,ECR,3,3,3,06:00,,,,,rake 12801,yes
+2026-12-24,Departure,28,ECR,ECR,1A,1A,1A,15:20,,,,,"MUT 13=26 AMV, 28719; partly legible",yes
