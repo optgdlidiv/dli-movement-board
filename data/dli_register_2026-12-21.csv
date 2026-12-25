@@ -459,3 +459,295 @@ date,sheet,sn,page,train,type,description,line,platform,code,arrive,depart,depar
 2026-12-23,Down,209,DSA-7,74021,Train,"74021 DLI-SRE, to DSA",2,PF-14,DSA,,08:18,2026-12-23,,,yes,DSA,,,
 2026-12-23,Up,248,DSA-7,64111,Train,"64111 KRJ-SSB, from DSA",12-11,PF-5,DSA,08:30,08:40,2026-12-23,08:16,,,DKZ/DEE,ahead 19604,,
 2026-12-23,Down,210,DSA-7,64402,Train,"64402 DLI-SBB, to DSA",6-5,PF-11,DSA,,08:32,2026-12-23,,,yes,DSA,sent-on time not written,yes,reading unclear
+2026-12-24,Down,211,ND-1,CH4 PILOT,Engine,"CH4 pilot S210 ELT, from ND",,PF-22,,00:10,00:16,2026-12-24,00:08,,,SZM/DKZ/DEE,33469,yes,reading unclear; platform not in DLI layout
+2026-12-24,Up,252,ND-2,54420,Train,"54420 DEMU to ND, from DEE",28,PF-3,,00:16,00:25,2026-12-24,00:14,,,NDLS,,yes,reading unclear
+2026-12-24,Up,251,ND-2,54024,Train,"54024 DEMU to ND, from DKZ",10-9,PF-9,ML,00:30,,,00:09,,,NDLS,"CH4 pilot, CRL by 15483",yes,reading unclear; departure missing
+2026-12-24,Up,253,ND-2,GHH-IAUR,Train,"GHH-IAUR YMTKD1 COHT to ND, from DEE",,,ML,00:38,00:49,2026-12-24,00:38,,,NDLS,44562,yes,reading unclear; platform not written
+2026-12-24,Down,212,ND-1,BDC-SSZ,Train,"BDC-SSZ ELT 1V SSB, from ND to DKZ",8-7,PF-10,ML,00:40,00:49,2026-12-24,00:39,,,SZM/DKZ/DEE,23716,yes,reading unclear
+2026-12-24,Up,254,ND-2,ECR 22439,ECR,"ECR 22439 to ND, from DKZ",,,ML,00:52,00:55,2026-12-24,00:52,,,NDLS,,yes,reading unclear; platform not written
+2026-12-24,Down,214,ND-1,ECR 22430,ECR,"ECR 22430 to SZM, from ND",4A-3A,PF-4A,ML,00:55,01:16,2026-12-24,00:54,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Up,255,ND-2,16787,Train,"16787 to ND, from DKZ",,,ML,01:02,01:06,2026-12-24,01:02,,,NDLS,,yes,reading unclear; platform not written
+2026-12-24,Up,257,ND-2,GFPA-MBMB,Train,"GFPA-MBMB YMTKD COHT to ND, from DKZ",,,SL,01:15,01:20,2026-12-24,01:15,,,NDLS,60473,yes,reading unclear; platform not written
+2026-12-24,Down,215,ND-1,KIFH-4DGH,Train,"KIFH-4DGH DSL1 COHT, from ND to DEE",12A-11A,PF-12A,SL,01:22,01:35,2026-12-24,01:21,,,SZM/DKZ/DEE,69030,yes,reading unclear
+2026-12-24,Down,216,ND-4,64051,Train,"64051 DLI PWL, from ND",12-11,PF-6,ML,01:32,01:43,2026-12-24,01:24,,,SZM/DKZ/DEE,LH4 KIFH-4DGH,yes,reading unclear
+2026-12-24,Up,258,ND-3,BKSC-BG,Train,"BKSC-BG ELT BOXN V1 SSB, from DKZ",6-5,PF-11,ML,01:35,01:47,2026-12-24,01:35,,,NDLS,31566,yes,reading unclear
+2026-12-24,Down,218,ND-4,ECR 22426,ECR,"ECR 22426 ANVT, from DKZ",6-5,PF-11,ML,01:46,01:58,2026-12-24,01:46,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Down,219,ND-4,ECR 22435,ECR,"ECR 22435 PTNR ELT SSB, from ND to DKZ",,,ML,01:55,02:00,2026-12-24,01:55,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,220,ND-4,MRZA-VP-HRM,Train,"MRZA-VP-HRM ELT 1, from DKZ to ND",,,ML,01:59,02:03,2026-12-24,01:59,,,SZM/DKZ/DEE,33847,yes,reading unclear; platform not written
+2026-12-24,Down,217,ND-4,BL-FH,Train,"BL-FH ELT CHG NMG1, from ND to DEE",,,SL,02:00,02:08,2026-12-24,01:58,,,SZM/DKZ/DEE,33516+44400,yes,reading unclear; platform not written
+2026-12-24,Down,221,ND-4,DEE-CHG PILOT,Engine,"DEE-CHG pilot ANNT, from DEE",27,PF-16,ML,02:25,02:38,2026-12-24,02:22,,,SZM/DKZ/DEE,31554 WR-CSCH-15207,yes,reading unclear
+2026-12-24,Down,223,ND-4,CPLEL H D25,Train,"CPLEL H D25 FORSHCAD, from DEE to ND",,,ML,02:36,02:42,2026-12-24,02:36,,,SZM/DKZ/DEE,37457+37574,yes,reading unclear; platform not written
+2026-12-24,Down,222,ND-4,SL44-STPB,Train,"SL44-STPB GH 4CRAK ELB, from ND to DKZ",,,ML,02:49,02:56,2026-12-24,02:48,,,SZM/DKZ/DEE,28552+28241,yes,reading unclear; platform not written
+2026-12-24,Down,224,ND-4,PCR4-CMLK,Train,"PCR4-CMLK ELT 1V SKD COHT, from SZM to ND",,,ML,02:54,03:00,2026-12-24,02:54,,,SZM/DKZ/DEE,44310,yes,reading unclear; platform not written
+2026-12-24,Up,259,ND-3,SLSP-PMR4,Train,"SLSP-PMR4 ELT 1 BOX, from DKZ",6-5,PF-11,ML,03:05,03:17,2026-12-24,03:02,,,NDLS,27039,yes,reading unclear
+2026-12-24,Up,260,ND-3,54413,Train,"54413 DLI DMU, from DEE",28,PF-3,SL,03:10,03:17,2026-12-24,03:07,,,NDLS,,yes,reading unclear
+2026-12-24,Down,213,ND-1,CH4 PILOT,Engine,"CH4 pilot SSB 8=8 ELT, from ND to DKZ",,PF-24,ML,03:20,03:30,2026-12-24,03:20,,,SZM/DKZ/DEE,31416,yes,reading unclear; platform not in DLI layout
+2026-12-24,Up,261,ND-3,GZB-E BCN,Train,"GZB-E BCN BHD ELT, from SZM",6-5,PF-11,ML,03:42,03:51,2026-12-24,03:40,,,NDLS,NCR-BCN 13611,yes,reading unclear
+2026-12-24,Up,262,ND-3,MXX-E BCN,Train,"MXX-E BCN SPR 1 ELT, from DKZ",6-5,PF-11,ML,03:57,04:06,2026-12-24,03:55,,,NDLS,65083,yes,reading unclear
+2026-12-24,Down,225,ND-4,FH-TKD,Train,"FH-TKD DSL Maruti rake, from DEE to ND",,,NL,04:05,04:15,2026-12-24,04:05,,,SZM/DKZ/DEE,49241,yes,reading unclear; platform not written
+2026-12-24,Up,263,ND-3,54005,Train,"54005 DLI BNW DMU, from DKZ",10-9,PF-9,ML,04:10,04:30,2026-12-24,04:08,,,NDLS,,yes,reading unclear
+2026-12-24,Down,226,ND-4,M02+MXX,Train,"M02+MXX ELT EBCH BSPR, from ND to DKZ",,,ML,04:15,04:21,2026-12-24,04:15,,,SZM/DKZ/DEE,27064,yes,reading unclear; platform not written
+2026-12-24,Up,264,ND-3,CH4 PILOT,Engine,"CH4 pilot 3=3 DSL, from ND?",,PF-2A,DSL,04:20,04:28,2026-12-24,04:20,,,NDLS,70868,yes,reading unclear; platform not in DLI layout
+2026-12-24,Up,265,ND-3,CRAN,Train,"CRAN + RESNAN DH-SSB DSL, from DKZ",4A-3A,PF-4A,ML,04:30,04:44,2026-12-24,04:30,,,NDLS,20022 for maintenance,yes,reading unclear
+2026-12-24,Down,227,ND-4,15734,Train,"15734, from SZM",8-7,PF-10,ML,04:40,04:50,2026-12-24,04:40,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Down,228,ND-4,MSGM-CPDI,Train,"MSGM-CPDI HMG1 V N428 ELT, from DKZ",27,PF-16,ML,04:48,05:00,2026-12-24,04:48,,,SZM/DKZ/DEE,27042,yes,reading unclear
+2026-12-24,Up,266,ND-3,15092,Train,"15092 TPU, from DEE",4-3,PF-12,SL,04:50,04:57,2026-12-24,04:49,,,NDLS,,yes,reading unclear
+2026-12-24,Down,229,ND-4,22480,Train,"22480, from DKZ to ND",,,ML,04:57,05:03,2026-12-24,04:57,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Up,267,ND-3,54309,Train,"54309 DLI HSR DMU, from DEE",30,PF-1,SL,05:00,05:07,2026-12-24,04:59,,,NDLS,,yes,reading unclear
+2026-12-24,Down,230,ND-4,12414,Train,"12414 Pooja, from SZM",28,PF-3,ML,05:06,05:18,2026-12-24,05:06,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Down,231,ND-4,19031,Train,"19031, from DEE",4-3,PF-13,NL,05:14,05:30,2026-12-24,05:10,,,SZM/DKZ/DEE,EL4 12414,yes,reading unclear
+2026-12-24,Up,268,ND-3,15707,Train,"15707 Amrapali, from SZM",12-11,PF-5,ML,05:23,05:34,2026-12-24,05:23,,,NDLS,,yes,reading unclear
+2026-12-24,Up,269,ND-3,14217,Train,"14217 Unchahar, from SZM",10-9,PF-9,ML,05:40,06:28,2026-12-24,05:40,,,NDLS,,yes,reading unclear
+2026-12-24,Up,270,ND-3,12414,Train,"12414 Pooja, from DEE",28,PF-3,SL,05:40,05:49,2026-12-24,05:39,,,NDLS,,yes,reading unclear
+2026-12-24,Down,233,ND-6,26434,Train,"26434 Jat Mail?, from SZM",27,PF-16,ML,05:51,06:03,2026-12-24,05:51,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Down,232,ND-6,22447,Train,"22447, from ND to SZM",,,ML,05:59,06:02,2026-12-24,05:59,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,235,ND-6,22439,Train,"22439 SVDK Vande Bharat, from ND to SZM",,,ML,06:11,06:15,2026-12-24,06:11,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,234,ND-6,12015,Train,"12015 Ajmer Shatabdi, from ND to DEE",,,SL,06:17,06:21,2026-12-24,06:17,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Up,273,ND-5,15014,Train,"15014 Ranikhet, from DEE",12-11,PF-5,SL,06:25,06:35,2026-12-24,06:25,,,NDLS,TOS 12015+2441 14417,yes,reading unclear
+2026-12-24,Down,236,ND-6,64908,Train,"64908 SSB BVH, from DKZ to ND",,,ML,06:34,06:38,2026-12-24,06:22,,,SZM/DKZ/DEE,Pass 64908+TOS 14217+15014,yes,reading unclear; platform not written
+2026-12-24,Down,237,ND-6,11057,Train,"11057, from ND to SZM",,,ML,06:34,06:38,2026-12-24,06:18,,,SZM/DKZ/DEE,Pass 64908+TOS 14217+15014,yes,reading unclear; platform not written
+2026-12-24,Up,272,ND-5,64531,Train,"64531 DLI BMP, from SZM",6-5,PF-11,ML,06:35,07:10,2026-12-24,06:35,,,NDLS,TOS 14217+11057+12414,yes,reading unclear
+2026-12-24,Up,271,ND-5,64062,Train,"64062 DLI PWL, from ND",10-9,PF-9,ML,06:40,06:50,2026-12-24,06:40,,,NDLS,,yes,reading unclear
+2026-12-24,Down,239,ND-6,12919,Train,"12919 Malwa, from ND to SZM",,,ML,06:42,06:49,2026-12-24,06:40,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,238,ND-6,unclear 12015,Train,"train unclear (Due for 12015), from ND to DEE",,,SL,06:43,06:48,2026-12-24,06:35,,,SZM/DKZ/DEE,37304,yes,reading unclear; platform not written
+2026-12-24,Down,243,ND-6,74012,Train,"74012 ROR DLI, from DKZ",2,PF-14,ML,06:51,07:05,2026-12-24,06:51,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Down,240,ND-6,13052,Train,"13052 Netaji, from SZM",27,PF-16,ML,06:57,07:05,2026-12-24,06:51,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Down,242,ND-6,12497,Train,"12497 Shan-e-Punjab, from ND to SZM",,,ML,06:57,07:02,2026-12-24,06:53,,,SZM/DKZ/DEE,12919 note,yes,reading unclear; platform not written
+2026-12-24,Down,241,ND-6,12555,Train,"12555 Gorakhdham, from ND to DEE",,,ML,06:87,07:02,2026-12-24,06:57,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,246,ND-6,14054,Train,"14054 Himachal?, from SZM",29,PF-2,ML,07:08,07:15,2026-12-24,07:08,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Down,245,ND-6,ECR 20151,ECR,"ECR 20151 TKD, from ND to DEE",,,ML,07:11,07:18,2026-12-24,07:03,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,244,ND-6,22491,Train,"22491 Mandor?, from DEE",28,PF-3,NL,07:15,07:25,2026-12-24,07:09,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Down,247,ND-8,18102,Train,"18102 Muri, from SZM",4-3,PF-13,ML,07:18,07:30,2026-12-24,07:18,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Down,249,ND-8,12031,Train,"12031 Shatabdi, from ND to SZM",,,ML,07:27,07:31,2026-12-24,07:27,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,248,ND-8,64437,Train,"64437 DLI, from ND",2,PF-14,2ML,07:28,07:38,2026-12-24,07:25,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Down,250,ND-8,12426,Train,"12426, from SZM to ND",,,ML,07:35,07:40,2026-12-24,07:35,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Up,274,ND-7,15743,Train,"15743, from DKZ",10-9,PF-9,ML,07:48,08:02,2026-12-24,07:48,,,NDLS,Bus 12517,yes,reading unclear
+2026-12-24,Down,252,ND-8,12011,Train,"12011 Kalka Shatabdi, from ND to SZM",,,ML,07:48,07:52,2026-12-24,07:48,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Up,275,ND-7,20940,Train,"20940, from DEE",12-11,PF-5,SL,08:00,08:16,2026-12-24,08:00,,,NDLS,,yes,reading unclear
+2026-12-24,Down,254,ND-8,12457,Train,"12457, from DEE to ND",,,ML,08:01,08:07,2026-12-24,08:01,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,253,ND-8,ECR 20805,ECR,"ECR 20805, from ND to DEE",,,ML,08:04,08:50,2026-12-24,08:00,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Up,276,ND-7,ECR 14205,ECR,"ECR 14205, from SZM",8-7,PF-10,ML,08:10,08:19,2026-12-24,08:10,,,NDLS,14204,yes,reading unclear
+2026-12-24,Down,251,ND-8,64417,ECR,"64417 DLI, from ND",10-9,PF-9,2ML,08:17,08:27,2026-12-24,07:48,,,SZM/DKZ/DEE,Lwd 15743+20940+ECR 14205,yes,reading unclear
+2026-12-24,Up,277,ND-7,ECR Vande Bharat,ECR,"ECR Vande Bharat rake S30, from DEE",12A-11A,PF-12A,ML,08:27,08:38,2026-12-24,08:24,,,NDLS,,yes,reading unclear
+2026-12-24,Down,255,ND-8,12447,Train,"12447, from ND to SZM",,,ML,08:29,08:34,2026-12-24,08:29,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,256,ND-8,ECR 12415,ECR,"ECR 12415, from ND to DEE",,,SL,08:38,08:46,2026-12-24,08:35,,,SZM/DKZ/DEE,252230,yes,reading unclear; platform not written
+2026-12-24,Down,257,ND-8,64464,Train,"64464, from SZM to ND",,,ML,08:38,08:42,2026-12-24,08:38,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,258,ND-8,14797,Train,"14797, from DEE to ND",,,ML,08:47,08:57,2026-12-24,08:44,,,SZM/DKZ/DEE,TOS 64464,yes,reading unclear; platform not written
+2026-12-24,Down,260,ND-8,12138,Train,"12138 Punjab Mail, from DEE to ND",,,SL,08:56,09:01,2026-12-24,08:56,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,259,ND-8,12324,Train,"12324, from DEE",12-11,PF-6,ML,09:00,09:13,2026-12-24,09:00,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Down,262,ND-8,64002,Train,"64002 DLI, from SZM",27,PF-16,ML,09:03,09:13,2026-12-24,09:03,,,SZM/DKZ/DEE,76153,yes,reading unclear
+2026-12-24,Down,261,ND-8,CH4 PILOT,Engine,"CH4 pilot, from ND",4A-3A,PF-4A,2ML,09:10,09:30,2026-12-24,09:05,,,SZM/DKZ/DEE,33469,yes,reading unclear
+2026-12-24,Down,263,ND-8,74004,Train,"74004, from DEE",30,PF-1,NL,09:10,09:37,2026-12-24,09:10,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Up,278,ND-7,54085,Train,"54085 DLI PE, from DEE",1,PF-15,SL,09:12,09:22,2026-12-24,09:12,,,NDLS,,yes,reading unclear
+2026-12-24,Down,264,ND-10,11906,Train,"11906, from SZM to ND",,,ML,09:15,09:19,2026-12-24,09:15,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,266,ND-10,64465,Train,"64465, from ND to SZM",,,ML,09:24,09:28,2026-12-24,09:21,,,SZM/DKZ/DEE,Lwd 54085,yes,reading unclear; platform not written
+2026-12-24,Down,267,ND-10,12446,Train,"12446, from SZM to ND",,,ML,09:24,09:28,2026-12-24,09:24,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Up,279,ND-9,64111,Train,"64111 KRJ SSB, from DKZ",10-9,PF-9,ML,09:27,09:37,2026-12-24,09:27,,,NDLS,,yes,reading unclear
+2026-12-24,Down,268,ND-10,54414,Train,"54414 DMU, from DEE",8-7,PF-10,NL,09:35,09:48,2026-12-24,09:35,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Up,280,ND-9,14087,Train,"14087, from DEE",29,PF-2,SL,09:40,09:52,2026-12-24,09:37,,,NDLS,,yes,reading unclear
+2026-12-24,Down,270,ND-10,11841,Train,"11841, from ND to SZM",,,ML,09:41,09:46,2026-12-24,09:38,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,271,ND-10,20808,Train,"20808, from SZM to ND",,,ML,09:42,09:46,2026-12-24,09:42,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,269,ND-10,ECR 12615,ECR,"ECR 12615 DLI, from ND",,PF-22,2ML,09:50,10:00,2026-12-24,09:35,,,SZM/DKZ/DEE,18686,yes,reading unclear; platform not in DLI layout
+2026-12-24,Down,272,ND-10,14727,Train,"14727, from DEE to ND",,,ML,09:53,09:57,2026-12-24,09:53,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,273,ND-10,ECR 12423,ECR,"ECR 12423 DLI, from ND to DEE",,,ML,09:53,10:12,2026-12-24,09:53,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Up,281,ND-9,ECR 22441,ECR,"ECR 22441 DLI, from SZM",28,PF-3,ML,10:00,10:13,2026-12-24,10:00,,,NDLS,235238,yes,reading unclear
+2026-12-24,Down,265,ND-10,ECR 12621,ECR,"ECR 12621, from ND to DEE",,,ML,10:00,10:05,2026-12-24,09:24,,,SZM/DKZ/DEE,SA PC 261620,yes,reading unclear; platform not written
+2026-12-24,Down,276,ND-10,15910,Train,"15910 Avadh, from DEE",27,PF-16,ML,10:06,10:18,2026-12-24,10:06,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Down,274,ND-10,64439,Train,"64439 DLI, from ND",4-3,PF-13,2ML,10:08,10:18,2026-12-24,10:02,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Up,282,ND-9,14117,Train,"14117 Kalindi, from DKZ",10-9,PF-9,ML,10:18,10:33,2026-12-24,10:18,,,NDLS,,yes,reading unclear
+2026-12-24,Down,275,ND-10,ECR 12417,ECR,"ECR 12417 SSB, from ND to DEE",,,ML,10:18,10:23,2026-12-24,10:08,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Up,283,ND-9,ECR DLI-HNE,ECR,"ECR DLI-HNE, from DKZ",,PF-24,ML,10:25,11:11,2026-12-24,10:25,,,NDLS,Bkn 38079,yes,reading unclear; platform not in DLI layout
+2026-12-24,Down,277,ND-10,54474,Train,"54474 DMU, from ND",1,PF-15,2ML,10:25,10:37,2026-12-24,10:24,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Down,280,ND-10,64472,Train,"64472 DLI, from SZM to ND",,,ML,10:32,10:37,2026-12-24,10:28,,,SZM/DKZ/DEE,Lwd 14117,yes,reading unclear; platform not written
+2026-12-24,Down,278,ND-10,14088,Train,"14088, from DEE",29,PF-2,NL,10:36,10:47,2026-12-24,10:30,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Down,283,ND-12,64470,Train,"64470 DNP, from SZM to ND",,,ML,10:43,10:47,2026-12-24,10:43,,,SZM/DKZ/DEE,14088,yes,reading unclear; platform not written
+2026-12-24,Down,279,ND-10,14030,Train,"14030, from ND to DKZ",,,ML,10:44,10:49,2026-12-24,10:26,,,SZM/DKZ/DEE,TOS 14117+ELT 14088,yes,reading unclear; platform not written
+2026-12-24,Up,284,ND-11,64038,Train,"64038 DLI FBD, from ND",12-11,PF-5,ML,10:47,10:54,2026-12-24,10:47,,,NDLS,,yes,reading unclear
+2026-12-24,Down,285,ND-12,20847,Train,"20847, from ND to SZM",,,ML,10:52,10:56,2026-12-24,10:50,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,286,ND-12,12006,Train,"12006 Shatabdi, from SZM to ND",,,ML,10:57,11:01,2026-12-24,10:57,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,282,ND-12,12915,Train,"12915 Ashram, from DEE",28,PF-3,NL,11:01,11:10,2026-12-24,10:48,,,SZM/DKZ/DEE,Pass 20847+12006,yes,reading unclear
+2026-12-24,Down,281,ND-12,64912,Train,"64912, from DKZ to ND",,,ML,11:08,11:14,2026-12-24,11:08,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Up,256,ND-2,64019,Train,"64019 PWL SSB to ND, from DKZ",,,ML,11:10,11:23,2026-12-24,11:10,,,NDLS,LH4 GFPA-MBMB,yes,reading unclear; platform not written
+2026-12-24,Up,285,ND-11,64567,Train,"64567 BSL TKJ?, from ND",12-11,PF-5,ML,11:10,11:17,2026-12-24,11:10,,,NDLS,,yes,reading unclear
+2026-12-24,Up,286,ND-11,14341,Train,"14341, from DKZ",2,PF-14,ML,11:10,11:30,2026-12-24,11:10,,,NDLS,,yes,reading unclear
+2026-12-24,Down,288,ND-12,64462,Train,"64462, from SZM to ND",,,ML,11:10,11:14,2026-12-24,11:09,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,287,ND-12,64471,ECR,"64471 BVH SBB, from ND to DKZ",,,ML,11:15,11:19,2026-12-24,11:02,,,SZM/DKZ/DEE,TOS ECR DLI-HNE+Pass 64912,yes,reading unclear; platform not written
+2026-12-24,Down,289,ND-12,64012,Train,"64012 SSB PWL, from SZM to ND",,,ML,11:18,11:22,2026-12-24,11:18,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,284,ND-12,64411,ECR,"64411 SSB DLI, from ND",12-11,PF-5,2ML,11:20,11:30,2026-12-24,10:41,,,SZM/DKZ/DEE,ECR DLI-HNE+54441+64038+64567+14342,yes,reading unclear
+2026-12-24,Down,290,ND-12,64452,Train,"64452, from SZM",27,PF-16,ML,11:34,11:42,2026-12-24,11:25,,,SZM/DKZ/DEE,13779 64155,yes,reading unclear
+2026-12-24,Down,291,ND-12,64031,Train,"64031 SSB, from ND to DKZ",,,ML,11:34,11:39,2026-12-24,11:22,,,SZM/DKZ/DEE,TOS 14342,yes,reading unclear; platform not written
+2026-12-24,Up,287,ND-11,54441,Train,"54441 DMU, from DEE",8-7,PF-10,SL,11:38,11:46,2026-12-24,11:35,,,NDLS,,yes,reading unclear
+2026-12-24,Down,294,ND-12,54424,Train,"54424 DMU, from DKZ to ND",,,ML,11:44,11:49,2026-12-24,11:42,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Up,288,ND-13,74002,Train,"74002 DMU, from DEE",30,PF-1,ML,11:45,12:02,2026-12-24,11:45,,,NDLS,,yes,reading unclear
+2026-12-24,Down,292,ND-12,64915,Train,"64915, from ND to DKZ",,,ML,11:46,11:52,2026-12-24,11:40,,,SZM/DKZ/DEE,TOS 64031,yes,reading unclear; platform not written
+2026-12-24,Down,295,ND-12,64903,Train,"64903, from ND",4-3,PF-13,2ML,11:53,12:03,2026-12-24,11:37,,,SZM/DKZ/DEE,and 54441,yes,reading unclear
+2026-12-24,Down,296,ND-14,19403,ECR,"19403, from DEE",30,PF-1,NL,11:59,12:10,2026-12-24,11:59,,,SZM/DKZ/DEE,TOS ECR 74002,yes,reading unclear
+2026-12-24,Down,298,ND-14,22462,Train,"22462 Shatabdi, from SZM to ND",,,ML,12:06,12:10,2026-12-24,12:02,,,SZM/DKZ/DEE,TOS 54424,yes,reading unclear; platform not written
+2026-12-24,Down,297,ND-14,22479,Train,"22479, from ND to SZM",,,ML,12:17,12:23,2026-12-24,12:03,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,293,ND-12,04163,ECR,"04163 NDLS SSB, from ND to DKZ",,,ML,12:31,12:35,2026-12-24,11:44,,,SZM/DKZ/DEE,TOS 64915+ECR 74002,yes,reading unclear; platform not written
+2026-12-24,Down,301,ND-14,12925,Train,"12925 Paschim Exp, from ND to SZM",,,ML,12:31,12:34,2026-12-24,12:26,,,SZM/DKZ/DEE,B/R 14088,yes,reading unclear; platform not written
+2026-12-24,Down,299,ND-14,15308,Train,"15308, from DEE to ND",,,NL,12:41,12:47,2026-12-24,12:12,,,SZM/DKZ/DEE,waiting for HL,yes,reading unclear; platform not written
+2026-12-24,Up,289,ND-13,64434,Train,"64434 DLI, from ND",12-11,PF-5,ML,12:43,12:49,2026-12-24,12:42,,,NDLS,6/14732,yes,reading unclear
+2026-12-24,Down,303,ND-14,64109,Train,"64109 DKDE SSB, from ND to DKZ",,,ML,12:46,12:48,2026-12-24,12:41,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,302,ND-14,14024,Train,"14024, from DKZ",15,PF-4,ML,12:47,12:57,2026-12-24,12:47,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Down,300,ND-14,15305,Train,"15305, from ND to DKZ",,,ML,12:54,12:59,2026-12-24,12:32,,,SZM/DKZ/DEE,TOS 64183,yes,reading unclear; platform not written
+2026-12-24,Down,304,ND-14,12058,Train,"12058 Jan Shatabdi, from ND to SZM",,,ML,12:55,12:58,2026-12-24,12:55,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,305,ND-14,12014,Train,"12014 Jan Shatabdi, from SZM to ND",,,ML,13:01,13:04,2026-12-24,13:00,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Up,291,ND-13,14507,Train,"14507 FZR, from SZM",1,PF-15,ML,13:03,13:13,2026-12-24,13:03,,,NDLS,,yes,reading unclear
+2026-12-24,Down,306,ND-14,14732,Train,"14732 SGNR DLI, from DKZ",29,PF-2,ML,13:08,13:18,2026-12-24,13:08,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Down,307,ND-14,11078,Train,"11078 Jhelum Exp, from SZM to ND",,,ML,13:15,13:18,2026-12-24,13:14,,,SZM/DKZ/DEE,6/14732,yes,reading unclear; platform not written
+2026-12-24,Up,290,ND-13,64052,Train,"64052 DLI, from ND",8-7,PF-10,ML,13:18,13:26,2026-12-24,13:17,,,NDLS,,yes,reading unclear
+2026-12-24,Down,308,ND-14,12421,Train,"12421 NDLS-ASR, from ND to DKZ",,,ML,13:28,13:33,2026-12-24,13:27,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Up,292,ND-13,64533,Train,"64533 DLI PNP, from SZM",8-7,PF-10,ML,13:30,13:40,2026-12-24,13:28,,,NDLS,,yes,reading unclear
+2026-12-24,Up,294,ND-15,14662,Train,"14662, from DEE",12-11,PF-5,SL,13:37,13:49,2026-12-24,13:37,,,NDLS,,yes,reading unclear
+2026-12-24,Up,293,ND-13,unclear CB/END,Train,"train unclear (CB/END), from ND",,,,13:45,13:50,2026-12-24,13:43,,,NDLS,37427/33368,yes,reading unclear; platform not written
+2026-12-24,Down,310,ND-14,ECR 15565,ECR,"ECR 15565 PTNR, from ND to DKZ",,,ML,13:47,13:52,2026-12-24,13:38,,,SZM/DKZ/DEE,33/33,yes,reading unclear; platform not written
+2026-12-24,Down,311,ND-16,64536,Train,"64536 PNP DLI, from SZM",1,PF-15,ML,13:48,13:58,2026-12-24,13:45,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Up,296,ND-15,12481,Train,"12481, from DKZ",29,PF-2,ML,13:55,14:03,2026-12-24,13:53,,,NDLS,,yes,reading unclear
+2026-12-24,Up,297,ND-15,ECR 15658,ECR,"ECR 15658, from SZM",4-3,PF-12,ML,14:00,14:13,2026-12-24,13:59,,,NDLS,,yes,reading unclear
+2026-12-24,Up,295,ND-15,14311,Train,"14311, from DEE",12-11,PF-5,SL,14:03,14:11,2026-12-24,14:02,,,NDLS,,yes,reading unclear
+2026-12-24,Down,313,ND-16,64112,Train,"64112 SSB DKDE, from DKZ",4-3,PF-13,ML,14:07,14:15,2026-12-24,14:04,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Down,312,ND-16,64057,Train,"64057 PWL GZB, from ND",12-11,PF-6,2ML,14:10,14:18,2026-12-24,13:55,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Down,315,ND-16,ECR 12559,ECR,"ECR 12559 DLI, from ND to DKZ",,,ML,14:12,14:15,2026-12-24,14:10,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,318,ND-16,22488,Train,"22488 ASR DLI, from SZM",29,PF-2,ML,14:21,14:30,2026-12-24,14:21,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Down,319,ND-16,22478,Train,"22478 SVDK, from SZM to ND",,,ML,14:27,14:30,2026-12-24,14:27,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,320,ND-16,12259,Train,"12259 Duronto, from ND to DEE",,,SL,14:35,14:40,2026-12-24,14:35,,,SZM/DKZ/DEE,earlier entry 14:17-14:20 not completed,yes,reading unclear; platform not written
+2026-12-24,Down,322,ND-16,26462,Train,"26462 FZR DLI, from SZM",15,PF-4,ML,14:41,14:48,2026-12-24,14:41,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Down,321,ND-16,12057,Train,"12057 Jan Shatabdi, from ND to SZM",,,ML,14:44,14:47,2026-12-24,14:44,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Up,298,ND-15,14679,Train,"14679, from SZM",6-5,PF-11,ML,14:45,14:58,2026-12-24,14:48,,,NDLS,TOS 12057,yes,reading unclear
+2026-12-24,Down,316,ND-16,11450,Train,"11450 Mahakaushal, from DKZ to ND",,,ML,14:48,14:54,2026-12-24,14:48,,,SZM/DKZ/DEE,W/R L.C. by ND 22435,yes,reading unclear; platform not written
+2026-12-24,Down,309,ND-14,unclear 54035,Train,"train unclear (for 54035), from DEE",12A-11A,PF-12A,NL,14:49,14:55,2026-12-24,13:40,,,SZM/DKZ/DEE,22544,yes,reading unclear
+2026-12-24,Up,300,ND-15,12916,Train,"12916 Ashram Exp, from DEE",28,PF-3,SL,14:55,15:02,2026-12-24,14:53,,,NDLS,,yes,reading unclear
+2026-12-24,Down,317,ND-16,12372,Train,"12372 BKN-HWH, from DEE",6-5,PF-11,NL,14:55,15:07,2026-12-24,14:24,,,SZM/DKZ/DEE,14679,yes,reading unclear
+2026-12-24,Up,299,ND-15,74003,Train,"74003 DMU, from DEE",10-9,PF-9,SL,15:00,15:13,2026-12-24,14:58,,,NDLS,,yes,reading unclear
+2026-12-24,Down,324,ND-16,12046,Train,"12046 Shatabdi, from SZM to ND",,,ML,15:00,15:05,2026-12-24,14:57,,,SZM/DKZ/DEE,12916,yes,reading unclear; platform not written
+2026-12-24,Down,323,ND-16,12482,Train,"12482 DLI, from DEE",4-3,PF-13,2ML,15:09,15:18,2026-12-24,15:09,,,SZM/DKZ/DEE,22487,yes,reading unclear
+2026-12-24,Down,314,ND-16,ECR 22811,ECR,"ECR 22811 DLI, from ND to DKZ",,,ML,15:13,15:17,2026-12-24,14:12,,,SZM/DKZ/DEE,ECR 15658,yes,reading unclear; platform not written
+2026-12-24,Up,301,ND-17,22487,Train,"22487 ASR, from SZM",29,PF-2,ML,15:15,15:22,2026-12-24,15:13,,,NDLS,,yes,reading unclear
+2026-12-24,Up,302,ND-17,ECR 12616,ECR,"ECR 12616 NDLS, from ND",,PF-24,ML,15:20,15:35,2026-12-24,15:19,,,NDLS,,yes,reading unclear; platform not in DLI layout
+2026-12-24,Down,327,ND-18,22477,Train,"22477 SVDK, from ND to SZM",,,ML,15:26,15:29,2026-12-24,15:26,,,SZM/DKZ/DEE,TOS 22487,yes,reading unclear; platform not written
+2026-12-24,Down,325,ND-16,14312,ECR,"14312 BHUJ BE, from DEE",12-11,PF-6,NL,15:35,15:45,2026-12-24,15:10,,,SZM/DKZ/DEE,22487+22477+ECR 12616,yes,reading unclear
+2026-12-24,Down,329,ND-18,64016,Train,"64016 SSB PWL, from DKZ to ND",,,ML,15:37,15:41,2026-12-24,15:35,,,SZM/DKZ/DEE,E/14312,yes,reading unclear; platform not written
+2026-12-24,Down,330,ND-18,12715,Train,"12715 Sachkhand Exp, from ND to SZM",,,ML,15:37,15:41,2026-12-24,15:34,,,SZM/DKZ/DEE,TOS+22477+E/14312,yes,reading unclear; platform not written
+2026-12-24,Up,303,ND-17,14731,Train,"14731 DLI, from DKZ",4-3,PF-12,ML,15:45,15:55,2026-12-24,15:43,,,NDLS,,yes,reading unclear
+2026-12-24,Down,331,ND-18,14680,Train,"14680, from SZM",8-7,PF-10,ML,15:50,16:02,2026-12-24,15:45,,,SZM/DKZ/DEE,E/14312+14731,yes,reading unclear
+2026-12-24,Down,328,ND-18,Railbus,Train,"Railbus (GM), from ND to DEE",,,ML,15:59,16:01,2026-12-24,15:58,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Up,305,ND-17,26461,Train,"26461 FZR DLI, from SZM",15,PF-4,ML,16:00,16:06,2026-12-24,15:58,,,NDLS,,yes,reading unclear
+2026-12-24,Down,326,ND-16,VP-NPX,Train,"VP-NPX DLI, from DKZ",,PF-22,ML,16:02,16:12,2026-12-24,15:55,,,SZM/DKZ/DEE,23806 23684,yes,reading unclear; platform not in DLI layout
+2026-12-24,Down,333,ND-18,12716,Train,"12716 ASR, from SZM to ND",,,ML,16:05,16:17,2026-12-24,16:15,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,334,ND-18,64013,Train,"64013 PWL SSB, from ND to DKZ",,,ML,16:14,16:19,2026-12-24,16:14,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Up,304,ND-17,ECR 14049,ECR,"ECR 14049 SSB, from DKZ",27,PF-16,ML,16:20,16:30,2026-12-24,16:19,,,NDLS,20HV ELE,yes,reading unclear
+2026-12-24,Down,332,ND-18,64037,Train,"64037 FDB DLI, from ND",27,PF-16,2ML,16:25,16:33,2026-12-24,16:05,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Down,335,ND-18,14508,ECR,"14508 FZR DLI, from SZM",15,PF-4,ML,16:32,16:42,2026-12-24,16:24,,,SZM/DKZ/DEE,Lwd ECR 14049,yes,reading unclear
+2026-12-24,Up,306,ND-17,04209,Train,"04209 SSB, from DKZ",12-11,PF-5,ML,16:35,16:46,2026-12-24,16:34,,,NDLS,,yes,reading unclear
+2026-12-24,Up,307,ND-17,64457,Train,"64457 PNP, from SZM",10-9,PF-9,ML,16:50,17:04,2026-12-24,16:48,,,NDLS,,yes,reading unclear
+2026-12-24,Down,336,ND-18,ECR 22581,ECR,"ECR 22581, from ND to DKZ",,,ML,16:52,16:56,2026-12-24,16:27,,,SZM/DKZ/DEE,TOS 64209,yes,reading unclear; platform not written
+2026-12-24,Down,339,ND-18,15708,Train,"15708 ASR, from SZM",27,PF-16,ML,16:55,17:05,2026-12-24,16:43,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Down,338,ND-18,14661,ECR,"14661, from DEE",6-5,PF-11,NL,17:00,17:10,2026-12-24,16:38,,,SZM/DKZ/DEE,ECR 64583+04209+64457,yes,reading unclear
+2026-12-24,Down,341,ND-18,12926,Train,"12926 Paschim Exp, from SZM to ND",,,ML,17:04,17:08,2026-12-24,17:03,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,343,ND-18,12449,Train,"12449, from ND to SZM",,,ML,17:09,17:12,2026-12-24,17:09,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,344,ND-20,ECR 15565,ECR,"ECR 15565, from DKZ to ND",,,ML,17:09,17:16,2026-12-24,17:05,,,SZM/DKZ/DEE,O/S NDLS,yes,reading unclear; platform not written
+2026-12-24,Up,308,ND-19,15909,Train,"15909 Dibrugarh, from DKZ",8-7,PF-10,ML,17:10,17:22,2026-12-24,17:08,,,NDLS,,yes,reading unclear
+2026-12-24,Up,309,ND-19,19404,Train,"19404 BHUJ, from DEE",30,PF-1,SL,17:10,17:22,2026-12-24,16:38,,,NDLS,H/up in N.S. at 16:44,yes,reading unclear
+2026-12-24,Down,346,ND-20,12013,Train,"12013 ASR Shatabdi, from ND to SZM",,,ML,17:18,17:27,2026-12-24,17:18,,,SZM/DKZ/DEE,+15909+19404,yes,reading unclear; platform not written
+2026-12-24,Down,345,ND-20,22430,Train,"22430 PTK DLI, from SZM",29,PF-2,ML,17:22,17:30,2026-12-24,17:14,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Down,347,ND-20,ECR 14205,ECR,"ECR 14205 DLI, from SZM",,PF-22,ML,17:28,17:38,2026-12-24,17:28,,,SZM/DKZ/DEE,,yes,reading unclear; platform not in DLI layout
+2026-12-24,Up,310,ND-19,64904,Train,"64904 GZB, from ND",12-11,PF-5,1ML,17:30,17:37,2026-12-24,17:29,,,NDLS,O/S NDLS,yes,reading unclear
+2026-12-24,Down,342,ND-18,54310,Train,"54310 HSR DLI, from DEE",10-9,PF-9,NL,17:35,17:45,2026-12-24,17:00,,,SZM/DKZ/DEE,Lwd 1466+P12926+15908,yes,reading unclear
+2026-12-24,Down,337,ND-18,54032,Train,"54032 JIND DLI, from DKZ",2,PF-14,ML,17:37,17:48,2026-12-24,17:36,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Down,348,ND-20,14029,Train,"14029, from DEE",6-5,PF-11,NL,17:42,18:10,2026-12-24,17:42,,,SZM/DKZ/DEE,P 15306,yes,reading unclear
+2026-12-24,Down,349,ND-20,15306,Train,"15306, from DKZ to ND",,,ML,17:44,17:50,2026-12-24,17:44,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Up,311,ND-19,E/E 12622,Engine,"loco (E/E) for 12622, from DEE",4-3,PF-12,SL,17:45,17:55,2026-12-24,17:44,,,NDLS,45370,yes,reading unclear
+2026-12-24,Down,350,ND-20,11842,Train,"11842, from SZM to ND",,,ML,17:45,17:48,2026-12-24,17:45,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,351,ND-20,64465,Train,"64465 PNP, from ND to SZM",,,ML,,17:55,2026-12-24,17:41,,yes,SZM/DKZ/DEE,D.D.D at 17:55,yes,reading unclear; platform not written
+2026-12-24,Down,352,ND-20,ECR 15618,ECR,"ECR 15618 DLI, from SZM",27,PF-16,ML,17:56,18:10,2026-12-24,17:55,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Up,312,ND-19,14023,Train,"14023 DLI-KDE ELT, from DEE",15,PF-4,SL,17:57,18:12,2026-12-24,17:57,,,NDLS,ELT-14331 Pass 12005 TOS 64904,yes,reading unclear
+2026-12-24,Down,353,ND-20,64018,Train,"64018 SSB PWL, from DKZ to ND",,,ML,18:04,18:08,2026-12-24,18:04,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,354,ND-20,12005,Train,"12005 Kalka Shatabdi, from ND to SZM",,,ML,18:04,18:08,2026-12-24,18:01,,,SZM/DKZ/DEE,E/YD 14029,yes,reading unclear; platform not written
+2026-12-24,Down,356,ND-20,64467,Train,"64467 NDLS, from ND to SZM",,,ML,18:12,18:16,2026-12-24,18:11,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,340,ND-18,64419,Train,"64419, from ND",1,PF-15,2ML,18:15,18:25,2026-12-24,16:55,,,SZM/DKZ/DEE,for PF,yes,reading unclear
+2026-12-24,Up,313,ND-19,64906,Train,"64906 GZB-PWL, from ND",12-11,PF-5,1ML,18:15,18:22,2026-12-24,18:15,,,NDLS,,yes,reading unclear
+2026-12-24,Down,358,ND-20,22448,Train,"22448, from SZM to ND",,,ML,18:18,18:22,2026-12-24,18:18,,,SZM/DKZ/DEE,O/S NDLS,yes,reading unclear; platform not written
+2026-12-24,Down,355,ND-20,12381,Train,"12381 Poorva, from ND to DKZ",,,ML,18:22,18:27,2026-12-24,18:22,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,360,ND-22,ECR 22419,ECR,"ECR 22419 DLI, from SZM",28,PF-3,ML,18:26,18:35,2026-12-24,18:26,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Down,359,ND-22,14728,Train,"14728 SGNR, from ND to DKZ",,,ML,18:33,18:38,2026-12-24,18:33,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,357,ND-20,54411,Train,"54411 RE DMU, from DKZ to ND",,,ML,18:35,18:40,2026-12-24,18:32,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Up,314,ND-21,54473,Train,"54473 DLI-SRE DMU, from ND",4-3,PF-12,1ML,18:35,18:43,2026-12-24,18:35,,,NDLS,Tos 64904 Lwd 14331 E/YD 64454,yes,reading unclear
+2026-12-24,Down,361,ND-22,ECR 12418,ECR,"ECR 12418 NDLS, from DKZ to ND",,,ML,18:44,18:49,2026-12-24,18:43,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,362,ND-22,12260,Train,"12260 Duronto, from DEE to ND",,,NL,18:44,18:52,2026-12-24,18:44,,,SZM/DKZ/DEE,O/S NDLS,yes,reading unclear; platform not written
+2026-12-24,Up,316,ND-21,14331,Train,"14331 DLI-JBP, from SZM",10-9,PF-9,ML,18:45,18:57,2026-12-24,18:45,,,NDLS,Tos 64461+12045,yes,reading unclear
+2026-12-24,Down,364,ND-22,Railbus NDLS,Train,"Rail Bus NDLS, from DEE to ND",,,NL,18:52,18:58,2026-12-24,18:52,,,SZM/DKZ/DEE,TOS 12260,yes,reading unclear; platform not written
+2026-12-24,Down,366,ND-22,64454,Train,"64454 KRO DLI, from SZM",30,PF-1,ML,18:57,19:05,2026-12-24,18:57,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Up,315,ND-21,54417,Train,"54417 DLI-RE DMU, from DEE",6-5,PF-11,SL,19:05,19:16,2026-12-24,19:05,,,NDLS,,yes,reading unclear
+2026-12-24,Down,363,ND-22,64461,Train,"64461 NDLS, from ND to SZM",,,ML,19:06,19:11,2026-12-24,19:06,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,370,ND-22,ECR 64102,ECR,"ECR 64102 DLI, from DKZ",12-11,PF-5,ML,19:13,19:25,2026-12-24,19:13,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Down,365,ND-22,ECR 20806,ECR,"ECR 20806 NDLS, from DKZ to ND",,,ML,19:18,19:23,2026-12-24,19:18,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,371,ND-22,22461,ECR,"22461 Shane Punjab, from ND to SZM",,,ML,19:18,19:23,2026-12-24,19:17,,,SZM/DKZ/DEE,E/YD ECR 64102,yes,reading unclear; platform not written
+2026-12-24,Up,318,ND-21,64418,Train,"64418 DLI-GZB, from ND",4-3,PF-12,1ML,19:20,19:28,2026-12-24,19:20,,,NDLS,O/S NDLS,yes,reading unclear
+2026-12-24,Down,369,ND-22,15307,Train,"15307 NDLS SSA, from ND to DEE",,,SL,19:20,19:24,2026-12-24,19:07,,,SZM/DKZ/DEE,TOS 54417,yes,reading unclear; platform not written
+2026-12-24,Down,372,ND-22,12045,Train,"12045 NDLS CDG, from ND to SZM",,,ML,19:25,19:29,2026-12-24,19:25,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Up,317,ND-21,64453,Train,"64453 DLI-PNP, from SZM",30,PF-1,ML,19:30,19:38,2026-12-24,19:30,,,NDLS,,yes,reading unclear
+2026-12-24,Up,319,ND-23,64401,Train,"64401 DLI-PNP, from SZM",10-9,PF-9,ML,19:35,19:54,2026-12-24,19:35,,,NDLS,Pass 14738,yes,reading unclear
+2026-12-24,Down,375,ND-24,ECR 74011,ECR,"ECR 74011 DLI, from DKZ",30,PF-1,ML,19:39,19:50,2026-12-24,19:39,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Down,368,ND-22,ECR RCNK,ECR,"ECR RCNK NDLS, from SZM",,PF-22,ML,19:43,19:52,2026-12-24,19:43,,,SZM/DKZ/DEE,32378 Elect chg,yes,reading unclear; platform not in DLI layout
+2026-12-24,Down,373,ND-22,14738,ECR,"14738 TRJ BNW, from ND to DKZ",,,ML,19:45,19:49,2026-12-24,19:31,,,SZM/DKZ/DEE,"Pass 64453, E/YD ECR 74011",yes,reading unclear; platform not written
+2026-12-24,Down,374,ND-24,54423,Train,"54423 NDLS HSR, from ND to DKZ",,,ML,19:51,19:56,2026-12-24,19:50,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,378,ND-24,64534,Train,"64534 PNP GZB, from SZM to ND",,,ML,19:53,19:59,2026-12-24,19:53,,,SZM/DKZ/DEE,Pass 64401,yes,reading unclear; platform not written
+2026-12-24,Up,320,ND-23,CH PILOT 33469,Engine,"E/E CH pilot 33469, from ND",4A-3A,PF-4A,1ML,19:55,20:02,2026-12-24,19:55,,,NDLS,33469,yes,reading unclear
+2026-12-24,Down,377,ND-24,64471,Train,"64471, from ND to SZM",,,ML,19:57,20:03,2026-12-24,19:50,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,379,ND-24,12458,Train,"12458 Rajdhani, from ND to DEE",,,SL,20:07,20:13,2026-12-24,20:07,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,376,ND-24,ECR 12622,ECR,"ECR 12622 NDLS, from DEE to ND",,,NL,20:09,20:20,2026-12-24,20:09,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,380,ND-24,64015,Train,"64015 PWL SSB, from ND to DKZ",,,ML,20:12,20:16,2026-12-24,20:08,,,SZM/DKZ/DEE,B/R 22430,yes,reading unclear; platform not written
+2026-12-24,Down,381,ND-24,64568,Train,"64568, from ND",1,PF-15,2ML,20:18,20:30,2026-12-24,20:18,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Down,367,ND-22,OMS SPL,Train,"OMS SPL NDLS, from DEE to ND",,,SL,20:23,20:29,2026-12-24,20:23,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Up,322,ND-23,74011,Train,"74011 DLI-ROK, from DKZ",30,PF-1,ML,20:27,20:36,2026-12-24,20:27,,,NDLS,E/YD 64568,yes,reading unclear
+2026-12-24,Up,323,ND-23,20433,Train,"20433 Jammu Mail, from SZM",12-11,PF-5,ML,20:27,20:36,2026-12-24,20:27,,,NDLS,E/YD 6468,yes,reading unclear
+2026-12-24,Up,321,ND-23,54035,Train,"54035 DLI-JHL, from DKZ",2,PF-14,ML,20:35,20:48,2026-12-24,20:35,,,NDLS,Tos 74011,yes,reading unclear
+2026-12-24,Down,383,ND-24,15716,Train,"15716, from DEE",10-9,PF-9,SL,20:37,21:00,2026-12-24,20:37,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Down,385,ND-24,04210,Train,"04210 SSB, from DKZ",4-3,PF-13,ML,20:45,20:55,2026-12-24,20:42,,,SZM/DKZ/DEE,Lwd 54035,yes,reading unclear
+2026-12-24,Down,386,ND-24,12425,Train,"12425 Rajdhani, from ND to SZM",,,ML,20:51,20:54,2026-12-24,20:51,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,387,ND-24,12479,Train,"12479, from SZM to ND",,,ML,20:55,21:00,2026-12-24,20:55,,,SZM/DKZ/DEE,NERSLR 242070,yes,reading unclear; platform not written
+2026-12-24,Down,382,ND-24,64443,Train,"64443 GZB, from ND",1,PF-15,2ML,20:58,21:10,2026-12-24,20:40,,,SZM/DKZ/DEE,E/YD 15716+22492+54035,yes,reading unclear
+2026-12-24,Down,384,ND-24,ECR 12416,ECR,"ECR 12416 NDLS, from DEE to ND",,,NL,20:58,21:05,2026-12-24,20:58,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,389,ND-24,14218,Train,"14218, from SZM",27,PF-16,ML,21:08,21:18,2026-12-24,21:05,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Down,390,ND-26,E/E DLI 12413,Engine,"loco (E/E) DLI for 12413, from DEE",12A-11A,PF-12A,NL,21:13,21:30,2026-12-24,21:08,,,SZM/DKZ/DEE,E/YD 14218,yes,reading unclear
+2026-12-24,Up,325,ND-23,13051,Train,"13051, from SZM",12-11,PF-5,ML,21:15,21:27,2026-12-24,21:15,,,NDLS,,yes,reading unclear
+2026-12-24,Down,391,ND-26,12920,Train,"12920 Malwa, from SZM to ND",,,ML,21:15,21:20,2026-12-24,21:07,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,388,ND-24,ECR 22581,ECR,"ECR 22581 NDLS, from DKZ to ND",,,ML,21:17,21:26,2026-12-24,21:17,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Up,324,ND-23,22492,Train,"22492 DLI-JU, from DEE",28,PF-3,SL,21:20,21:28,2026-12-24,21:18,,,NDLS,,yes,reading unclear
+2026-12-24,Down,392,ND-26,15013,Train,"15013 Ranikhet, from DEE",6-5,PF-11,NL,21:26,21:42,2026-12-24,21:22,,,SZM/DKZ/DEE,Ahead E/E/DLI,yes,reading unclear
+2026-12-24,Down,393,ND-26,16031,Train,"16031 Andaman, from ND to DKZ",,,ML,21:35,21:39,2026-12-24,21:27,,,SZM/DKZ/DEE,E/YD 15013 Pass 18003+13051+22492,yes,reading unclear; platform not written
+2026-12-24,Down,395,ND-26,E/E DEE 22492,Engine,"loco (E/E) DEE for 22492, from ND to DEE",,,SL,21:37,21:40,2026-12-24,21:34,,,SZM/DKZ/DEE,30137,yes,reading unclear; platform not written
+2026-12-24,Down,396,ND-26,12012,Train,"12012, from SZM to ND",,,ML,21:37,21:41,2026-12-24,21:31,,,SZM/DKZ/DEE,E/YD 15013,yes,reading unclear; platform not written
+2026-12-24,Down,397,ND-26,12413,Train,"12413 Pooja, from DEE",28,PF-3,NL,21:41,21:50,2026-12-24,21:36,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Down,402,ND-26,14341,Train,"14341, from DKZ",1,PF-15,ML,21:52,22:05,2026-12-24,21:50,,,SZM/DKZ/DEE,EOT 12413,yes,reading unclear
+2026-12-24,Down,399,ND-26,12445,Train,"12445 Uttar Sampark, from ND to SZM",,,ML,21:57,22:00,2026-12-24,21:50,,,SZM/DKZ/DEE,E/YP 14341,yes,reading unclear; platform not written
+2026-12-24,Down,400,ND-26,74002,Train,"74002 RE-DLI DMU, from DEE",30,PF-1,NL,21:58,22:10,2026-12-24,21:47,,,SZM/DKZ/DEE,E/YD 14341,yes,reading unclear
+2026-12-24,Up,326,ND-25,18101,Train,"18101 Tata Muri, from SZM",8-7,PF-10,ML,22:03,22:19,2026-12-24,22:03,,,NDLS,E/YD 14341 Tos 11077,yes,reading unclear
+2026-12-24,Down,401,ND-26,12187,Train,"12187 Punjab Mail, from ND to DKZ",,,ML,22:04,22:10,2026-12-24,22:01,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,398,ND-26,22456,Train,"22456, from SZM to ND",,,ML,22:05,22:09,2026-12-24,21:41,,,SZM/DKZ/DEE,E/YD 74002 Tos 12012,yes,reading unclear; platform not written
+2026-12-24,Down,403,ND-26,11077,Train,"11077 Jhelum, from ND to SZM",,,ML,22:05,22:09,2026-12-24,22:03,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Up,327,ND-25,12413,Train,"12413 Pooja SF, from SZM",10-9,PF-9,ML,22:15,22:28,2026-12-24,22:15,,,NDLS,,yes,reading unclear
+2026-12-24,Down,405,ND-26,11058,Train,"11058, from SZM to ND",,,ML,22:18,22:22,2026-12-24,22:12,,,SZM/DKZ/DEE,Tos 22456,yes,reading unclear; platform not written
+2026-12-24,Down,404,ND-26,12016,Train,"12016 Shatabdi, from DEE to ND",,,NL,22:19,22:20,2026-12-24,22:11,,,SZM/DKZ/DEE,Pass 12137,yes,reading unclear; platform not written
+2026-12-24,Down,394,ND-26,64932,Train,"64932 JIND DLI, from DKZ",29,PF-2,ML,22:26,22:35,2026-12-24,22:22,,,SZM/DKZ/DEE,Lwd 12413,yes,reading unclear
+2026-12-24,Down,406,ND-28,12032,Train,"12032 ASR NDLS, from SZM to ND",,,ML,22:30,22:35,2026-12-24,22:28,,,SZM/DKZ/DEE,E/YD 64932,yes,reading unclear; platform not written
+2026-12-24,Up,328,ND-25,74001,Train,"74001 DLI-RE DMU, from DEE",30,PF-1,SL,22:35,22:42,2026-12-24,22:35,,,NDLS,O/S by NDLS,yes,reading unclear
+2026-12-24,Down,407,ND-28,CH PILOT,Engine,"CH pilot, from ND",4A-3A,PF-4A,2ML,22:40,22:50,2026-12-24,22:28,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Down,409,ND-28,64910,Train,"64910 SSB MTJ, from DKZ to ND",,,ML,22:40,22:44,2026-12-24,22:39,,,SZM/DKZ/DEE,Lwd 74001,yes,reading unclear; platform not written
+2026-12-24,Down,408,ND-28,11905,Train,"11905, from ND to SZM",,,ML,22:44,22:48,2026-12-24,22:44,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Down,410,ND-28,12304,Train,"12304 SSB HWH, from DKZ to ND",,,ML,22:45,22:52,2026-12-24,22:45,,,SZM/DKZ/DEE,,yes,reading unclear; platform not written
+2026-12-24,Up,331,ND-27,64931,Train,"64931 DLI-JIND, from DKZ",29,PF-2,ML,22:48,22:58,2026-12-24,22:48,,,NDLS,,yes,reading unclear
+2026-12-24,Up,330,ND-27,14053,Train,"14053 Himachal, from SZM",2,PF-14,ML,22:50,23:08,2026-12-24,22:50,,,NDLS,,yes,reading unclear
+2026-12-24,Down,412,ND-28,22710,Train,"22710 AADR NED, from SZM to ND",,,ML,22:58,23:03,2026-12-24,22:57,,,SZM/DKZ/DEE,Lwd 64931,yes,reading unclear; platform not written
+2026-12-24,Up,329,ND-27,19032,Train,"19032 Yoga, from DEE",12-11,PF-5,SL,23:05,23:17,2026-12-24,23:05,,,NDLS,"TOS 74001 O/S by NDLS, Pass 22710",yes,reading unclear
+2026-12-24,Down,411,ND-28,14118,Train,"14118, from DKZ",10-9,PF-9,ML,23:12,23:28,2026-12-24,23:06,,,SZM/DKZ/DEE,Lwd 19032,yes,reading unclear
+2026-12-24,Down,413,ND-28,54086,Train,"54086 STD DLI DMU, from DEE",1,PF-15,NL,23:16,23:40,2026-12-24,23:13,,,SZM/DKZ/DEE,E/YD 14118,yes,reading unclear
+2026-12-24,Down,414,ND-28,15744,Train,"15744, from DKZ",8-7,PF-10,ML,23:22,23:35,2026-12-24,23:16,,,SZM/DKZ/DEE,Attached VP 15657,yes,reading unclear
+2026-12-24,Down,415,ND-28,12556,Train,"12556 Gorakhdham, from DKZ to ND",,,ML,23:25,23:30,2026-12-24,23:25,,,SZM/DKZ/DEE,"Pass 22418, ahead 54086",yes,reading unclear; platform not written
+2026-12-24,Up,332,ND-27,64409,Train,"64409 GZB, from ND",12-11,PF-5,1ML,23:30,23:40,2026-12-24,23:30,,,NDLS,,yes,reading unclear
+2026-12-24,Down,416,ND-28,15091,Train,"15091 TPU, from DEE",2,PF-14,NL,23:34,23:55,2026-12-24,23:30,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-24,Down,418,ND-28,02418,Train,"02418 SSB, from DEE to ND",,,ML,23:34,23:42,2026-12-24,23:34,,,SZM/DKZ/DEE,E/YD 54086,yes,reading unclear; platform not written
+2026-12-24,Up,333,ND-27,container,Train,"container/goods (name unclear), from DKZ",12A-11A,PF-12A,ML,23:50,00:02,2026-12-25,23:50,,,NDLS,Elect 27812,yes,reading unclear
+2026-12-24,Down,419,ND-28,54024,Train,"54024 JIND DLI, from DKZ",10-9,PF-9,ML,23:55,00:10,2026-12-25,23:53,,,SZM/DKZ/DEE,,yes,reading unclear
+2026-12-25,Down,417,ND-28,ECR LDH-HCOH,ECR,"ECR LDH-HCOH, from SZM",27,PF-16,ML,00:16,00:30,2026-12-25,00:16,,,SZM/DKZ/DEE,,yes,reading unclear
