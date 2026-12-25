@@ -11,3 +11,10 @@ date,from,to,item,detail,register_page,verify
 2026-12-23,00:00,,Shift handover,"23 Dec 00:00: relieved, on duty SM SBB (name read as Aditya, unclear), page 1.",22-1,yes
 2026-12-22,15:00,16:05,Relay room,"Relay room opened 15:00 and closed 16:05; SBB/93 CHG/33 written (remarks CHG 97, SBB 80), page 5.",22-5,yes
 2026-12-22,,,Data note,"The 8-page scan (22-12-2026) holds only the Down sheet (ANVT/DSAP/DSBP to GZB, GZB lines I and II) from 22 Dec 07:13 to 23 Dec 00:08. The Up sheet is blank on every page, so 22 Dec Up movements are not in the data. Pages run newest first. Down rows between 00:25 and 07:13 on 22 Dec are also missing.",22-1,yes
+2026-12-24,03:40,05:40,T/Block,"T/Block on Down GAZ line from 03:40 to 05:40 for welding work (km 12/14 to 12/16, SBB/12, CNA/47, PRB/26); cancelled at 05:40 (page 2).",24-2,yes
+2026-12-24,09:45,,Relay room open,"Relay room open at 09:45 (SBB/67, CHC/13), page 4.",24-4,yes
+2026-12-24,11:05,,MATS cleared,"MATS cleared at 11:05 (SBB/18), page 4.",24-4,yes
+2026-12-24,08:10,,Shift handover,"24 Dec about 08:10: off duty SM (name unclear), SM Sarita Devi on duty from then (page 3).",24-3,yes
+2026-12-24,16:00,,Shift handover,"24 Dec about 16:00: SM Sarita Devi off duty, charge to another SM (name read as Hirendra Singh, unclear), page 6.",24-6,yes
+2026-12-25,00:00,,Shift handover,"25 Dec about 00:00: relieved, new SM name unclear (page 11).",24-11,yes
+2026-12-24,,,Data note,"The 11-page scan (serial 14 of 23 Dec to serial 24 of 24 Dec) holds only the Down sheet, pages oldest first, from 23 Dec 23:36 to 25 Dec 01:24. Down rows for 23 Dec 00:08 to 23:36 and all Up sheet rows for 22 to 25 Dec are not in the data.",24-1,yes
