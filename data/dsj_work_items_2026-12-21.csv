@@ -43,3 +43,13 @@ date,from,to,item,detail,register_page,verify
 2026-12-23,16:30,17:15,Disconnection Point 112,"Disconnection of Point No. 112 allowed 16:30, reconnection received 17:15.",3,
 2026-12-23,17:30,18:00,Disconnection Track 114T,"Disconnection of Track 114T allowed 17:30, reconnection received 18:00.",3,
 2026-12-23,23:00,,Shift handover,"Prashant Singh off duty at 23:00. Abhishek Sethi on duty at 23:00.",4,
+2026-12-24,00:20,02:40,Patrolling DSJ-BRSQ,"Patrolling by patrolmen Tarun and Diwan from km 8/0 to km 6/0 started 00:20, returned to DSJ at 02:40 (page 1).",1,
+2026-12-24,01:35,02:35,Traffic block Up DAL DSJ-BRSQ,"Traffic block permitted on UP/DAL between DSJ and BRSQ, km 8/21 to 9/21, for packing work by 3X machine at 01:35 and cancelled at 02:35 (page 1).",1,
+2026-12-24,02:40,,Patrolling DSJ-BRSQ (second round),"Second patrol by Tarun and Diwan from km 8/0 noted at about 02:40, return time not entered.",1,yes
+2026-12-24,08:00,,Shift handover,"Abhishek Sethi (SM) off duty at 08:00, Naveen Chand Pandey (SM/DSJ) took over at 08:00.",2,
+2026-12-24,12:15,15:15,"Power and traffic block DSJ yard lines 4, 5, 6","Block on DSJ yard lines 4, 5 and 6 for IRCON work from 12:15, planned to 14:15, written as clear at 15:15 (page 2).",2,
+2026-12-24,15:00,15:30,Disconnection Track 113 AT,"Disconnection of Track 113 AT for perimeter check 15:00 to 15:30 (page 2).",2,
+2026-12-24,16:00,,Shift handover,"Naveen Chand Pandey relieved at 16:00 by Prashant Singh (SM/DSJ).",3,
+2026-12-24,16:15,,Disconnection Point 113 A/B,"Disconnection of Point No. 113 A/B allowed at 16:15. Reconnection received at about 17:0x, digits unclear (page 3 Down sheet).",3,yes
+2026-12-24,21:15,21:35,VIP move,"Move of the President of India started 21:15, cleared 21:35 (page 4 Up sheet).",4,
+2026-12-24,23:00,,Shift handover,"Prashant Singh off duty at 23:00. Abhishek Sethi on duty at 23:00.",4,
