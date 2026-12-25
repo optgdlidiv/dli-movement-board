@@ -120,3 +120,127 @@ D|2026-12-24|8|12458|Jaipur (unclear)|4|0647||0642||
 D|2026-12-24|8|22491|Mandore|7|0703|0703|0651||
 D|2026-12-24|8|12266|Duronto|5|0743||0737||
 D|2026-12-24|8|12957|Rajdhani|4|0756|0757|0752||
+U|2026-12-24|9|20940|SUH/SBIB (unclear)|2|0834|0904|0820|arrival and sent-on times unclear|v
+U|2026-12-24|9|20933|PBR (originated)|1||0810|||v
+U|2026-12-24|9|ECR 12266|ECR 12266 DEE (washing line)||0855||0838|WL|v
+U|2026-12-24|9|22472|LKH (originated)|8||0840|||
+U|2026-12-24|9|ECR 12415|ECR 12415 DEE (washing line)|6|0920||0851|arrival time unclear|v
+U|2026-12-24|9|12215|Garib Rath (originated)|1||0855|||
+U|2026-12-24|9|ECR 20805|ECR 20805 DEE (washing line)||0915||0905|WL 2|v
+U|2026-12-24|9|54085|DLI STD (unclear)|1|0932|0933|0928||v
+U|2026-12-24|9|ECR 14032|ECR 14032 DEE (originated)|8||0940|||v
+U|2026-12-24|9|14087|Pushkar (unclear)|2|0958|0958|0956||v
+U|2026-12-24|9|ECR 12415|ECR 12415 DEE (washing line)||1020||1004|WL 3|v
+U|2026-12-24|9|ECR 12621|ECR 12621 DEE|7|1105||1030||v
+U|2026-12-24|9|54421|Passenger|1|1156|1157|1157|arrival time unclear|v
+U|2026-12-24|9|ECR 12621|ECR 12621 DEE (washing line)||1215||1200|WL 4|v
+D|2026-12-24|9|ECR 12266|ECR 12266 for DKZ (shunting movement)|5||0816|||v
+D|2026-12-24|9|12324|HWH|5|0854|0859|0831||v
+D|2026-12-24|9|74004|Passenger|5|0903|0905|0857||
+D|2026-12-24|9|74032|DMU|5|0914||0902||
+D|2026-12-24|9|54414|Passenger|4|0927|0929|0914||
+D|2026-12-24|9|ECR 12415|ECR 12415 for DKZ (shunting movement)|6||0938|||
+D|2026-12-24|9|ENGINE|Engine CHG PLT (number unclear)|6|1005||0956|terminated|v
+D|2026-12-24|9|14088|Ruchika (unclear)|4|1025|1025|1015||v
+D|2026-12-24|9|12915|Ashram|4|1032|1041|1025|TOS 14088|
+D|2026-12-24|9|12985|Double Decker|5|1041||1035|TOS|
+D|2026-12-24|9|12456|name not readable|4|1108||1100||v
+D|2026-12-24|9|ECR 12621|ECR 12621 for DKZ (shunting movement)|7||1124|||
+D|2026-12-24|9|12216|Garib Rath|8|1114||1104||v
+U|2026-12-24|10|ENGINE|Engine 30004 SSB for 12249 (originated)|3||1350|||v
+U|2026-12-24|10|ENGINE|Shunting engine PTNR (originated)|6||1335|||v
+U|2026-12-24|10|14662|Shalimar|1|1356|1358|1351||
+U|2026-12-24|10|14311|name unclear|1|1423|1425|1418||v
+D|2026-12-24|10|19403|Bhuj DLI|4|1139|1153|1130|SIL 54421|
+D|2026-12-24|10|15308|SIA/TKJ (unclear)|4|1201|1203|1140||v
+D|2026-12-24|10|22949|name unclear|7|1211||1200||v
+D|2026-12-24|10|ENGINE|DSL engine fuelling (12243) calling on|6|1255||1255||v
+D|2026-12-24|10|ENGINE|Engine DU 22544 for 54035 (originated)|||1333||WL or line 9|v
+D|2026-12-24|10|12372|BKN (unclear)|4|1414|1414|1407||v
+U|2026-12-24|11|12259|SDAH-BKN Duronto|2|1448|1448|1444||
+U|2026-12-24|11|12916|Ashram Exp|2|1508|1508|1505||
+U|2026-12-24|11|74003|DLI-RG Pass|1|1522|1523|1517||
+U|2026-12-24|11|RAILBUS|Rail bus NDLS-BWSN||1608|1608|1605|line not readable, track occupied|v
+U|2026-12-24|11|ECR 20806|ECR 20806 NDLS (originated, washing line 2)|||1647||WL|
+U|2026-12-24|11|ENGINE|Engine DEE for 12622||1630|||terminated|v
+U|2026-12-24|11|22950|DEE-BDTS Exp (originated)|7||1615|||
+U|2026-12-24|11|ECR 12266|ECR 12266 DKZ after shunt (washing line)||1703||1651|terminated|v
+U|2026-12-24|11|19404|DLI Bhuj Exp|2|1733|1733|1724|waited outside, priority to 12986|
+U|2026-12-24|11|12986|DEE-JP Double Decker (originated)|5||1725|||
+D|2026-12-24|11|UNKNOWN|BE Exp (number unclear)|4|1501|1503|1455||v
+D|2026-12-24|11|ECR 12216|ECR 12216 for shunt (originated)|8||1622|||
+D|2026-12-24|11|14661|Shalimar Exp|4|1632|1634|1627||
+D|2026-12-24|11|54310|HSR-DLI Pass|4|1644|1655|1638||
+D|2026-12-24|11|22471|LGH-DEE Exp|4|1720||1713|terminated|
+D|2026-12-24|11|14029|DLI Exp (unclear)|4|1736|1738|1717|waited outside for departure of 12986|v
+U|2026-12-24|12|ENGINE|Engine DEE for 12622 [45370]|6|1805||1759|terminated|v
+U|2026-12-24|12|ENGINE|Shunting engine with 04 coaches from DKZ (washing line)||1857||1845|terminated|v
+U|2026-12-24|12|54417|DLI-RE Pass|2|1925|1926|1919||
+U|2026-12-24|12|ENGINE|Shunting engine with 03 coaches (washing line)||1915||1909|terminated|v
+U|2026-12-24|12|15307|Sirpa (unclear)|1|1935|2022|1926|arrived 19:35, 12958 given priority|v
+U|2026-12-24|12|20473|Chetak Exp (originated)|3||1944||ACP 19:41 to 19:43|
+U|2026-12-24|12|12958|NDLS-ADI Rajdhani|7|2018|2018|2015||
+D|2026-12-24|12|ECR 74032|ECR DMU 74032 to DEE|5|1747||1741|terminated|
+D|2026-12-24|12|ENGINE|Shunting engine with 04 coaches (originated, washing line)|||1828|||v
+D|2026-12-24|12|12260|BKN-SDAH Duronto|4|1840|1840|1833||
+D|2026-12-24|12|RAILBUS|Rail bus BWSN-NDLS|4|1850|1850|1847|track occupied|
+D|2026-12-24|12|OMS SPL|OMS special NDLS|4|1857|2019|1851|berthed on line 4, line clear not granted until 20:16|
+D|2026-12-24|12|ENGINE|Shunting engine with 02 coaches (originated)|||1858|||v
+D|2026-12-24|12|15716|Gaya (unclear)|4|2030|2032|1926|held outside for a long time|
+D|2026-12-24|12|ECR 12622|ECR 12622 NDLS (originated, washing line)|||2001|||
+D|2026-12-24|12|ECR 12455|ECR 12455 for DKZ shunt (originated)|7||2022|||
+D|2026-12-24|12|ENGINE|Engine for 12455 [22346+22892]|7|2042||2030|terminated|
+D|2026-12-24|12|ECR 12416|ECR 12416 NDLS (originated)|||2048||WL|v
+U|2026-12-24|13|74037|DMU DEE-FN (originated)|5||2033|||v
+U|2026-12-24|13|ECR 12455|ECR 12455 DKZ after shunt (washing line)||2118||2110|terminated|
+U|2026-12-24|13|22492|Mandore Exp|2|2135|2135|2131||
+U|2026-12-24|13|ENGINE|Engine DEE for 22482 [30137]|2|2147||2144|terminated|
+U|2026-12-24|13|74001|DEE-RE|1|2310|2312|2246|received after departure of 22482|v
+U|2026-12-24|13|12455|BKN (originated, via DBSI)|7||2245|||v
+D|2026-12-24|13|15013|Ranikhet Exp|4|2057|2117|2047|priority to 30351|
+D|2026-12-24|13|ENGINE|Engine 30351 for 12413 DLI (originated)|6||2111|||
+D|2026-12-24|13|74002|RE-DLI Pass|4|2124|2142|2057|waited outside, track occupied by 15013|
+D|2026-12-24|13|12413|Pooja Exp|6|2133|2134|2124||v
+D|2026-12-24|13|12016|Shatabdi|4|2206|2206|2202||
+D|2026-12-24|13|22422|JU-DEE|5|2218||2212|terminated|
+D|2026-12-24|13|ECR 04088|ECR 04088 DEE|6|2230||2218|terminated|
+D|2026-12-24|13|ENGINE|DSL engine DEE for fuelling 49050|8|2240||2226|terminated|
+U|2026-12-24|14|19032|Yoga|2|2323|2323|2319||v
+U|2026-12-24|14|22482|DEE-JU (originated)|1||2300|||v
+U|2026-12-24|14|12457|DEE-BKN (originated)|5||2335|||v
+U|2026-12-24|14|ENGINE|DSL engine DKZ via DBSI 49050 (originated)|8||2357|||v
+U|2026-12-25|14|ENGINE|C/ELC engines NDLS 43550+29565 (originated)|||0009||line 9 read, not in layout|v
+U|2026-12-25|14|ENGINE|Shunting engine DEE (washing line)||0022||0018|terminated|v
+U|2026-12-25|14|ENGINE|C/DSL engines TKD 4098+36519 (originated)|||0039||line 9 read, not in layout|v
+U|2026-12-25|14|ENGINE|ELC engine SSB (originated)|3||0112|||v
+D|2026-12-24|14|54086|Passenger|4|2308|2307|2252|power reverse 12451|v
+D|2026-12-24|14|ECR 12216|ECR 12216 Garib Rath (originated, washing line)|||2332|||v
+D|2026-12-24|14|15091|Yamunotri (unclear)|4|2319|2324|2315|TOS 54086|v
+D|2026-12-25|14|UNKNOWN|GHH-KZFH (number unclear)|4|0051|0051|0025|passenger via GZB, TKD closed|v
+D|2026-12-25|14|54420|Passenger|4|0233|0235|0225|TOS 54420|
+D|2026-12-25|14|19609|UDZ-YNRK (unclear)|4|0244|0246|0237||v
+D|2026-12-25|14|ENGINE|CHG pilot SSB to DEE|3|0353||0347|terminated|
+D|2026-12-25|14|ENGINE|Shunting engine with 03 coaches (originated, washing line 2)|||0352|||v
+U|2026-12-25|15|54413|Passenger|1|0433|0434|0427||
+U|2026-12-25|15|ENGINE|Shunting engine DEE (washing line)||0436||0431|terminated|v
+U|2026-12-25|15|15014|Ranikhet|1|0502|0504|0456||
+U|2026-12-25|15|ENGINE|CHG pilot DEE (washing line 2)||0504||0459|terminated|v
+U|2026-12-25|15|54309|DLI (unclear)|1|0516|0517|0511||v
+U|2026-12-25|15|12414|Pooja|4|0547|0547|0544||v
+U|2026-12-25|15|ECR 12266|ECR 12266 (washing line 5)||0600||0550|terminated|v
+U|2026-12-25|15|12015|Shatabdi|2|0627|0627|0625||
+U|2026-12-25|15|14714|Sipra (originated)|5||0635|||v
+U|2026-12-25|15|54085|Passenger|1|0656|0658|0652||v
+U|2026-12-25|15|ECR 22481|ECR 22481 DEE|3|0702||0652|terminated|
+D|2026-12-25|15|ENGINE|CHG pilot DEE|6|0420||0408|terminated, sent-on cell odd|v
+D|2026-12-25|15|19031|Yoga|4|0444|0444|0438||
+D|2026-12-25|15|ENGINE|CHG pilot for DKZ shunt (originated)|6||0452|||
+D|2026-12-25|15|20474|Chetak|8|0513||0505|terminated|
+D|2026-12-25|15|22481|JU-DEE|7|0527||0521|terminated|
+D|2026-12-25|15|ECR 12266|ECR 12266 for DKZ shunt (originated)|||0539||WL (line 9)|v
+D|2026-12-25|15|12464|JU-DEE (unclear)|5|0549||0542|terminated|v
+D|2026-12-25|15|ECR 22481|ECR 22481 JU (originated)|7||0635|||
+D|2026-12-25|15|22491|Mandore|4|0634|0634|0627||
+D|2026-12-25|15|ENGINE|Engine 33469 (ELC)|6|0655||0643|terminated|
+D|2026-12-25|15|22402|Udhampur|7|0714||0707|terminated|
+D|2026-12-25|15|12957|Rajdhani|4|0718|0718|0715||

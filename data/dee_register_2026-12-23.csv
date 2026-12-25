@@ -121,3 +121,127 @@ date,sheet,sn,page,train,type,description,line,platform,arrive,depart,depart_dat
 2026-12-24,Down,57,8,12266,Train,Duronto,5,PF-2/PF-3,07:43,,,07:37,yes,,,,,
 2026-12-24,Up,64,8,22421,Train,Jodhpur,4,PF-2/PF-3,,07:45,2026-12-24,,,yes,PTNR/DBSI,line read as 4 (written 2/4),yes,reading unclear
 2026-12-24,Down,58,8,12957,Train,Rajdhani,4,PF-2/PF-3,07:56,07:57,2026-12-24,07:52,,,DLI,,,
+2026-12-24,Up,66,9,20933,Train,PBR (originated),1,PF-1,,08:10,2026-12-24,,,yes,PTNR/DBSI,,yes,reading unclear
+2026-12-24,Down,59,9,ECR 12266,ECR,ECR 12266 for DKZ (shunting movement),5,PF-2/PF-3,,08:16,2026-12-24,,,yes,DLI,,yes,reading unclear
+2026-12-24,Up,65,9,20940,Train,SUH/SBIB (unclear),2,,08:34,09:04,2026-12-24,08:20,,,PTNR/DBSI,arrival and sent-on times unclear,yes,reading unclear
+2026-12-24,Up,68,9,22472,Train,LKH (originated),8,PF-4/PF-5,,08:40,2026-12-24,,,yes,PTNR/DBSI,,,
+2026-12-24,Down,60,9,12324,Train,HWH,5,PF-2/PF-3,08:54,08:59,2026-12-24,08:31,,,DLI,,yes,reading unclear
+2026-12-24,Up,67,9,ECR 12266,ECR,ECR 12266 DEE (washing line),,,08:55,,,08:38,yes,,,WL,yes,reading unclear; line not readable or not in layout
+2026-12-24,Up,70,9,12215,Train,Garib Rath (originated),1,PF-1,,08:55,2026-12-24,,,yes,PTNR/DBSI,,,
+2026-12-24,Down,61,9,74004,Train,Passenger,5,PF-2/PF-3,09:03,09:05,2026-12-24,08:57,,,DLI,,,
+2026-12-24,Down,62,9,74032,Train,DMU,5,PF-2/PF-3,09:14,,,09:02,yes,,,,,
+2026-12-24,Up,71,9,ECR 20805,ECR,ECR 20805 DEE (washing line),,,09:15,,,09:05,yes,,,WL 2,yes,reading unclear; line not readable or not in layout
+2026-12-24,Up,69,9,ECR 12415,ECR,ECR 12415 DEE (washing line),6,,09:20,,,08:51,yes,,,arrival time unclear,yes,reading unclear
+2026-12-24,Down,63,9,54414,Train,Passenger,4,PF-2/PF-3,09:27,09:29,2026-12-24,09:14,,,DLI,,,
+2026-12-24,Up,72,9,54085,Train,DLI STD (unclear),1,PF-1,09:32,09:33,2026-12-24,09:28,,,PTNR/DBSI,,yes,reading unclear
+2026-12-24,Down,64,9,ECR 12415,ECR,ECR 12415 for DKZ (shunting movement),6,,,09:38,2026-12-24,,,yes,DLI,,,
+2026-12-24,Up,73,9,ECR 14032,ECR,ECR 14032 DEE (originated),8,PF-4/PF-5,,09:40,2026-12-24,,,yes,PTNR/DBSI,,yes,reading unclear
+2026-12-24,Up,74,9,14087,Train,Pushkar (unclear),2,,09:58,09:58,2026-12-24,09:56,,,PTNR/DBSI,,yes,reading unclear
+2026-12-24,Down,65,9,ENGINE,Engine,Engine CHG PLT (number unclear),6,,10:05,,,09:56,yes,,,terminated,yes,reading unclear
+2026-12-24,Up,75,9,ECR 12415,ECR,ECR 12415 DEE (washing line),,,10:20,,,10:04,yes,,,WL 3,yes,reading unclear; line not readable or not in layout
+2026-12-24,Down,66,9,14088,Train,Ruchika (unclear),4,PF-2/PF-3,10:25,10:25,2026-12-24,10:15,,,DLI,,yes,reading unclear
+2026-12-24,Down,67,9,12915,Train,Ashram,4,PF-2/PF-3,10:32,10:41,2026-12-24,10:25,,,DLI,TOS 14088,,
+2026-12-24,Down,68,9,12985,Train,Double Decker,5,PF-2/PF-3,10:41,,,10:35,yes,,,TOS,,
+2026-12-24,Up,76,9,ECR 12621,ECR,ECR 12621 DEE,7,PF-4/PF-5,11:05,,,10:30,yes,,,,yes,reading unclear
+2026-12-24,Down,69,9,12456,Train,name not readable,4,PF-2/PF-3,11:08,,,11:00,yes,,,,yes,reading unclear
+2026-12-24,Down,71,9,12216,Train,Garib Rath,8,PF-4/PF-5,11:14,,,11:04,yes,,,,yes,reading unclear
+2026-12-24,Down,70,9,ECR 12621,ECR,ECR 12621 for DKZ (shunting movement),7,PF-4/PF-5,,11:24,2026-12-24,,,yes,DLI,,,
+2026-12-24,Down,72,10,19403,Train,Bhuj DLI,4,PF-2/PF-3,11:39,11:53,2026-12-24,11:30,,,DLI,SIL 54421,,
+2026-12-24,Up,77,9,54421,Train,Passenger,1,PF-1,11:56,11:57,2026-12-24,11:57,,,PTNR/DBSI,arrival time unclear,yes,reading unclear
+2026-12-24,Down,73,10,15308,Train,SIA/TKJ (unclear),4,PF-2/PF-3,12:01,12:03,2026-12-24,11:40,,,DLI,,yes,reading unclear
+2026-12-24,Down,74,10,22949,Train,name unclear,7,PF-4/PF-5,12:11,,,12:00,yes,,,,yes,reading unclear
+2026-12-24,Up,78,9,ECR 12621,ECR,ECR 12621 DEE (washing line),,,12:15,,,12:00,yes,,,WL 4,yes,reading unclear; line not readable or not in layout
+2026-12-24,Down,75,10,ENGINE,Engine,DSL engine fuelling (12243) calling on,6,,12:55,,,12:55,yes,,,,yes,reading unclear
+2026-12-24,Down,76,10,ENGINE,Engine,Engine DU 22544 for 54035 (originated),,,,13:33,2026-12-24,,,yes,DLI,WL or line 9,yes,reading unclear; line not readable or not in layout
+2026-12-24,Up,80,10,ENGINE,Engine,Shunting engine PTNR (originated),6,,,13:35,2026-12-24,,,yes,PTNR/DBSI,,yes,reading unclear
+2026-12-24,Up,79,10,ENGINE,Engine,Engine 30004 SSB for 12249 (originated),3,,,13:50,2026-12-24,,,yes,PTNR/DBSI,,yes,reading unclear
+2026-12-24,Up,81,10,14662,Train,Shalimar,1,PF-1,13:56,13:58,2026-12-24,13:51,,,PTNR/DBSI,,,
+2026-12-24,Down,77,10,12372,Train,BKN (unclear),4,PF-2/PF-3,14:14,14:14,2026-12-24,14:07,,,DLI,,yes,reading unclear
+2026-12-24,Up,82,10,14311,Train,name unclear,1,PF-1,14:23,14:25,2026-12-24,14:18,,,PTNR/DBSI,,yes,reading unclear
+2026-12-24,Up,83,11,12259,Train,SDAH-BKN Duronto,2,,14:48,14:48,2026-12-24,14:44,,,PTNR/DBSI,,,
+2026-12-24,Down,78,11,UNKNOWN,Train,BE Exp (number unclear),4,PF-2/PF-3,15:01,15:03,2026-12-24,14:55,,,DLI,,yes,reading unclear
+2026-12-24,Up,84,11,12916,Train,Ashram Exp,2,,15:08,15:08,2026-12-24,15:05,,,PTNR/DBSI,,,
+2026-12-24,Up,85,11,74003,Train,DLI-RG Pass,1,PF-1,15:22,15:23,2026-12-24,15:17,,,PTNR/DBSI,,,
+2026-12-24,Up,86,11,RAILBUS,Train,Rail bus NDLS-BWSN,,,16:08,16:08,2026-12-24,16:05,,,PTNR/DBSI,"line not readable, track occupied",yes,reading unclear; line not readable or not in layout
+2026-12-24,Up,89,11,22950,Train,DEE-BDTS Exp (originated),7,PF-4/PF-5,,16:15,2026-12-24,,,yes,PTNR/DBSI,,,
+2026-12-24,Down,79,11,ECR 12216,ECR,ECR 12216 for shunt (originated),8,PF-4/PF-5,,16:22,2026-12-24,,,yes,DLI,,,
+2026-12-24,Up,88,11,ENGINE,Engine,Engine DEE for 12622,,,16:30,,,,yes,,,terminated,yes,reading unclear; line not readable or not in layout
+2026-12-24,Down,80,11,14661,Train,Shalimar Exp,4,PF-2/PF-3,16:32,16:34,2026-12-24,16:27,,,DLI,,,
+2026-12-24,Down,81,11,54310,Train,HSR-DLI Pass,4,PF-2/PF-3,16:44,16:55,2026-12-24,16:38,,,DLI,,,
+2026-12-24,Up,87,11,ECR 20806,ECR,"ECR 20806 NDLS (originated, washing line 2)",,,,16:47,2026-12-24,,,yes,PTNR/DBSI,WL,yes,line not readable or not in layout
+2026-12-24,Up,90,11,ECR 12266,ECR,ECR 12266 DKZ after shunt (washing line),,,17:03,,,16:51,yes,,,terminated,yes,reading unclear; line not readable or not in layout
+2026-12-24,Down,82,11,22471,Train,LGH-DEE Exp,4,PF-2/PF-3,17:20,,,17:13,yes,,,terminated,,
+2026-12-24,Up,92,11,12986,Train,DEE-JP Double Decker (originated),5,PF-2/PF-3,,17:25,2026-12-24,,,yes,PTNR/DBSI,,,
+2026-12-24,Up,91,11,19404,Train,DLI Bhuj Exp,2,,17:33,17:33,2026-12-24,17:24,,,PTNR/DBSI,"waited outside, priority to 12986",,
+2026-12-24,Down,83,11,14029,Train,DLI Exp (unclear),4,PF-2/PF-3,17:36,17:38,2026-12-24,17:17,,,DLI,waited outside for departure of 12986,yes,reading unclear
+2026-12-24,Down,84,12,ECR 74032,ECR,ECR DMU 74032 to DEE,5,PF-2/PF-3,17:47,,,17:41,yes,,,terminated,,
+2026-12-24,Up,93,12,ENGINE,Engine,Engine DEE for 12622 [45370],6,,18:05,,,17:59,yes,,,terminated,yes,reading unclear
+2026-12-24,Down,85,12,ENGINE,Engine,"Shunting engine with 04 coaches (originated, washing line)",,,,18:28,2026-12-24,,,yes,DLI,,yes,reading unclear; line not readable or not in layout
+2026-12-24,Down,86,12,12260,Train,BKN-SDAH Duronto,4,PF-2/PF-3,18:40,18:40,2026-12-24,18:33,,,DLI,,,
+2026-12-24,Down,87,12,RAILBUS,Train,Rail bus BWSN-NDLS,4,PF-2/PF-3,18:50,18:50,2026-12-24,18:47,,,DLI,track occupied,,
+2026-12-24,Up,94,12,ENGINE,Engine,Shunting engine with 04 coaches from DKZ (washing line),,,18:57,,,18:45,yes,,,terminated,yes,reading unclear; line not readable or not in layout
+2026-12-24,Down,88,12,OMS SPL,Train,OMS special NDLS,4,PF-2/PF-3,18:57,20:19,2026-12-24,18:51,,,DLI,"berthed on line 4, line clear not granted until 20:16",,
+2026-12-24,Down,89,12,ENGINE,Engine,Shunting engine with 02 coaches (originated),,,,18:58,2026-12-24,,,yes,DLI,,yes,reading unclear; line not readable or not in layout
+2026-12-24,Up,96,12,ENGINE,Engine,Shunting engine with 03 coaches (washing line),,,19:15,,,19:09,yes,,,terminated,yes,reading unclear; line not readable or not in layout
+2026-12-24,Up,95,12,54417,Train,DLI-RE Pass,2,,19:25,19:26,2026-12-24,19:19,,,PTNR/DBSI,,,
+2026-12-24,Up,97,12,15307,Train,Sirpa (unclear),1,PF-1,19:35,20:22,2026-12-24,19:26,,,PTNR/DBSI,"arrived 19:35, 12958 given priority",yes,reading unclear
+2026-12-24,Up,98,12,20473,Train,Chetak Exp (originated),3,,,19:44,2026-12-24,,,yes,PTNR/DBSI,ACP 19:41 to 19:43,,
+2026-12-24,Down,91,12,ECR 12622,ECR,"ECR 12622 NDLS (originated, washing line)",,,,20:01,2026-12-24,,,yes,DLI,,yes,line not readable or not in layout
+2026-12-24,Up,99,12,12958,Train,NDLS-ADI Rajdhani,7,PF-4/PF-5,20:18,20:18,2026-12-24,20:15,,,PTNR/DBSI,,,
+2026-12-24,Down,92,12,ECR 12455,ECR,ECR 12455 for DKZ shunt (originated),7,PF-4/PF-5,,20:22,2026-12-24,,,yes,DLI,,,
+2026-12-24,Down,90,12,15716,Train,Gaya (unclear),4,PF-2/PF-3,20:30,20:32,2026-12-24,19:26,,,DLI,held outside for a long time,,
+2026-12-24,Up,100,13,74037,Train,DMU DEE-FN (originated),5,PF-2/PF-3,,20:33,2026-12-24,,,yes,PTNR/DBSI,,yes,reading unclear
+2026-12-24,Down,93,12,ENGINE,Engine,Engine for 12455 [22346+22892],7,PF-4/PF-5,20:42,,,20:30,yes,,,terminated,,
+2026-12-24,Down,94,12,ECR 12416,ECR,ECR 12416 NDLS (originated),,,,20:48,2026-12-24,,,yes,DLI,WL,yes,reading unclear; line not readable or not in layout
+2026-12-24,Down,95,13,15013,Train,Ranikhet Exp,4,PF-2/PF-3,20:57,21:17,2026-12-24,20:47,,,DLI,priority to 30351,,
+2026-12-24,Down,96,13,ENGINE,Engine,Engine 30351 for 12413 DLI (originated),6,,,21:11,2026-12-24,,,yes,DLI,,,
+2026-12-24,Up,101,13,ECR 12455,ECR,ECR 12455 DKZ after shunt (washing line),,,21:18,,,21:10,yes,,,terminated,yes,line not readable or not in layout
+2026-12-24,Down,97,13,74002,Train,RE-DLI Pass,4,PF-2/PF-3,21:24,21:42,2026-12-24,20:57,,,DLI,"waited outside, track occupied by 15013",,
+2026-12-24,Down,98,13,12413,Train,Pooja Exp,6,,21:33,21:34,2026-12-24,21:24,,,DLI,,yes,reading unclear
+2026-12-24,Up,102,13,22492,Train,Mandore Exp,2,,21:35,21:35,2026-12-24,21:31,,,PTNR/DBSI,,,
+2026-12-24,Up,103,13,ENGINE,Engine,Engine DEE for 22482 [30137],2,,21:47,,,21:44,yes,,,terminated,,
+2026-12-24,Down,99,13,12016,Train,Shatabdi,4,PF-2/PF-3,22:06,22:06,2026-12-24,22:02,,,DLI,,,
+2026-12-24,Down,100,13,22422,Train,JU-DEE,5,PF-2/PF-3,22:18,,,22:12,yes,,,terminated,,
+2026-12-24,Down,101,13,ECR 04088,ECR,ECR 04088 DEE,6,,22:30,,,22:18,yes,,,terminated,,
+2026-12-24,Down,102,13,ENGINE,Engine,DSL engine DEE for fuelling 49050,8,PF-4/PF-5,22:40,,,22:26,yes,,,terminated,,
+2026-12-24,Up,105,13,12455,Train,"BKN (originated, via DBSI)",7,PF-4/PF-5,,22:45,2026-12-24,,,yes,PTNR/DBSI,,yes,reading unclear
+2026-12-24,Up,107,14,22482,Train,DEE-JU (originated),1,PF-1,,23:00,2026-12-24,,,yes,PTNR/DBSI,,yes,reading unclear
+2026-12-24,Down,103,14,54086,Train,Passenger,4,PF-2/PF-3,23:08,23:07,2026-12-24,22:52,,,DLI,power reverse 12451,yes,reading unclear; departure before arrival
+2026-12-24,Up,104,13,74001,Train,DEE-RE,1,PF-1,23:10,23:12,2026-12-24,22:46,,,PTNR/DBSI,received after departure of 22482,yes,reading unclear
+2026-12-24,Down,105,14,15091,Train,Yamunotri (unclear),4,PF-2/PF-3,23:19,23:24,2026-12-24,23:15,,,DLI,TOS 54086,yes,reading unclear
+2026-12-24,Up,106,14,19032,Train,Yoga,2,,23:23,23:23,2026-12-24,23:19,,,PTNR/DBSI,,yes,reading unclear
+2026-12-24,Down,104,14,ECR 12216,ECR,"ECR 12216 Garib Rath (originated, washing line)",,,,23:32,2026-12-24,,,yes,DLI,,yes,reading unclear; line not readable or not in layout
+2026-12-24,Up,108,14,12457,Train,DEE-BKN (originated),5,PF-2/PF-3,,23:35,2026-12-24,,,yes,PTNR/DBSI,,yes,reading unclear
+2026-12-24,Up,109,14,ENGINE,Engine,DSL engine DKZ via DBSI 49050 (originated),8,PF-4/PF-5,,23:57,2026-12-24,,,yes,PTNR/DBSI,,yes,reading unclear
+2026-12-25,Up,110,14,ENGINE,Engine,C/ELC engines NDLS 43550+29565 (originated),,,,00:09,2026-12-25,,,yes,PTNR/DBSI,"line 9 read, not in layout",yes,reading unclear; line not readable or not in layout
+2026-12-25,Up,111,14,ENGINE,Engine,Shunting engine DEE (washing line),,,00:22,,,00:18,yes,,,terminated,yes,reading unclear; line not readable or not in layout
+2026-12-25,Up,112,14,ENGINE,Engine,C/DSL engines TKD 4098+36519 (originated),,,,00:39,2026-12-25,,,yes,PTNR/DBSI,"line 9 read, not in layout",yes,reading unclear; line not readable or not in layout
+2026-12-25,Down,106,14,UNKNOWN,Train,GHH-KZFH (number unclear),4,PF-2/PF-3,00:51,00:51,2026-12-25,00:25,,,DLI,"passenger via GZB, TKD closed",yes,reading unclear
+2026-12-25,Up,113,14,ENGINE,Engine,ELC engine SSB (originated),3,,,01:12,2026-12-25,,,yes,PTNR/DBSI,,yes,reading unclear
+2026-12-25,Down,107,14,54420,Train,Passenger,4,PF-2/PF-3,02:33,02:35,2026-12-25,02:25,,,DLI,TOS 54420,,
+2026-12-25,Down,108,14,19609,Train,UDZ-YNRK (unclear),4,PF-2/PF-3,02:44,02:46,2026-12-25,02:37,,,DLI,,yes,reading unclear
+2026-12-25,Down,110,14,ENGINE,Engine,"Shunting engine with 03 coaches (originated, washing line 2)",,,,03:52,2026-12-25,,,yes,DLI,,yes,reading unclear; line not readable or not in layout
+2026-12-25,Down,109,14,ENGINE,Engine,CHG pilot SSB to DEE,3,,03:53,,,03:47,yes,,,terminated,,
+2026-12-25,Down,111,15,ENGINE,Engine,CHG pilot DEE,6,,04:20,,,04:08,yes,,,"terminated, sent-on cell odd",yes,reading unclear
+2026-12-25,Up,114,15,54413,Train,Passenger,1,PF-1,04:33,04:34,2026-12-25,04:27,,,PTNR/DBSI,,,
+2026-12-25,Up,115,15,ENGINE,Engine,Shunting engine DEE (washing line),,,04:36,,,04:31,yes,,,terminated,yes,reading unclear; line not readable or not in layout
+2026-12-25,Down,112,15,19031,Train,Yoga,4,PF-2/PF-3,04:44,04:44,2026-12-25,04:38,,,DLI,,,
+2026-12-25,Down,113,15,ENGINE,Engine,CHG pilot for DKZ shunt (originated),6,,,04:52,2026-12-25,,,yes,DLI,,,
+2026-12-25,Up,116,15,15014,Train,Ranikhet,1,PF-1,05:02,05:04,2026-12-25,04:56,,,PTNR/DBSI,,,
+2026-12-25,Up,117,15,ENGINE,Engine,CHG pilot DEE (washing line 2),,,05:04,,,04:59,yes,,,terminated,yes,reading unclear; line not readable or not in layout
+2026-12-25,Down,114,15,20474,Train,Chetak,8,PF-4/PF-5,05:13,,,05:05,yes,,,terminated,,
+2026-12-25,Up,118,15,54309,Train,DLI (unclear),1,PF-1,05:16,05:17,2026-12-25,05:11,,,PTNR/DBSI,,yes,reading unclear
+2026-12-25,Down,115,15,22481,Train,JU-DEE,7,PF-4/PF-5,05:27,,,05:21,yes,,,terminated,,
+2026-12-25,Down,116,15,ECR 12266,ECR,ECR 12266 for DKZ shunt (originated),,,,05:39,2026-12-25,,,yes,DLI,WL (line 9),yes,reading unclear; line not readable or not in layout
+2026-12-25,Up,119,15,12414,Train,Pooja,4,PF-2/PF-3,05:47,05:47,2026-12-25,05:44,,,PTNR/DBSI,,yes,reading unclear
+2026-12-25,Down,117,15,12464,Train,JU-DEE (unclear),5,PF-2/PF-3,05:49,,,05:42,yes,,,terminated,yes,reading unclear
+2026-12-25,Up,120,15,ECR 12266,ECR,ECR 12266 (washing line 5),,,06:00,,,05:50,yes,,,terminated,yes,reading unclear; line not readable or not in layout
+2026-12-25,Up,121,15,12015,Train,Shatabdi,2,,06:27,06:27,2026-12-25,06:25,,,PTNR/DBSI,,,
+2026-12-25,Down,119,15,22491,Train,Mandore,4,PF-2/PF-3,06:34,06:34,2026-12-25,06:27,,,DLI,,,
+2026-12-25,Up,122,15,14714,Train,Sipra (originated),5,PF-2/PF-3,,06:35,2026-12-25,,,yes,PTNR/DBSI,,yes,reading unclear
+2026-12-25,Down,118,15,ECR 22481,ECR,ECR 22481 JU (originated),7,PF-4/PF-5,,06:35,2026-12-25,,,yes,DLI,,,
+2026-12-25,Down,120,15,ENGINE,Engine,Engine 33469 (ELC),6,,06:55,,,06:43,yes,,,terminated,,
+2026-12-25,Up,123,15,54085,Train,Passenger,1,PF-1,06:56,06:58,2026-12-25,06:52,,,PTNR/DBSI,,yes,reading unclear
+2026-12-25,Up,124,15,ECR 22481,ECR,ECR 22481 DEE,3,,07:02,,,06:52,yes,,,terminated,,
+2026-12-25,Down,121,15,22402,Train,Udhampur,7,PF-4/PF-5,07:14,,,07:07,yes,,,terminated,,
+2026-12-25,Down,122,15,12957,Train,Rajdhani,4,PF-2/PF-3,07:18,07:18,2026-12-25,07:15,,,DLI,,,
