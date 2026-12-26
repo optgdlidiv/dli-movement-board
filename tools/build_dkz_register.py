@@ -6,7 +6,7 @@ Times are HHMM. arrive = col 6 (train out of section signal sent, i.e. reached D
 section signal sent), entered_section = col 5, line = circled number in col 9 (DKZ line 1 to 6).
 Up sheet (left page): DLI -> DKZ -> DBSI, uses lines 3, 2, 1. Down sheet (right page): DBSI -> DKZ -> DLI, uses lines 5, 4.
 Red rows are shunting work to or from DEE (via point 38); they have a line 1 but no real train. The register covers
-20 Dec 23:54 to about 03:00 on 22 Dec (sheets serial 6 and 10), then 22 Dec 04:11 to 23 Dec 02:14 (sheets serial 11 to 14, scan dated 22-12-2026; its page 1 repeats serial 10), then 23 Dec 09:04 to 24 Dec 00:20 (sheets serial 16 to 18, pages 10 to 12; sheet 15 missing), then 24 Dec 00:33 to 25 Dec 00:23 (sheets serial 18 to 22, pages 12 to 16).
+20 Dec 23:54 to about 03:00 on 22 Dec (sheets serial 6 and 10), then 22 Dec 04:11 to 23 Dec 02:14 (sheets serial 11 to 14, scan dated 22-12-2026; its page 1 repeats serial 10), then 23 Dec 09:04 to 24 Dec 00:20 (sheets serial 16 to 18, pages 10 to 12; sheet 15 missing), then 24 Dec 00:33 to 25 Dec 00:23 (sheets serial 18 to 22, pages 12 to 16), then 25 Dec 00:46 to 22:00 plus Down rows to 26 Dec 00:06 (scan dated 25-12-2026: page 1 is sheet 20 of 24 Dec, pages 2 to 6 are sheets 23 to 27, pages 17 to 22 here).
 """
 import csv, json, pathlib
 root = pathlib.Path(__file__).resolve().parent.parent
@@ -71,6 +71,12 @@ work = [
  ('2026-12-24', 'Relay room', 'Relay room opened by ESM at 13:00 to check MSDAC description (DK2 72, CNL 53), closed at 13:20 (page 14).', 14, 'yes'),
  ('2026-12-24', 'Long halts', 'ECR 74004 Up line 2 12:19 to 14:01, ECR 18565 Up line 1 13:59 to 14:43, ECR 14049 Up line 2 16:36 to 17:46, Crane and relief van Up line 2 04:55 to 05:45, 64932 Down line 4 21:22 to 22:19 (blocks 64910, which waited about 30 min), 54032 Down line 4 16:17 to 17:33.', 13, 'yes'),
  ('2026-12-24', 'Data gap', 'Up rows have a gap 21:10 to 21:42 on 24 Dec. The last Down line (DSL-DKZ, line 6, 00:22 on 25 Dec) has no times and was left out.', 16, 'yes'),
+ ('2026-12-25', 'Fifth scan (6 pages, TSR DKZ 25-12-2026)', 'Page 1 is sheet 20 (24 Dec evening), already loaded to 00:22, so only the rows after that (25 Dec 00:46 onwards) were added. Pages 2 to 6 are sheets 23 to 27, 25 Dec 02:25 to 26 Dec 00:06. No sheet between page 1 (ends about 01:02) and page 2 (starts 02:25) was supplied; check for missing sheets 21 and 22. The last Down row (ENB-CSDJ goods) was still on hand at the 00:15 handover.', 17, 'yes'),
+ ('2026-12-25', 'Shift handover', 'K N Pandey took charge at 00:15 on 25 Dec (relief note on page 1). Vishal Meena SM DKZ took charge at 07:45, relieving K N Pandey at 08:15. At 16:00 Gaurav took charge (note on page 4). Gaurav was relieved at 00:15 on 26 Dec by K N Pandey. Names read from handwriting, unconfirmed.', 19, 'yes'),
+ ('2026-12-25', 'Power and traffic block', 'Power and traffic block permitted by CHC/NDLS for the complete DKZ yard from 01:15 to 02:15 (page 1), cancelled at 02:24 as per CHC. The register note is in red.', 17, 'yes'),
+ ('2026-12-25', 'Line clear cancelled', 'Line clear cancelled at 01:04 for ECR 7118 (NDLS), the row has no times (page 1). Line clear cancelled at 06:12 for 12138 F2K to CSMT, which then ran at 06:31 (page 2). Line clear cancelled again around 14:15 for ECR 15565, which stayed on Down line 5 until 16:24 (M/O to relief, page 4).', 17, 'yes'),
+ ('2026-12-25', 'Long halts', 'ECR 14047 Down line 5 04:08 to 04:56, 54032 Down line 4 12:16 to 13:06 (14732 waited outside behind it), ECR 15565 Down line 5 14:10 to 16:24, 64018 Down line 4 17:47 to 18:26, ABSA-JTTN goods Down line 6 17:37 to 20:05, RE-BRN goods Down line 6 20:23 to 23:46, ECR 20805 Up line 1 08:43 to 09:27, ECR 22823 Up line 1 14:28 to 14:49, 64031 Up line 3 12:15 to 12:56 (12485 and 15305 waited outside behind it).', 19, 'yes'),
+ ('2026-12-25', 'Data gap', 'Up rows have no entries from 21:49 to 22:00 and none after 23:05 in the pages supplied. The DSL-DKZ line 6 row of 00:22 and the page 1 row for ECR 7118 have no times and were left out.', 22, 'yes'),
  ('2026-12-21', 'Data gap', 'No Down rows between 07:10 and 08:16, and no Up rows between 16:56 and 17:58 in the pages supplied.', 3, 'yes'),
 ]
 with open(root/'data/dkz_work_items_2026-12-21.csv', 'w', newline='', encoding='utf8') as f:
