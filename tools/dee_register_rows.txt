@@ -244,3 +244,122 @@ D|2026-12-25|15|22491|Mandore|4|0634|0634|0627||
 D|2026-12-25|15|ENGINE|Engine 33469 (ELC)|6|0655||0643|terminated|
 D|2026-12-25|15|22402|Udhampur|7|0714||0707|terminated|
 D|2026-12-25|15|12957|Rajdhani|4|0718|0718|0715||
+U|2026-12-25|16|ECR 22402|ECR 22402 Udhampur (washing line)||0818||0805|terminated|v
+U|2026-12-25|16|ECR 12415|ECR 12415|6|0833||0822|terminated|v
+U|2026-12-25|16|22472|Bikaner (originated)|8||0846||sent-on time guessed (read 8:40)|v
+U|2026-12-25|16|ECR 10621|ECR 10621 DEE|2|0856|0915|0850|sent-on time guessed|v
+U|2026-12-25|16|22421|JU (originated)|4||0856||sent-on time guessed|v
+U|2026-12-25|16|ECR 20806|ECR 20806 (washing line 4)|4|0946||0922|terminated|v
+U|2026-12-25|16|ECR DHW|ECR DHW (originated)|5||0936||sent-on time guessed|v
+U|2026-12-25|16|ENGINE|CHG pilot ELE (originated, NDLS to NZM)|||0955||line not readable|v
+U|2026-12-25|16|14087|Ranikhet|2|1037|1037|1033||
+U|2026-12-25|16|ECR 12456|ECR 12456 Kirnga (washing line)||1108||1100|terminated|v
+U|2026-12-25|16|DMU|DMU pilot (unclear)|2|1131|1137|1130|remark DEE/70865, sent-on time guessed|v
+U|2026-12-25|16|ECR 04088|ECR 04088 (washing line, originated to NDLS)||1158||||v
+U|2026-12-25|16|54421|Passenger|1|1222|1224|1216|sent-on time guessed|v
+U|2026-12-25|16|ECR 12415|ECR 12415 Tumkur? (washing line)||1232||1224|terminated|v
+U|2026-12-25|17|12259|Duronto|1|1255|1258|1251|sent-on time guessed|v
+U|2026-12-25|17|14321|Ala Hazrat|6|1308|1316|1259|sent-on time guessed|v
+U|2026-12-25|17|ECR 12441|ECR 12441 (originated, arrival cells unreadable)|1||1319|||v
+U|2026-12-25|17|14662|Express (name unclear)|1|1338|1346|1332|sent-on time guessed|v
+U|2026-12-25|17|20914|Rajdhani (originated)|7||1325||sent-on time guessed|v
+U|2026-12-25|17|ECR 12544|ECR 12544|1|1354|1415|1343|arrival smudged, sent-on time guessed|v
+U|2026-12-25|17|ECR 14035|ECR 14035 Dhubri? (washing line)||1356||1340|terminated|v
+U|2026-12-25|17|74003|Passenger|5|1425|1445|1403|sent-on time guessed|v
+U|2026-12-25|17|12916|Ashram|1|1518|1521|1512|sent-on time guessed|v
+U|2026-12-25|17|ECR 12221|ECR 12221? (washing line)||1520||1518|terminated|v
+U|2026-12-25|17|ECR 04087|ECR 04087|2|1548|1605|1534|sent-on time guessed|v
+U|2026-12-25|18|20488|Malani (originated)|8||1555||sent-on time guessed|v
+U|2026-12-25|18|ECR 20805|ECR 20805 Udhna (originated)|7||1613|||
+U|2026-12-25|18|12066|Jan Shatabdi (originated)|1||1619||sent-on time guessed|v
+U|2026-12-25|18|19404|Bhuj|2|1704|1707|1700|sent-on time guessed|v
+U|2026-12-25|18|12986|Double Decker (originated)|5||1729||sent-on time guessed|v
+U|2026-12-25|18|15307|Sirsa|1|1849|1853|1843|sent-on time guessed|v
+U|2026-12-25|18|ECR 12455|ECR 12455 shunt (washing line 1)|1|1908||1847|terminated|v
+U|2026-12-25|18|54417|Passenger|1|1901|1905|1855|sent-on time guessed|v
+U|2026-12-25|18|74037|DEE-TKN (originated)|5||1915||sent-on time guessed|v
+U|2026-12-25|18|20473|Chetak (originated)|8||1943|||
+U|2026-12-25|18|12958|Rajdhani|2|2011|2013|2008||
+D|2026-12-25|16|12458|Bikaner|4|0736||0732|terminated, line hard to read (4 or 9)|v
+D|2026-12-25|16|ECR 22402|ECR 22402 Udhampur (originated)|7||0745|||
+D|2026-12-25|16|74004|Passenger|5|0817|0819|0810||
+D|2026-12-25|16|74032|Passenger|5|0902||0858|terminated|
+D|2026-12-25|16|12456|G. Nagar|4|0915||0907|terminated|
+D|2026-12-25|16|20912|Rajdhani|7|1009||1001|terminated|v
+D|2026-12-25|16|14088|Ranikhet|5|1021|1040|1015|sent-on time smudged|v
+D|2026-12-25|16|ECR 12456|ECR 12456 G. Nagar (originated)|4||1042||sent-on time smudged|v
+D|2026-12-25|16|12985|Double Decker|5|1040||1034|terminated|
+D|2026-12-25|16|54414|Passenger|4|1054|1056|1045||
+D|2026-12-25|16|12915|Ashram|4|1109|1109|1104||
+D|2026-12-25|16|19403|Train (name unclear)|4|1129|1129|1124||
+D|2026-12-25|16|ECR 12416|ECR 12416 (originated)|6||1203||sent-on time smudged|v
+D|2026-12-25|16|12065|Jan Shatabdi|4|1146||1141|terminated|
+D|2026-12-25|16|15308|Sirsa|8|1218|1256|1216|sent-on time overwritten in ink|v
+D|2026-12-25|17|20487|Malani|8|1256||1227|terminated, held 29 min outside|
+D|2026-12-25|17|14036|Dhanbad|4|1242||1236|terminated|v
+D|2026-12-25|17|ECR 14036|ECR 14036 (originated)|4||1328|||
+D|2026-12-25|17|14322|Ala Hazrat|4|1415|1417|1408||
+D|2026-12-25|17|20963|Train (name blank)|4|1426|1430|1419||
+D|2026-12-25|17|ECR 12621|ECR 12621 Tumkur? NDLS|7|1444||1425|terminated|
+D|2026-12-25|17|ECR 12621|ECR 12621 (originated, via 38)|7||1458|||
+D|2026-12-25|17|54310|Passenger|4|1450|1452|1443||
+D|2026-12-25|17|ENGINE|CHG pilot DEE DN|7|1522|1530|1513||v
+D|2026-12-25|18|14661|Shalimar|4|1646|1648|1642||v
+D|2026-12-25|18|14029|Passenger|4|1735|1737|1715||
+D|2026-12-25|18|22471|Bikaner|8|1744||1735|terminated|
+D|2026-12-25|18|ECR DMU|ECR DMU (unclear)|5|1758||1742|terminated|v
+D|2026-12-25|18|ENGINE|Engine (ELC, number unclear)|7|1758||1748|terminated|v
+D|2026-12-25|18|ECR 12455|ECR 12455 shunt (originated, washing line)|||1835|||v
+D|2026-12-25|18|12260|Duronto|4|1907|1907|1902||
+D|2026-12-25|18|ENGINE|Shunting engine DK2 for 12216 (originated)|||1922|||v
+D|2026-12-25|18|19269|PBR-MFP|4|1935|1937|1929||
+D|2026-12-25|18|ECR 12622|ECR 12622 NDLS (originated, WL/4)|4||1958|||v
+D|2026-12-25|19|ECR 12416|ECR 12416 NDLS (originated)|||2022||blurred page|v
+D|2026-12-25|19|14713|Bikaner (unclear)|4|2039|||terminated, blurred page|v
+D|2026-12-25|19|54086|Passenger|4|2054|2059|2043|blurred page|v
+D|2026-12-25|19|74002|Passenger|4|2112|2112|2100|blurred page|v
+D|2026-12-25|19|15013|Ranikhet|4|2124|2136|2118|blurred page|v
+D|2026-12-25|19|ENGINE|Shunting engine DK2 (originated, washing line)||2120|||blurred page|v
+D|2026-12-25|19|ECR 12455|ECR 12455 (originated, washing line 1)||2141|||blurred page|v
+D|2026-12-25|19|19016|Shatabdi|5|2116|2120|2108|blurred page, sent-on time guessed|v
+U|2026-12-25|20|ECR 14035|ECR 14035||2320||2307|terminated, line not readable|v
+U|2026-12-25|20|12457|BKN SF Express (originated)|5||2340||sent-on time guessed|v
+U|2026-12-25|20|14035|Shaktipunj Express (originated)|8||2343|||
+U|2026-12-26|20|19610|YNRK-UDZ|2|0046|0048|0042|sent-on time guessed|v
+U|2026-12-26|20|ECR 04087|ECR 04087 (washing line 5)|5|0110||0100|terminated|v
+U|2026-12-26|20|ENGINE|Engines (numbers unclear)||0224|0227|0215|line not readable, sent-on time guessed|v
+U|2026-12-26|20|54413|DLI/RE Passenger|1|0330|0334|0324|sent-on time guessed|v
+U|2026-12-26|20|15092|TPU/DDZ Express|2|0416|0419|0413|sent-on time guessed|v
+U|2026-12-26|20|12414|Pooja Express|2|0428|0430|0425|sent-on time guessed|v
+U|2026-12-26|20|ENGINE|Engine with 5 coaches for shunt (washing line)||0456||0447|terminated|v
+U|2026-12-26|20|54309|Hisar|1|0515|0519|0510|sent-on time guessed|v
+U|2026-12-26|20|15013|Ranikhet|1|0534|0538|0529|sent-on time guessed|v
+U|2026-12-26|20|22402|Udhampur (washing line 2)|2|0550||0538|terminated|v
+D|2026-12-26|20|ECR 04087|ECR 04087 (33304?)|7|0013||2359|terminated, arrived 26 Dec 00:13|v
+D|2026-12-26|20|ECR 04087|ECR 04087 for shunt (originated)|||0048|||
+D|2026-12-26|20|54420|Passenger|6|0118|0120|0108||
+D|2026-12-26|20|ENGINE|Engine 30206 NDLS (originated)|6||0138|||
+D|2026-12-26|20|ENGINE|Shunting engine + 5 coaches (originated)|||0438|||
+D|2026-12-26|20|19031|Yoga|4|0440|0440|0432||
+D|2026-12-26|20|20474|Chetak|8|0507||0456|terminated|
+D|2026-12-26|20|ECR 22402|ECR 22402 (originated)|||0512|||
+D|2026-12-26|20|22481|JU Express|7|0538||0530|terminated|v
+D|2026-12-26|20|12458|BKN Express|4|0557||0549|terminated|
+D|2026-12-26|20|ENGINE|Shunting engine + 9 coaches (originated)|||0604|||
+U|2026-12-26|21|12015|Shatabdi|2|0625|0628|0623||
+U|2026-12-26|21|ENGINE|Engine 30011 (DEE)|3|0658||0649|terminated|v
+U|2026-12-26|21|ENGINE|Engine (originated, number unclear)|3||0654|||v
+U|2026-12-26|21|22421|JU (originated)|4||0715|||
+U|2026-12-26|21|ECR 12415|ECR 12415 DEE|6|0800||0749|terminated|
+U|2026-12-26|21|54085|DLI|1|0816|0822|0813|sent-on time guessed|v
+U|2026-12-26|21|ECR 20805|ECR 20805 DEE|4|0910||0855|terminated|v
+U|2026-12-26|21|22472|Bikaner (originated)|8||0845|||
+U|2026-12-26|21|12215|Garib Rath (originated)|1||0900||sent-on time guessed|v
+U|2026-12-26|21|14087|Ranikhet|2|0909|0912|0905||
+D|2026-12-26|21|22491|Mandore|5|0624|0624|0616||
+D|2026-12-26|21|12957|Rajdhani|4|0709|0709|0703||
+D|2026-12-26|21|12456|G. Nagar|7|0755||0749|terminated, line hard to read (1 or 7)|v
+D|2026-12-26|21|74004|Passenger|4|0804|0805|0748||
+D|2026-12-26|21|74032|DMU|5|0835||0818|terminated|
+D|2026-12-26|21|54414|Passenger|4|0908|0910|0901||
+D|2026-12-26|21|ECR 12456|ECR 12456 shunting movement (originated)|7||0915|||
