@@ -53,3 +53,15 @@ date,from,to,item,detail,register_page,verify
 2026-12-24,16:15,,Disconnection Point 113 A/B,"Disconnection of Point No. 113 A/B allowed at 16:15. Reconnection received at about 17:0x, digits unclear (page 3 Down sheet).",3,yes
 2026-12-24,21:15,21:35,VIP move,"Move of the President of India started 21:15, cleared 21:35 (page 4 Up sheet).",4,
 2026-12-24,23:00,,Shift handover,"Prashant Singh off duty at 23:00. Abhishek Sethi on duty at 23:00.",4,
+2026-12-25,00:20,02:40,Patrolling,"Patrolmen Diwan and Tarun patrolled from km 8/0 to 6/0, started 00:20 and returned at 02:40 (page 4).",4,
+2026-12-25,02:50,03:20,Disconnection Track 1T,"Disconnection of Track 1T permitted at 02:50, reconnection received at 03:20 (page 5).",5,
+2026-12-25,03:20,03:55,Disconnection Point 84,"Disconnection of Point 84 permitted at 03:20, reconnection received at 03:55 (page 5 Down sheet).",5,
+2026-12-25,08:00,,Shift handover,Abhishek Sethi (SM) off duty at 08:00. Naveen Chand Pandey (SM/DSJ) took over at 08:00 (page 5).,5,
+2026-12-25,09:00,09:30,Disconnection Track 04-T,Disconnection of Track 04-T for perimeter check 09:00 to 09:30 (page 5).,5,
+2026-12-25,09:40,10:10,Disconnection Signal S-14,Disconnection of Signal S-14 for perimeter check 09:40 to 10:10 (page 5).,5,
+2026-12-25,14:45,15:25,Traffic block Up DAL DSJ to BRSQ,"Traffic block on the Up line, DSJ to BRSQ, for rail leading work from 14:45, cleared 15:25. Kilometre numbers hard to read (page 6).",6,yes
+2026-12-25,16:00,,Shift handover,Naveen Chand Pandey relieved at 16:00 by Prashant Singh (SM/DSJ) (page 6).,6,
+2026-12-25,18:00,,ECR stabled on line 4,"ECR 18477 stabled on DSJ line 4 as per SM order at 18:00, safety precautions taken. Sent to NZM at 23:38 (pages 6 and 7).",6,
+2026-12-25,21:42,,Person on track report,Down sheet remark on the 21:42 train: TM reported an unknown person lying on the track near km 9/16 (page 7).,7,yes
+2026-12-25,23:00,,Shift handover,Prashant Singh off duty at 23:00. Raman Kumar (SM DSJ) on duty at 23:00 (page 7).,7,
+2026-12-26,00:30,,Night patrolling,"Night patrolling team arrived 00:30 (Tarun and Dilwan, RM 8/0 to 8/0, unclear). Second entry at 02:40, Tarun and Dilwan km 8/0 to 6/0 (page 7).",7,yes
