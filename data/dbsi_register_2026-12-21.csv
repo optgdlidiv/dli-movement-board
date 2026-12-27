@@ -726,3 +726,172 @@ date,sheet,sn,page,train,type,description,line_no,line,platform,arrive,depart,de
 2026-12-26,Down,367,8,15744,Train,BHU (unclear),2,2,,00:55,00:55,2026-12-26,,DKZ,Next station time not written,yes,reading unclear
 2026-12-26,Up,358,8,12486,Train,"GHH-PUB (12757 also written, unclear)",8,UPDAL,,01:01,01:01,2026-12-26,01:15,SSB,Charge taken over at 2400,yes,reading unclear
 2026-12-26,Down,368,8,44417,Train,"AHMW, for PTNR (unclear)",7,DNDAL,,01:04,01:04,2026-12-26,01:14,PTNR,,yes,reading unclear
+2026-12-26,Down,369,2,31535,Train,ASE-APLT,7,DNDAL,,01:30,01:30,2026-12-26,01:42,PTNR,,yes,reading unclear
+2026-12-26,Up,360,2,60280,Train,Pyala (unclear),8,UPDAL,,02:04,02:04,2026-12-26,02:27,DUK,,yes,reading unclear
+2026-12-26,Up,361,2,42451,Train,unclear,3,3,,02:16,02:16,2026-12-26,02:30,SSB,,yes,reading unclear
+2026-12-26,Down,370,2,44400,Train,S13-TKD (unclear),7,DNDAL,,02:24,02:24,2026-12-26,02:35,PTNR,,yes,reading unclear
+2026-12-26,Up,362,2,31098,Train,JND-MTCS,8,UPDAL,,02:32,02:32,2026-12-26,02:37,SSB,,yes,reading unclear
+2026-12-26,Up,363,2,32441,Train,unclear,3,3,,02:32,03:00,2026-12-26,03:17,SSB,,yes,reading unclear
+2026-12-26,Down,372,2,44142,Train,MTSH CR,2,2,,02:43,02:43,2026-12-26,02:52,DKZ,,yes,reading unclear
+2026-12-26,Up,364,2,12137,Train,CSMT-FZR,4,4,PF-2,02:45,02:45,2026-12-26,02:56,SSB,,,
+2026-12-26,Down,371,2,PCRG-ICDR,Train,PCRG-ICDR,7,DNDAL,,02:52,02:52,2026-12-26,03:05,PTNR,,yes,reading unclear
+2026-12-26,Up,365,2,44478,Train,ALSA-JTTN (unclear),8,UPDAL,,02:59,02:59,2026-12-26,03:20,DUK,,yes,reading unclear
+2026-12-26,Up,366,2,MB DN SSB,Train,MB DN SSB,3,3,,03:08,03:19,2026-12-26,03:56,SSB,,yes,reading unclear
+2026-12-26,Down,373,2,49919,Train,UCA-ADD (unclear),7,DNDAL,,03:10,03:10,2026-12-26,03:27,PTNR,,yes,reading unclear
+2026-12-26,Down,374,2,ECR 22823,ECR,ECR 22823 (unclear),2,2,,03:27,03:27,2026-12-26,03:36,DKZ,,yes,reading unclear
+2026-12-26,Up,367,2,44431,Train,JBPI-IBBM,8,UPDAL,,03:35,03:35,2026-12-26,04:12,DUK,,yes,reading unclear
+2026-12-26,Up,368,2,ECR 00441,ECR,HNB-NDP w/o LK (unclear),8,UPDAL,,03:53,03:53,2026-12-26,04:08,SSB,,yes,reading unclear
+2026-12-26,Down,375,2,38365,Train,S04UK (unclear),2,2,,03:55,03:55,2026-12-26,04:03,DKZ,Arrival also looks like 0358,yes,reading unclear
+2026-12-26,Up,369,2,27359,Train,JBPI-IBBM (unclear),8,UPDAL,,04:15,04:15,2026-12-26,04:53,DUK,,yes,reading unclear
+2026-12-26,Down,376,2,65084,Train,GPPM-MEAN (unclear),7,DNDAL,,04:26,04:28,2026-12-26,04:38,PTNR,,yes,reading unclear
+2026-12-26,Up,370,2,44061,Train,GHH-P4PS (unclear),8,UPDAL,,04:29,04:29,2026-12-26,04:42,SSB,,yes,reading unclear
+2026-12-26,Up,371,2,54005,Train,unclear,4,4,PF-2,04:42,04:44,2026-12-26,04:52,SSB,,yes,reading unclear
+2026-12-26,Down,377,2,23986,Train,ASE-BPAG,7,DNDAL,,04:53,04:53,2026-12-26,05:02,PTNR,,yes,reading unclear
+2026-12-26,Down,378,2,27379,Train,V.P. PWR-CIP (unclear),5,UPEMU,PF-3,04:55,04:55,2026-12-26,05:12,DKZ,,yes,reading unclear
+2026-12-26,Up,372,2,NDT-ICDP,Train,NDT-ICDP,8,UPDAL,,05:00,05:00,2026-12-26,05:27,DUK,,yes,reading unclear
+2026-12-26,Down,379,2,38408,Train,STPB 61300 (unclear),7,DNDAL,,05:11,05:11,2026-12-26,05:20,PTNR,,yes,reading unclear
+2026-12-26,Up,373,2,20957,Train,INDB-HSR,8,UPDAL,,05:22,05:22,2026-12-26,05:28,SSB,,yes,reading unclear
+2026-12-26,Down,380,2,12438,Train,FZR-CSMT,2,2,,05:33,05:33,2026-12-26,05:37,DKZ,,yes,reading unclear
+2026-12-26,Up,374,2,BSPC-DDL,Train,BSPC-DDL+CDY (unclear),8,UPDAL,,05:37,05:37,2026-12-26,05:48,DUK,,yes,reading unclear
+2026-12-26,Up,375,2,ECR 20155,ECR,ECR 20155 (unclear),6,DNEMU,PF-4,05:46,05:46,2026-12-26,05:55,PTNR,,yes,reading unclear
+2026-12-26,Down,381,2,70762,Train,"GHVA-A2A, 12235 also written",2,2,,05:48,05:48,2026-12-26,06:10,DKZ,,yes,reading unclear
+2026-12-26,Down,382,2,64908,Train,SSB-BVH (unclear),1,1,PF-1,06:01,06:12,2026-12-26,06:18,DKZ,,yes,reading unclear
+2026-12-26,Up,376,3,12555,Train,unclear,3,3,,06:04,06:04,2026-12-26,06:09,SSB,,yes,reading unclear
+2026-12-26,Down,383,2,65083,Train,MS2-KOTA (unclear),7,DNDAL,,06:14,06:14,2026-12-26,06:25,PTNR,,yes,reading unclear
+2026-12-26,Up,377,3,14117,Train,PRYJ (unclear),3,3,,06:36,06:38,2026-12-26,06:47,SSB,"Red note at right, not readable",yes,reading unclear
+2026-12-26,Down,384,3,74012,Train,unclear,1,1,PF-1,06:44,06:45,2026-12-26,06:55,DKZ,,yes,reading unclear
+2026-12-26,Down,385,3,28051,Train,"STPB E1500, for TKD (unclear)",7,DNDAL,,07:12,07:12,2026-12-26,07:20,PTNR,,yes,reading unclear
+2026-12-26,Up,378,3,49089,Train,TKD-HMEL,8,UPDAL,,07:23,07:23,2026-12-26,07:40,SSB,,yes,reading unclear
+2026-12-26,Down,386,3,15910,Train,unclear,2,2,,07:36,07:36,2026-12-26,07:40,DKZ,,yes,reading unclear
+2026-12-26,Down,387,3,12456,Train,BKN (unclear),3,3,,07:49,07:49,2026-12-26,07:55,DEE,,yes,reading unclear
+2026-12-26,Up,379,3,20423,Train,unclear,8,UPDAL,,07:58,07:58,2026-12-26,08:05,SSB,,yes,reading unclear
+2026-12-26,Down,388,3,33484,Train,"STPA E1500, for TKD (unclear)",7,DNDAL,,07:59,07:59,2026-12-26,08:06,PTNR,Charge taken over at 0800 below this row,yes,reading unclear
+2026-12-26,Up,380,3,20409,Train,DEE (unclear),8,UPDAL,,08:09,08:09,2026-12-26,08:16,SSB,Charge taken over at 0800 below this row,yes,reading unclear
+2026-12-26,Up,381,3,42303,Train,unclear,3,3,,08:18,08:18,2026-12-26,08:38,SSB,,yes,reading unclear
+2026-12-26,Up,383,3,ECR 15565,ECR,ECR 15565,6,DNEMU,PF-4,08:33,08:33,2026-12-26,08:55,PTNR,,yes,reading unclear
+2026-12-26,Down,389,3,14737,Train,BNW-TKJ (unclear),1,1,PF-1,08:34,08:35,2026-12-26,08:45,DKZ,,yes,reading unclear
+2026-12-26,Up,382,3,65084,Train,unclear,8,UPDAL,,08:40,08:40,2026-12-26,08:48,SSB,,yes,reading unclear
+2026-12-26,Down,390,3,14727,Train,TKJ (unclear),5,UPEMU,PF-3,08:40,08:46,2026-12-26,09:08,DKZ,,yes,reading unclear
+2026-12-26,Up,384,3,ECR 64053,ECR,ECR 64053 (unclear),3,3,,08:48,08:49,2026-12-26,09:00,SSB,,yes,reading unclear
+2026-12-26,Up,386,3,14342,Train,unclear,3,3,,08:56,09:01,2026-12-26,09:12,SSB,,yes,reading unclear
+2026-12-26,Up,385,3,HTPP-IBBM,Train,HTPP-IBBM (unclear),8,UPDAL,,09:05,09:05,2026-12-26,09:29,DUK,,yes,reading unclear
+2026-12-26,Up,387,3,12250,Train,JSM-SSB (unclear),8,UPDAL,,09:15,09:15,2026-12-26,09:25,SSB,,yes,reading unclear
+2026-12-26,Down,391,3,60672,Train,DUS-GDC (unclear),7,DNDAL,,09:16,09:16,2026-12-26,09:25,PTNR,,yes,reading unclear
+2026-12-26,Up,388,3,12235,Train,"20762 also written, coupled DSL loco",8,UPDAL,,09:28,09:28,2026-12-26,09:32,SSB,,yes,reading unclear
+2026-12-26,Down,392,3,54424,Train,unclear,2,2,,09:30,09:30,2026-12-26,09:36,DKZ,,yes,reading unclear
+2026-12-26,Up,389,3,64111,Train,KRB-SSB (unclear),4,4,PF-2,09:37,09:53,2026-12-26,10:00,SSB,,yes,reading unclear
+2026-12-26,Down,393,3,64912,Train,JIND-NDLS (unclear),1,1,PF-1,09:54,09:55,2026-12-26,10:06,DKZ,,yes,reading unclear
+2026-12-26,Up,390,3,19565,Train,OKHA (unclear),8,UPDAL,,10:03,10:03,2026-12-26,10:20,DUK,SSB also written,yes,reading unclear
+2026-12-26,Down,394,3,00199,Train,unclear,5,UPEMU,PF-3,10:11,10:11,2026-12-26,10:26,DKZ,,yes,reading unclear
+2026-12-26,Down,395,3,64012,Train,SSB-PWL (unclear),1,1,PF-1,10:21,10:35,2026-12-26,10:54,DKZ,,yes,reading unclear
+2026-12-26,Up,391,4,14030,Train,unclear,6,DNEMU,PF-4,10:28,10:28,2026-12-26,10:35,PTNR,Reached also reads 1029,yes,reading unclear
+2026-12-26,Down,396,4,22486,Train,49162 also written,2,2,,10:28,10:28,2026-12-26,10:34,DKZ,,yes,reading unclear
+2026-12-26,Down,397,4,SPD-TICD,Train,SPD-TICD (unclear),7,DNDAL,,10:41,10:41,2026-12-26,10:50,PTNR,,yes,reading unclear
+2026-12-26,Up,392,4,ECR 12129,ECR,ECR 12129 (unclear),6,DNEMU,PF-4,10:44,10:44,2026-12-26,10:58,PTNR,"Red note: OHE disconnection 1035 to 1050 at 92 A/B for maintenance, reconnected 1050",yes,reading unclear
+2026-12-26,Down,398,4,14014,Train,"PRYJ, 22488 also written (unclear)",2,2,,10:57,10:57,2026-12-26,11:09,DKZ,,yes,reading unclear
+2026-12-26,Up,393,4,64915,Train,NDLS-JIND (unclear),4,4,PF-2,11:15,11:16,2026-12-26,11:28,SSB,,yes,reading unclear
+2026-12-26,Up,394,4,64071,Train,unclear,8,UPDAL,,11:25,11:29,2026-12-26,11:58,SSB,,yes,reading unclear
+2026-12-26,Down,399,4,HEY-FNSG,Train,HEY-FNSG (unclear),7,DNDAL,,11:27,11:27,2026-12-26,11:35,PTNR,,yes,reading unclear
+2026-12-26,Down,400,4,20424,Train,unclear,7,DNDAL,,11:41,11:41,2026-12-26,11:48,PTNR,,yes,reading unclear
+2026-12-26,Up,395,4,15305,Train,DLI-KOK (unclear),3,3,,11:52,11:59,2026-12-26,12:04,SSB,,yes,reading unclear
+2026-12-26,Up,397,4,ECR,ECR,ECR (number unclear),6,DNEMU,PF-4,12:02,12:02,2026-12-26,12:11,PTNR,,yes,reading unclear
+2026-12-26,Up,396,4,74508,Train,BPP-JMB (unclear),8,UPDAL,,12:03,12:03,2026-12-26,12:23,DUK,,yes,reading unclear
+2026-12-26,Down,401,4,54032,Train,unclear,1,1,PF-1,12:14,12:15,2026-12-26,12:24,DKZ,,yes,reading unclear
+2026-12-26,Up,398,4,ECR 74004,ECR,ECR 74004 SSB (unclear),3,3,,12:18,12:27,2026-12-26,12:38,SSB,,yes,reading unclear
+2026-12-26,Up,399,4,20977,Train,unclear,8,UPDAL,,12:26,12:26,2026-12-26,12:37,DUK,,yes,reading unclear
+2026-12-26,Down,402,4,SNL-GHH,Train,SNL-GHH (unclear),7,DNDAL,,12:35,12:35,2026-12-26,12:48,PTNR,,yes,reading unclear
+2026-12-26,Up,400,4,ECR 12475,ECR,ECR 12475 SSB (unclear),3,3,,12:42,12:42,2026-12-26,12:58,SSB,,yes,reading unclear
+2026-12-26,Down,404,4,14332,Train,unclear,2,2,,12:50,12:50,2026-12-26,12:54,DKZ,,yes,reading unclear
+2026-12-26,Down,405,4,16032,Train,unclear,2,2,,13:07,13:07,2026-12-26,13:12,DKZ,,yes,reading unclear
+2026-12-26,Down,403,4,ECR 15565,ECR,ECR 15565,5,UPEMU,PF-3,13:15,13:15,2026-12-26,13:34,DKZ,"Red note: traffic block 1230 to 1310 on DN loop line for maintenance, cancelled 1310",yes,reading unclear
+2026-12-26,Down,406,4,36314,Train,"trial DSL engine, 12485+12457 also written",7,DNDAL,,13:18,13:18,2026-12-26,13:24,PTNR,,yes,reading unclear
+2026-12-26,Up,401,4,32662,Train,FN SSB (unclear),8,UPDAL,,13:24,13:24,2026-12-26,13:35,SSB,,yes,reading unclear
+2026-12-26,Up,402,4,19325,Train,INDB-PTNR (unclear),8,UPDAL,,13:32,13:32,2026-12-26,13:52,DUK,,yes,reading unclear
+2026-12-26,Up,404,4,22479,Train,NDLS-JNK (unclear),8,UPDAL,,13:46,13:46,2026-12-26,13:52,SSB,,yes,reading unclear
+2026-12-26,Up,403,4,65118,Train,KFIQ-ISPH (unclear),8,UPDAL,,14:00,14:00,2026-12-26,14:36,DUK,,yes,reading unclear
+2026-12-26,Up,405,4,12481,Train,DLI-SGNR (unclear),3,3,,14:01,14:01,2026-12-26,14:09,SSB,,yes,reading unclear
+2026-12-26,Down,407,4,12482,Train,SGNR-DLI (unclear),2,2,,14:02,14:02,2026-12-26,14:06,DKZ,,yes,reading unclear
+2026-12-26,Up,406,5,04543,Train,MAO (unclear),8,UPDAL,,14:38,14:38,2026-12-26,,DUK,Next station time not clear,yes,reading unclear
+2026-12-26,Down,408,5,64016,Train,unclear,1,1,PF-1,14:44,14:45,2026-12-26,14:56,DKZ,,yes,reading unclear
+2026-12-26,Down,409,5,60511,Train,SOGE (unclear),7,DNDAL,,14:52,14:52,2026-12-26,14:58,PTNR,,yes,reading unclear
+2026-12-26,Up,407,5,04673,Train,unclear,8,UPDAL,,15:20,15:20,2026-12-26,15:50,DUK,,yes,reading unclear
+2026-12-26,Up,409,5,PSRS-STPB,Train,PSRS-STPB (unclear),8,UPDAL,,15:35,15:35,2026-12-26,15:41,SSB,,yes,reading unclear
+2026-12-26,Up,408,5,ECR 04005,ECR,ECR 04005 BRSQ (unclear),6,DNEMU,PF-4,15:37,15:37,2026-12-26,15:45,PTNR,,yes,reading unclear
+2026-12-26,Down,410,5,15306,Train,ROS-TKD (unclear),2,2,,15:38,15:38,2026-12-26,15:44,DKZ,,yes,reading unclear
+2026-12-26,Up,410,5,14731,Train,DLI (unclear),3,3,,15:54,15:54,2026-12-26,16:01,SSB,Charge relieved at 1600 below this row,yes,reading unclear
+2026-12-26,Down,411,5,PMR4E,Train,PMR4E (unclear),7,DNDAL,,16:07,16:07,2026-12-26,16:12,PTNR,Charge taken over at 1600 above this row,yes,reading unclear
+2026-12-26,Down,412,5,ECR 12667,ECR,"ECR 12667 NDLS, 93781 also written (unclear)",2,2,,16:21,16:23,2026-12-26,16:29,DKZ,DKZ line 2 written in red,yes,reading unclear
+2026-12-26,Up,411,5,14619,Train,FZL (unclear),3,3,,16:31,16:31,2026-12-26,16:39,SSB,,yes,reading unclear
+2026-12-26,Down,413,5,SAR-TIH,Train,V.P. MHD SAR-TIH (unclear),7,DNDAL,,16:36,16:36,2026-12-26,16:47,PTNR,,yes,reading unclear
+2026-12-26,Up,412,5,ECR 20806,ECR,ECR 20806,3,3,,16:48,,,,SSB,"Red note power failure written on this row, sent-on times not readable",yes,reading unclear
+2026-12-26,Down,414,5,12704,Train,NZM (unclear),1,1,PF-1,16:53,16:53,2026-12-26,17:01,DKZ,DKZ line 1 written in red,yes,reading unclear
+2026-12-26,Up,413,5,PYLA-JAT,Train,"PYLA-JAT, 49373 also written (unclear)",8,UPDAL,,17:12,17:24,2026-12-26,17:50,DUK,,yes,reading unclear
+2026-12-26,Down,415,5,12249,Train,unclear,7,DNDAL,,17:20,17:20,2026-12-26,17:29,PTNR,,yes,reading unclear
+2026-12-26,Up,414,5,64013,Train,unclear,4,4,PF-2,17:22,17:26,2026-12-26,17:35,SSB,,yes,reading unclear
+2026-12-26,Down,416,5,64018,Train,NDLS (unclear),1,1,PF-1,17:32,17:51,2026-12-26,18:00,DKZ,DKZ line 5 written in red,yes,reading unclear
+2026-12-26,Up,415,5,PSRS,Train,PSRS-8993 (unclear),8,UPDAL,,17:33,17:38,2026-12-26,17:45,SSB,,yes,reading unclear
+2026-12-26,Down,417,5,20958,Train,41770 also written,7,DNDAL,,17:47,17:47,2026-12-26,17:54,PTNR,,yes,reading unclear
+2026-12-26,Down,418,5,BME,Train,"unclear, near 41770",7,DNDAL,,18:04,18:04,2026-12-26,18:11,PTNR,,yes,reading unclear
+2026-12-26,Down,419,5,ECR 64102,ECR,ECR 64102 (unclear),2,2,,18:14,18:43,2026-12-26,18:54,DKZ,DKZ line 5 written in red,yes,reading unclear
+2026-12-26,Up,416,5,15909,Train,unclear,4,4,PF-2,18:16,18:16,2026-12-26,18:25,SSB,,yes,reading unclear
+2026-12-26,Down,420,5,ECR 20806,ECR,ECR 20806 NDLS (unclear),6,DNEMU,PF-4,18:16,18:16,2026-12-26,18:38,DKZ,"From line 6 written in red, DKZ line 4; arrival not written",yes,reading unclear; line not allowed towards DKZ by connection table
+2026-12-26,Down,422,6,64493,Train,unclear,1,1,PF-1,18:25,19:09,2026-12-26,19:20,DKZ,"Left and right halves of rows paired by time, uncertain; DKZ line 2 in red",yes,reading unclear
+2026-12-26,Up,417,6,64015,Train,PWL-SSB (unclear),4,4,PF-2,18:27,18:29,2026-12-26,18:40,SSB,,yes,reading unclear
+2026-12-26,Down,421,5,20978,Train,CDG-ALL (unclear),7,DNDAL,,18:28,18:28,2026-12-26,18:35,PTNR,,yes,reading unclear
+2026-12-26,Down,423,6,TKD,Train,unclear,7,DNDAL,,18:40,18:40,2026-12-26,18:55,PTNR,,yes,reading unclear
+2026-12-26,Up,418,6,54423,Train,unclear,3,3,,18:53,18:53,2026-12-26,19:00,SSB,"Circled line looks like 5 or 3, read as 3",yes,reading unclear
+2026-12-26,Down,424,6,54441,Train,51024 also written,1,1,PF-1,18:59,19:48,2026-12-26,19:58,DKZ,"Left and right halves paired by time, uncertain",yes,reading unclear
+2026-12-26,Down,425,6,SOH,Train,unclear,7,DNDAL,,19:02,19:02,2026-12-26,19:19,PTNR,,yes,reading unclear
+2026-12-26,Up,420,6,14728,Train,TKJ (unclear),6,DNEMU,PF-4,19:08,19:09,2026-12-26,19:14,PTNR,,yes,reading unclear
+2026-12-26,Up,419,6,SFPS,Train,SFPS (unclear),8,UPDAL,,19:11,19:11,2026-12-26,19:21,SSB,,yes,reading unclear
+2026-12-26,Down,426,6,64910,Train,unclear,5,UPEMU,PF-3,19:17,20:05,2026-12-26,20:19,DKZ,"Left and right halves paired by time, uncertain; DKZ line 4 in red",yes,reading unclear
+2026-12-26,Up,421,6,ECR 00491,ECR,ECR 00491 (unclear),6,DNEMU,PF-4,19:20,19:20,2026-12-26,19:28,PTNR,,yes,reading unclear
+2026-12-26,Down,427,6,ECR 74041,ECR,ECR 74041,2,2,,19:30,20:29,2026-12-26,20:38,DKZ,"Left and right halves paired by time, uncertain",yes,reading unclear
+2026-12-26,Up,422,6,14738,Train,unclear,4,4,PF-2,19:32,19:33,2026-12-26,19:43,SSB,,yes,reading unclear
+2026-12-26,Up,423,6,54035,Train,unclear,4,4,PF-2,20:05,20:06,2026-12-26,20:15,SSB,,yes,reading unclear
+2026-12-26,Down,428,6,24410,Train,32661 also written,7,DNDAL,,20:07,20:23,2026-12-26,20:51,PTNR,"Left and right halves paired by time, uncertain",yes,reading unclear
+2026-12-26,Up,424,6,34357,Train,HPS3 (unclear),8,UPDAL,,20:08,20:08,2026-12-26,20:50,DUK,,yes,reading unclear
+2026-12-26,Up,425,6,ECR 00442,ECR,ECR 00442 (unclear),8,UPDAL,,20:23,20:23,2026-12-26,20:40,SSB,,yes,reading unclear
+2026-12-26,Down,429,6,19308,Train,unclear,7,DNDAL,,20:23,20:37,2026-12-26,20:45,PTNR,,yes,reading unclear
+2026-12-26,Up,426,6,42219,Train,42203 also written,8,UPDAL,,20:44,20:49,2026-12-26,21:00,SSB,,yes,reading unclear
+2026-12-26,Down,430,6,SHL,Train,unclear,7,DNDAL,,20:50,20:52,2026-12-26,21:04,PTNR,,yes,reading unclear
+2026-12-26,Up,427,6,64931,Train,unclear,4,4,PF-2,20:58,21:01,2026-12-26,21:07,SSB,,yes,reading unclear
+2026-12-26,Down,431,6,43990,Train,MBRD-ATLP (unclear),7,DNDAL,,21:05,21:05,2026-12-26,21:23,PTNR,,yes,reading unclear
+2026-12-26,Down,432,6,32388,Train,unclear,7,DNDAL,,21:10,21:10,2026-12-26,21:18,PTNR,,yes,reading unclear
+2026-12-26,Up,428,6,TKD SSB,Train,TKD-SSB (unclear),8,UPDAL,,21:14,21:14,2026-12-26,21:25,SSB,,yes,reading unclear
+2026-12-26,Down,433,6,14341,Train,"BDN (unclear), 42303 also written",2,2,,21:31,21:31,2026-12-26,21:40,DKZ,,yes,reading unclear
+2026-12-26,Down,434,6,CF-10,Train,unclear,7,DNDAL,,21:39,21:39,2026-12-26,21:45,PTNR,,yes,reading unclear
+2026-12-26,Up,429,6,18237,Train,unclear,8,UPDAL,,21:45,21:45,2026-12-26,22:10,DUK,,yes,reading unclear
+2026-12-26,Down,435,6,14118,Train,unclear,2,2,,22:08,22:12,2026-12-26,22:18,DKZ,,yes,reading unclear
+2026-12-26,Down,436,6,12486,Train,unclear,2,2,,22:15,22:15,2026-12-26,22:27,DKZ,,yes,reading unclear
+2026-12-26,Up,431,6,74011,Train,unclear,4,4,PF-2,22:27,22:28,2026-12-26,22:36,SSB,,yes,reading unclear
+2026-12-26,Up,432,6,22401,Train,DEE (unclear),3,3,,22:42,22:42,2026-12-26,23:00,DUK,,yes,reading unclear
+2026-12-26,Down,437,6,54024,Train,unclear,1,1,PF-1,22:45,22:46,2026-12-26,22:55,DKZ,,yes,reading unclear
+2026-12-26,Up,433,6,12455,Train,DEE-BCN (unclear),3,3,,22:53,22:53,2026-12-26,23:00,SSB,,yes,reading unclear
+2026-12-26,Up,430,6,PSRS-SFPS,Train,PSRS-SFPS (unclear),8,UPDAL,,23:05,23:05,2026-12-26,23:10,SSB,Entered section 2203,yes,reading unclear
+2026-12-26,Up,434,7,ECR 44624,ECR,ECR 44624 (unclear),8,UPDAL,,23:32,23:32,2026-12-26,23:50,SSB,,yes,reading unclear
+2026-12-26,Down,438,7,65084,Train,TKD (unclear),7,DNDAL,,23:33,23:33,2026-12-26,23:40,PTNR,,yes,reading unclear
+2026-12-26,Down,439,7,12536,Train,unclear,2,2,,23:51,23:57,2026-12-26,00:05,DKZ,"Red note in remarks, not readable",yes,reading unclear
+2026-12-26,Up,436,7,19803,Train,KOTA (unclear),8,UPDAL,,23:59,23:59,2026-12-26,00:05,SSB,"Relieved at 2400 below this row, next station time may be on 27 Dec",yes,reading unclear
+2026-12-27,Up,435,7,SSO-SPS,Train,SSO-SPS (unclear),8,UPDAL,,00:14,00:14,2026-12-27,00:30,SSB,Entered section 2358,yes,reading unclear
+2026-12-27,Down,441,7,ECR 74302,ECR,ECR 74302 (unclear),2,2,,00:35,00:35,2026-12-27,00:41,DKZ,,yes,reading unclear
+2026-12-27,Down,440,7,12846,Train,133M-JAPI (unclear),7,DNDAL,,00:36,00:36,2026-12-27,01:15,PTNR,Charge taken over at 2400 above this row,yes,reading unclear
+2026-12-27,Up,437,7,64019,Train,SSB-PWL (unclear),4,4,PF-2,00:43,00:44,2026-12-27,01:00,SSB,,yes,reading unclear
+2026-12-27,Up,438,7,DEC E/BOX,Train,DEC E/Box SPR (unclear),8,UPDAL,,01:05,01:05,2026-12-27,01:20,SSB,,yes,reading unclear
+2026-12-27,Down,442,7,42470,Train,EIC PWR (unclear),7,DNDAL,,01:17,01:17,2026-12-27,01:30,PTNR,,yes,reading unclear
+2026-12-27,Down,443,7,49603,Train,"AES-JRNA, 63829 also written (unclear)",2,2,,01:37,01:37,2026-12-27,01:45,DKZ,"Red note on right, not readable",yes,reading unclear
+2026-12-27,Down,444,7,61199,Train,M-AST E/Box (unclear),7,DNDAL,,01:42,01:42,2026-12-27,01:50,PTNR,,yes,reading unclear
+2026-12-27,Down,445,7,30182,Train,"TI (unclear), 37040 also written",2,2,,01:52,01:52,2026-12-27,02:02,DKZ,,yes,reading unclear
+2026-12-27,Up,439,7,24466,Train,TKD E/Box ANDI (unclear),8,UPDAL,,02:43,02:43,2026-12-27,03:00,DUK,,yes,reading unclear
+2026-12-27,Up,440,7,T20 MACHINE,Train,T20 machine (unclear),3,3,,02:57,02:57,2026-12-27,03:22,SSB,,yes,reading unclear
+2026-12-27,Down,446,7,ASAN E/BOX,Train,ASAN E/Box w/o TKD,7,DNDAL,,03:13,03:13,2026-12-27,03:23,PTNR,,yes,reading unclear
+2026-12-27,Down,447,7,42203,Train,"SSB-NM-GGN (unclear), 42219 also written",7,DNDAL,,03:26,03:26,2026-12-27,03:42,PTNR,,yes,reading unclear
+2026-12-27,Up,441,7,12137,Train,CSMT-FZR,3,3,,03:31,03:31,2026-12-27,03:38,SSB,,yes,reading unclear
+2026-12-27,Down,448,7,22480,Train,unclear,2,2,,03:39,03:39,2026-12-27,03:44,DKZ,,yes,reading unclear
+2026-12-27,Up,442,7,31381,Train,PSRS-STPB,3,3,,03:44,03:44,2026-12-27,03:55,SSB,,yes,reading unclear
+2026-12-27,Down,449,7,27003,Train,ASE-HPCN (unclear),7,DNDAL,,03:55,03:55,2026-12-27,04:08,PTNR,,yes,reading unclear
+2026-12-27,Up,443,7,28004,Train,GUNA-AMBALA (unclear),8,UPDAL,,04:00,04:00,2026-12-27,,DUK,Next station time not clear,yes,reading unclear
+2026-12-27,Up,444,7,41126,Train,"TI EN SSB, 27311 also written (unclear)",8,UPDAL,,04:20,04:20,2026-12-27,04:40,SSB,,yes,reading unclear
+2026-12-27,Down,450,7,42406,Train,STPB CR E/Box,7,DNDAL,,04:27,04:27,2026-12-27,04:35,PTNR,,yes,reading unclear
+2026-12-27,Down,451,7,12266,Train,JAT-DEE (unclear),3,3,,04:46,04:46,2026-12-27,04:52,DEE,,yes,reading unclear
+2026-12-27,Up,445,7,54005,Train,unclear,4,4,PF-2,04:58,04:59,2026-12-27,05:08,SSB,,yes,reading unclear
