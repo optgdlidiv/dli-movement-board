@@ -53,6 +53,10 @@ work = [
  ('2026-12-24', 'ECR movement', 'ECR 22430 DLI came Up 01:24 and stabled on line 4 (power 22945). ECR 15658 came Up 14:19, stabled and left Down to DLI 17:50. ECR 22492? DLI left Down 18:23 (possibly the 22430 rake). ECR RCKN left Down to NDLS 19:40 (destination changed from DLI). ECR LDH/HWH came Down line 3 at 23:26 and stayed.', 3, 'yes'),
  ('2026-12-24', 'Signal note', 'Up signal C-2 calling-on disconnected about 10:25 to 10:50 and reconnected 10:50 (Up page 2, reading unclear).', 2, 'yes'),
  ('2026-12-24', 'Note', 'MATS clear at 10:40 (Down page 2).', 2, 'yes'),
+ ('2026-12-26', 'Shift handover', 'Sunil Kumar SM/SZM relieved at 08:00, relieved by next SM/SZM (name not legible); 16:10 relieved, Singh SM/SZM on duty; 23:30 Sunil Kumar SM/SZM on duty again (scan of 26 Dec 2026).', 2, 'yes'),
+ ('2026-12-26', 'ECR movement', 'ECR 15658 came Up line 4 at 09:01 and stabled, sent Down to DLI at 19:17. ECR 14201? DLI Up 08:05. ECR 22491 DLI Up 10:03, then Down line 3 at 17:07 and held until 18:35 (sent to DLI). ECR 14206 Down to DLI 16:00. ECR (SZB, 64470?) Down line 3 08:39, held until 09:19.', 2, 'yes'),
+ ('2026-12-26', 'Track block', 'Down line 2 (T-2) permit for maintenance from 18:20 to 18:40, received back at 18:40 (Down page 3-4 note).', 3, 'yes'),
+ ('2026-12-26', 'Note', 'Down 12926 ASR-BDTS has an earlier entry about 16:00 with no times; completed at 16:13.', 3, 'yes'),
  ('2026-12-21', 'Note', 'Hindi note at the top of Up pages: do not use mobile phone during duty.', 3, ''),
 ]
 with open(root/'data/szm_work_items_2026-12-21.csv', 'w', newline='', encoding='utf8') as f:
