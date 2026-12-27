@@ -18,3 +18,9 @@ date,from,to,item,detail,register_page,verify
 2026-12-24,16:00,,Shift handover,"24 Dec about 16:00: SM Sarita Devi off duty, charge to another SM (name read as Hirendra Singh, unclear), page 6.",24-6,yes
 2026-12-25,00:00,,Shift handover,"25 Dec about 00:00: relieved, new SM name unclear (page 11).",24-11,yes
 2026-12-24,,,Data note,"The 11-page scan (serial 14 of 23 Dec to serial 24 of 24 Dec) holds only the Down sheet, pages oldest first, from 23 Dec 23:36 to 25 Dec 01:24. Down rows for 23 Dec 00:08 to 23:36 and all Up sheet rows for 22 to 25 Dec are not in the data.",24-1,yes
+2026-12-26,00:00,,Shift handover,"26 Dec about 00:00: Aditya Pay (SM/SBB, 16-24 shift) handed over to Kunfan Singh (SM), name read from the page, spread 1.",27-1,yes
+2026-12-26,08:04,,Shift handover,"26 Dec about 08:00: Kunfan Singh relieved, new SM name unclear (Up spread 2, Down page 8).",27-2L,yes
+2026-12-26,16:00,,Shift handover,"26 Dec 16:00: relieved, Aditya Pay SM/SBB (16-24) on duty (Up spread 4, Down page 10).",27-4L,yes
+2026-12-26,08:05,04:55,Traffic block,"Message 469/12 (27 Dec 08:05 to 04:55) and others: blocks on SBB yard lines for rail change and welding work, noted at the bottom of Up spread 2 and on spreads 3 to 5 (message numbers 351/RK/2026, UK/194/26, G/153/12/26, AK/1426/26, AS/202/26). Exact line numbers not read.",27-2R,yes
+2026-12-26,23:35,,Traffic block,"Traffic block message UF/198/26 cancelled at 23:35 (Down page 13).",27-13,yes
+2026-12-27,,,Data note,"SBB scan of 13 pages (file named 26-12-2026): spreads 1-5 hold the Up sheet (left half GZB line III, right half GZB line IV) from 25 Dec 23:10 to 27 Dec 00:42, pages 6-13 hold the Down sheet from 26 Dec 00:04 to 27 Dec 00:54. Still missing: Down rows 25 Dec 01:24 to 26 Dec 00:00 and Up rows 22 Dec to 25 Dec 23:10.",27-1,yes
