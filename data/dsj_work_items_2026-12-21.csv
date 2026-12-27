@@ -65,3 +65,9 @@ date,from,to,item,detail,register_page,verify
 2026-12-25,21:42,,Person on track report,Down sheet remark on the 21:42 train: TM reported an unknown person lying on the track near km 9/16 (page 7).,7,yes
 2026-12-25,23:00,,Shift handover,Prashant Singh off duty at 23:00. Raman Kumar (SM DSJ) on duty at 23:00 (page 7).,7,
 2026-12-26,00:30,,Night patrolling,"Night patrolling team arrived 00:30 (Tarun and Dilwan, RM 8/0 to 8/0, unclear). Second entry at 02:40, Tarun and Dilwan km 8/0 to 6/0 (page 7).",7,yes
+2026-12-26,08:00,,Shift handover,"26 Dec: Raman Kumar (SM DSJ) off duty at 08:00. Naveen Chand Pandey (SM/DSJ) took over at 08:00.",8,
+2026-12-26,16:00,,Shift handover,"26 Dec: Naveen Chand Pandey relieved at 16:00 by Prashant Singh (SM/DSJ).",9,
+2026-12-26,23:00,,Shift handover,"26 Dec: Prashant Singh off duty at 23:00. Raman Kumar (SM DSJ) on duty at 23:00.",10,
+2026-12-27,00:10,00:40,Track disconnection,"Disconnection of track no. 88AT allowed 00:10 to 00:40, reconnection received 00:40. Patrolling started by patrolmen Diwan and Tarun, km 8/0 to 6/? (page 10).",10,yes
+2026-12-27,00:45,01:15,Track disconnection,"Disconnection of track no. 88BT allowed 00:45 to 01:15, reconnection received 01:15 (page 10).",10,
+2026-12-27,01:20,01:50,Track disconnection,"Disconnection of SH No. 46 allowed 01:20 to 01:50, reconnection received 01:50 (Down sheet, page 10).",10,

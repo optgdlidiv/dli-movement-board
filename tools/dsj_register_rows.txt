@@ -356,3 +356,66 @@ D|2026-12-26|7|44400|SSB-TKD pilot (unclear)|3|0303|0307|0253|second number 3351
 D|2026-12-26|7|ECR 12441|ECR 12441 to NDLS|3|0333|0337|0324|number 1777864 in remark (unclear)|
 D|2026-12-26|7|PCRG-ICDK|PCRG-ICDK to TKD (no number)|3|0345|0349|0332|Entered 03:32, arrival 03:45|v
 D|2026-12-26|7|38587|SOG E/BOX CR to TKD (unclear)|3|0430|0434|0419|second number 38255|v
+U|2026-12-26|8|28606|BSPS-DDL+CDG (unclear)|2|0503|0508|0456||v
+U|2026-12-26|8|49089|TKD-HMELK SPR (unclear)|2|0646|0650|0637|second number cut off at page edge|v
+U|2026-12-26|8|20483|20483 SEY-FZR|1|0730|0740|0724|number 30788 in remark|
+U|2026-12-26|8|ECR 00199|Deccan Odyssey 00199 terminated at DSJ 07:45, rake sent on to DLI as ECR 09:09|1|0745|0909|0736|number 32987 and 37987 written on the two rows. Arrival row and ECR despatch row merged|
+U|2026-12-26|8|32329|HTPP-JBBM DUK (remark number cut off at page edge)|2|0807|0811|0800||v
+U|2026-12-26|8|38109|SKJ-FN|2|0838|0842|0832||
+U|2026-12-26|8|70720|PYGIA-JGPI (unclear), second number 70569|2|1016|1020|1010|remark 7|v
+U|2026-12-26|8|BPP-UMB|BPP-UMB VP-NO 508 A-class ODC (unclear)|3|1134|1138|1126|line cell reads 3 but Up trains do not use line 3. Remark number cut off|v
+U|2026-12-26|8|ECR 54424|ECR 54424 to PTNR (unclear)|2|1229|1233|1205|arrival 12:29 against entry 12:05, second number 64503|v
+D|2026-12-26|8|22986|ASE-BPAU to TKD|3|0529|0533|0518|second number 25066 (unclear)|
+D|2026-12-26|8|28408|STPB E/BOX to TKD|3|0549|0554|0540|second number 42068 (unclear)|
+D|2026-12-26|8|TOWER WAGON TKJ|Tower wagon to TKJ|3|0609|0612|0603||
+D|2026-12-26|8|ECR 20155|ECR 20155 to TKD|3|0619|0623|0610|despatch cell is written 06:13, taken as 06:23|v
+D|2026-12-26|8|65023|MS2-KOTA to TKD (unclear)|3|0652|0656|0642||v
+D|2026-12-26|8|43911|C/E engine to NDLS|3|0724|0728|0718|second number 41721|
+D|2026-12-26|8|28052|STPB E/BOX for long run to TKD|3|0743|0747|0734|second number 28241|
+D|2026-12-26|8|33484|STRV E/BOX to TKD yard (unclear)|3|0833|0837|0821||v
+D|2026-12-26|8|60642|DHURI-GDG to TKD|3|0949|0955|0943||
+D|2026-12-26|8|ECR 04087|ECR 04087 FDG to TKD (unclear)|3|1004|1008|0958|number 35034 in description, remark 197186|v
+D|2026-12-26|8|30520|E/engine to NDLS|3|1023|1027|1016||
+D|2026-12-26|8|49162|STD-TICD (unclear)|3|1113|1117|1107||v
+D|2026-12-26|8|ECR 12429|ECR 12429 Delhi area, stabled line 4 ('24 M OVER' written), despatched to NDLS 16:59 (page 9)|4|1135|1659|1125|Arrival page 8, despatch on page 9 Down row 'ECR 12429 NDLS'. Remark 173875|
+D|2026-12-26|8|32635|HEY-FNSG to TKD|3|1207|1220|1157|despatch read 12:20 against line clear 12:25|v
+D|2026-12-26|8|20424|20424 FZR-SEY|1|1213|1222|1202|number 37846|
+U|2026-12-26|9|19325|19325 INDB-ASR via DUK (diverted)|1|1252|1301|1246|remark Div|
+U|2026-12-26|9|65718|KFIG-ICPM (unclear)|2|1311|1315|1305||v
+U|2026-12-26|9|04543|04543 MAO-CDG|1|1334|1344|1327|number 39407 in description|
+U|2026-12-26|9|ECR 12581|ECR 12581 Delhi area for PTNR|2|1423|1427|1417|second number 39421|
+U|2026-12-26|9|04673|04673 BL-CIA (unclear)|1|1440|1449|1431|arrival cell reads 13:40, taken as 14:40. Number 37586|v
+U|2026-12-26|9|ECR 40072|ECR Maharaja Express DLI to DEE, despatched 14:40 (arrival not on this row)|6|1440||1430|Arrival cells hold 40072 + 40011 and (22:44). Probably the Maharaja Express ECR stabled at DSJ since 23 Dec 16:35 (row 00240), so this likely closes it|v
+U|2026-12-26|9|91540|PSAI-STPV GN crack (second number 31037)|2|1505|1509|1458|remark 10|
+U|2026-12-26|9|49313|PYCA-JAT DUK|2|1618|1621|1612||
+U|2026-12-26|9|65212|PSRS-STPB GN crack|2|1648|1651|1642||
+U|2026-12-26|9|43890|MBMB-ATLP DUK|2|1715|1718|1710|second number 43863|
+U|2026-12-26|9|60248|SJQ-STPB GN crack|2|1835|1838|1828|despatch cell reads 18:28, taken as 18:38|v
+U|2026-12-26|9|ECR 00412|00412 Buddhist Special arrived 19:08 (terminated), rake sent to SSB as ECR 19:43|1|1908|1943|1902|number 39343. Arrival row and ECR row merged|
+U|2026-12-26|9|34351|PPBG-NPSS DUK|2|1930|1935|1925||
+D|2026-12-26|9|70865|Coaching pilot to NZM (unclear)|3|1235|1239|1227|remark 316479 unclear|v
+D|2026-12-26|9|36374|Engine to TKD (unclear), second number 12485|3|1355|1359|1347||v
+D|2026-12-26|9|ECR 54624|ECR 54624 to NDLS|3|1448|1452|1442|despatch cell reads 14:42, taken as 14:52|v
+D|2026-12-26|9|60771|SOG E/BOX to TKD (number unclear)|3|1522|1526|1515||v
+D|2026-12-26|9|ECR 14005|ECR 4005 arrived from BRSQ 16:27 (line 6), sent back to BRSQ on Up sheet 17:26 as ECR 14005|6|1627|1726|1605|Assumed same rake (4005 vs 14005). Despatch on page 9 Up sheet|v
+D|2026-12-26|9|ECR 12581|ECR 12581 Delhi area|3|1632|1635|1620|remark numbers unclear|
+D|2026-12-26|9|42346|PMRG E/BOX to TKD|3|1638|1641|1630|second number 42676|
+D|2026-12-26|9|BP 513|BP No 513 MNJ-BAB A-class ODC to TKD|3|1710|1724|1702|red note: 33378 as per TM (unclear)|v
+D|2026-12-26|9|20958|20958 HSR-INDB SF Exp|1|1814|1823|1807|number 30599|
+D|2026-12-26|9|41770|BXC E/BOX to TKD|3|1842|1845|1832||
+D|2026-12-26|9|39265|PMRG E/BOX to TKD|3|1919|1922|1912||
+D|2026-12-26|9|51024|SPG E/BOX to TKD|3|1930|1933|1925||
+U|2026-12-26|10|40058|Engine to DEE for Maharaja Express (unclear)|2|1959|2002|1945|second number 40201|v
+U|2026-12-26|10|32573|TKD-EBCBFG-NLH GN crack (unclear)|2|2021|2024|2016|second number 32497|v
+U|2026-12-26|10|18237|18237 BSP-ASR Exp|1|2113|2121|2102|number 30301 (unclear)|
+U|2026-12-26|10|PSRS-STPB|PSRS-STPB GN (number cut off)|2|2151|2154|2145||v
+U|2026-12-26|10|BED-FN|BED-FN (number cut off)|2|2224|2227|2218||v
+U|2026-12-26|10|44422|STQ-STPB|2|2316|2320|2308||
+U|2026-12-26|10|65197|BVH-PDLL|2|2350|2354|2344||
+U|2026-12-27|10|24466|TKD-E/BCN-ANDI, second number 23986|2|0040|0043|0036||
+U|2026-12-27|10|PWL-JBPJ|PWL-JBPJ HRE (number cut off)|2|0137|0141|0125||v
+D|2026-12-26|10|ECR 00197|ECR 00197 Deccan Odyssey DLI to DSJ, then 00197 Deccan Odyssey ex DSJ to SMM via TKD/MTJ|1|1955|2105|1945|Arrival row and despatch row merged|
+D|2026-12-26|10|19308|19308 UHL-INDB via TKD|1|2134|2140|2117|arrival cell reads 21:30 or 21:34|v
+D|2026-12-26|10|42303|STPB E/BOX to TKD|3|2146|2150|2135|second number 32388 may belong to the row above|
+D|2026-12-26|10|C/T WAGON|C/T wagon to NZM|3|2202|2205|2156||
+D|2026-12-27|10|15084|STD-JSLS to TKD|3|0003|0007|2354|entered section 23:54 on 26 Dec, arrived 00:03 on 27 Dec|
