@@ -209,4 +209,73 @@ date,sheet,sn,page,train,type,description,line,platform,code,arrive,depart,depar
 2026-12-25,Down,125,25-6,SOGI-EBox,Train,SOG? E/Box v/TKD goods,3,,,22:53,22:54,2026-12-25,22:51,,,DSJ,33224,yes,reading unclear
 2026-12-25,Up,84,25-7,L/E,Engine,Light engine PTNR for 00442,2,,,23:58,00:03,2026-12-26,23:47,,,PTNR,27379,yes,reading unclear
 2026-12-26,Up,85,25-7,PYALA-LLU,Train,PYALA-LLU v/dur goods,2,,,00:31,00:32,2026-12-26,00:29,,,PTNR,60280,yes,reading unclear
-2026-12-26,Up,86,25-7,JND-MTSS,Train,JND-MTSS v/c goods (row cut off at page edge),2,,,01:36,,,01:34,,,PTNR,31098,yes,reading unclear; departure missing
+2026-12-26,Down,126,26-1,BCM,Train,BCM group of MLC for SBB,3,,,00:37,00:39,2026-12-26,00:35,,,DSJ,70779,yes,reading unclear
+2026-12-26,Down,127,26-1,ECR BTMW,ECR,"BTMW-ECR BRSQ (stabled 02:00, LP Abhishek TKD)",4,PF-2,,01:32,,,01:26,,,DSJ,44441,yes,reading unclear; departure missing
+2026-12-26,Up,86,25-7,JND-MTSS,Train,JND-MTSS v/c goods,2,,,01:36,01:37,2026-12-26,01:34,,,PTNR,31098,yes,reading unclear
+2026-12-26,Down,128,26-1,ASE-APLP,Train,ASE-APLP v/UZB goods,3,,,02:00,02:01,2026-12-26,01:58,,,DSJ,31535,yes,reading unclear
+2026-12-26,Up,87,26-1,NDT-ICDP,Train,NDT-ICDP v/dur goods,2,,,02:20,02:21,2026-12-26,02:17,,,PTNR,38871,yes,reading unclear
+2026-12-26,Down,129,26-1,SSB-TKD,Train,SSB-TKD pilot 24+1,3,,,02:49,02:49,2026-12-26,02:43,,,DSJ,44400 33516,yes,reading unclear
+2026-12-26,Down,130,26-1,ECR 12441,ECR,ECR 12441 HDLS,3,,,03:17,03:18,2026-12-26,03:15,,,DSJ,,yes,reading unclear
+2026-12-26,Down,131,26-1,PCRG-ICDK,Train,PCRG-ICDK v/TKD goods,3,,,03:30,03:31,2026-12-26,03:25,,,DSJ,,yes,reading unclear
+2026-12-26,Down,132,26-1,SOM-EBox,Train,SOM-E/Box CR v/TKD goods,3,,,04:14,04:16,2026-12-26,04:12,,,DSJ,38755 38587,yes,reading unclear
+2026-12-26,Up,88,26-1,ECR 19019,ECR,ECR 19019 BRSQ (stabled on line 1 from 04:38 until 13:20),1,PF-1,,04:38,,,04:32,,,PTNR,37217,yes,reading unclear; departure missing
+2026-12-26,Up,89,26-1,20957,Train,20957 INDB-HSR Exp,2,,,04:57,04:58,2026-12-26,04:56,,,PTNR,,yes,reading unclear
+2026-12-26,Up,90,26-1,BSPC-DDL,Train,BSPC-DDL+CDN goods,2,,,05:12,05:13,2026-12-26,05:10,,,PTNR,28600,yes,reading unclear
+2026-12-26,Down,133,26-1,ASE-BPRN,Train,ASE-BPRN v/TKD goods,3,,,05:14,05:15,2026-12-26,05:12,,,DSJ,23981 23446,yes,reading unclear
+2026-12-26,Down,134,26-1,STPB-EBox,Train,STPB-E/Box v/TKD goods,3,,,05:34,05:36,2026-12-26,05:30,,,DSJ,38408,yes,reading unclear
+2026-12-26,Up,91,26-1,TKD-AMEL,Train,TKD-AMEL v/SPR goods,2,,,05:58,05:59,2026-12-26,05:56,,,PTNR,49089,yes,reading unclear
+2026-12-26,Down,135,26-1,T-wagon,Train,T-wagon TKJ,3,,,05:59,06:00,2026-12-26,05:57,,,DSJ,,yes,reading unclear
+2026-12-26,Down,136,26-1,ECR 20155,ECR,ECR 20155 TKD,3,,,06:06,06:07,2026-12-26,06:04,,,DSJ,,yes,reading unclear
+2026-12-26,Down,137,26-1,MSZ-KOTA,Train,MSZ-KOTA v/TKD goods,3,,,06:37,06:38,2026-12-26,06:36,,,DSJ,65023,yes,reading unclear
+2026-12-26,Down,138,26-1,Couple,Engine,Couple engines for NDLS,3,,,07:14,07:15,2026-12-26,07:12,,,DSJ,,yes,reading unclear
+2026-12-26,Down,139,26-2,STPB-EBox,Train,STPB-E/Box for LH goods,3,,,07:31,07:32,2026-12-26,07:29,,,DSJ,28052,yes,reading unclear
+2026-12-26,Up,92,26-2,20423,Train,20423 (SEF-F2P?) Exp,2,,,07:44,07:45,2026-12-26,07:42,,,PTNR,,yes,reading unclear
+2026-12-26,Down,140,26-2,STPB-EBox,Train,STPB-E/Box TKD for LH goods,3,,,08:16,08:19,2026-12-26,08:14,,,DSJ,32484,yes,reading unclear
+2026-12-26,Up,93,26-2,4TPP-IBBM,Train,4TPP-IBBM goods,2,,,08:17,08:18,2026-12-26,08:15,,,PTNR,22229,yes,reading unclear
+2026-12-26,Up,94,26-2,SKL-FN,Train,SKL-FN goods,2,,,08:50,08:52,2026-12-26,08:47,,,PTNR,38109,yes,reading unclear
+2026-12-26,Up,95,26-2,ECR,ECR,ECR DSJ-DLI (number unclear),1,PF-1,,09:15,09:16,2026-12-26,09:13,,,PTNR,22987,yes,reading unclear
+2026-12-26,Down,141,26-2,DUI-GDG,Train,DUI-GDG v/TKD goods,3,,,09:37,09:40,2026-12-26,09:34,,,DSJ,66042,yes,reading unclear
+2026-12-26,Down,142,26-2,ECR 04088,ECR,ECR 04088 FDB,3,,,09:50,09:52,2026-12-26,09:48,,,DSJ,33034,yes,reading unclear
+2026-12-26,Down,143,26-2,E/L,Engine,E/Le 30520 NDLS,3,,,10:12,10:14,2026-12-26,10:10,,,DSJ,30520,yes,reading unclear
+2026-12-26,Up,96,26-2,PYLA-JBPI,Train,PYLA-JBPI goods,2,,,10:23,10:25,2026-12-26,10:16,,,PTNR,70720,yes,reading unclear
+2026-12-26,Down,144,26-2,STD-TICD,Train,STD-TICD v/TKD goods,3,,,11:03,11:06,2026-12-26,11:00,,,DSJ,,yes,reading unclear
+2026-12-26,Down,145,26-2,ECR 11441,ECR,ECR 11441? B/BO,3,,,11:17,11:20,2026-12-26,11:14,,,DSJ,30381 17385,yes,reading unclear
+2026-12-26,Up,97,26-2,BPP-UMB,Train,BPP-UMB v/SOB goods,2,,,11:42,11:44,2026-12-26,11:40,,,PTNR,,yes,reading unclear
+2026-12-26,Down,146,26-2,HEY-FNSS,Train,HEY-FNSS v/TKD goods,3,,,11:50,11:53,2026-12-26,11:46,,,DSJ,32635,yes,reading unclear
+2026-12-26,Down,147,26-2,20425,Train,20425? DNFXP v/TKD,3,,,11:58,12:00,2026-12-26,11:55,,,DSJ,,yes,reading unclear
+2026-12-26,Down,148,26-2,NZM goods,Train,NZM goods (name unclear),3,,,12:22,12:24,2026-12-26,12:19,,,DSJ,70865,yes,reading unclear
+2026-12-26,Up,98,26-2,ECR 54?24,ECR,ECR 54?24 (number unclear) to PTNR,2,,,12:37,12:38,2026-12-26,12:35,,,PTNR,14583,yes,reading unclear
+2026-12-26,Up,99,26-2,19325,Train,19325 DUK to NDB/ASR,2,,,13:05,13:06,2026-12-26,13:04,,,PTNR,15374,yes,reading unclear
+2026-12-26,Up,100,26-2,ECR 19019,ECR,ECR 19019 for NZM (left line 1 after stabling since 04:38),1,PF-1,,,13:20,2026-12-26,,,yes,PTNR,37217,yes,reading unclear
+2026-12-26,Up,101,26-2,KFIG-ICPH,Train,KFIG-ICPH v/DUK goods,2,,,13:25,13:27,2026-12-26,13:20,,,PTNR,65118,yes,reading unclear
+2026-12-26,Down,149,26-2,DSL-TKD,Train,3 DSL TKD (loco/light formation?),3,,,13:40,13:43,2026-12-26,13:36,,,DSJ,12457,yes,reading unclear
+2026-12-26,Up,102,26-2,04543,Train,04543 MAO-CDG special,2,,,13:50,13:51,2026-12-26,13:48,,,PTNR,,yes,reading unclear
+2026-12-26,Up,103,26-2,ECR 12581,ECR,ECR 12581 DSJ,2,,,14:31,14:32,2026-12-26,14:30,,,PTNR,39421,yes,reading unclear
+2026-12-26,Down,150,26-2,ECR 54424,ECR,ECR 54424 NDLS,3,,,14:37,14:40,2026-12-26,14:34,,,DSJ,14373,yes,reading unclear
+2026-12-26,Up,104,26-2,ECR,ECR,ECR (name unclear) DSJ,2,,,14:45,14:47,2026-12-26,14:41,,,PTNR,40072,yes,reading unclear
+2026-12-26,Up,105,26-2,04673,Train,04673 special (BL-CIA?),2,,,15:00,15:01,2026-12-26,14:55,,,PTNR,27586,yes,reading unclear
+2026-12-26,Down,151,26-2,SOS-EBox,Train,SOS-E/Box v/TKD goods,3,,,15:10,15:12,2026-12-26,15:05,,,DSJ,60511,yes,reading unclear
+2026-12-26,Up,106,26-3,PSRS-STPB,Train,PSRS-STPB GHC goods,2,,,15:13,15:14,2026-12-26,15:12,,,PTNR,31540 31037,yes,reading unclear
+2026-12-26,Down,152,26-3,ECR 4005,ECR,ECR 4005 BRSQ,3,,,15:58,16:00,2026-12-26,15:56,,,DSJ,42447,yes,reading unclear
+2026-12-26,Down,153,26-3,ECR 12581,ECR,ECR 12581 DA for NCT,3,,,16:14,16:16,2026-12-26,16:12,,,DSJ,39421,yes,reading unclear
+2026-12-26,Down,154,26-3,PMRG-EBox,Train,PMRG-E/Box TKD goods,3,,,16:24,16:26,2026-12-26,16:22,,,DSJ,42396 42676,yes,reading unclear
+2026-12-26,Up,107,26-3,PYLA-JAT,Train,PYLA-JAT v/DUK goods for PTNR,2,,,16:30,16:32,2026-12-26,16:28,,,PTNR,49313,yes,reading unclear
+2026-12-26,Down,155,26-3,MHJ-BAB,Train,MHJ-BAB goods (UP no 513),3,,,16:57,16:59,2026-12-26,16:55,,,DSJ,33781,yes,reading unclear
+2026-12-26,Up,108,26-3,PSRS-STPB,Train,PSRS-STPB GIL goods,2,,,16:58,17:00,2026-12-26,16:56,,,PTNR,65212,yes,reading unclear
+2026-12-26,Up,109,26-3,MBMB-ATLP,Train,"MBMB-ATLP goods (30 wagons found jammed, released by TM Sandeep)",2,,,17:28,17:57,2026-12-26,17:25,,,PTNR,43890 43863,yes,reading unclear
+2026-12-26,Up,110,26-3,ECR 4005,ECR,ECR 4005 BRSQ (stabled on line 1 from 18:30),1,PF-1,,17:42,,,17:34,,,PTNR,261581,yes,reading unclear; departure missing
+2026-12-26,Down,156,26-3,20958,Train,20958 Hisar-Indore Exp,3,,,18:02,18:04,2026-12-26,18:00,,,DSJ,,yes,reading unclear
+2026-12-26,Down,157,26-3,BXC-EBox,Train,BXC-E/Box TKD goods,3,,,18:24,18:26,2026-12-26,18:22,,,DSJ,41770,yes,reading unclear
+2026-12-26,Up,111,26-3,SJQ-STPB,Train,SJQ-STPB GIL goods,2,,,18:46,18:48,2026-12-26,18:44,,,PTNR,60248,yes,reading unclear
+2026-12-26,Down,158,26-3,PMRG-EBox,Train,PMRG-E/Box TKD goods,3,,,19:08,19:10,2026-12-26,19:06,,,DSJ,31265,yes,reading unclear
+2026-12-26,Down,159,26-3,SOG-EBox,Train,SOG-E/Box TKD goods,3,,,19:20,19:22,2026-12-26,19:18,,,DSJ,51024,yes,reading unclear
+2026-12-26,Up,112,26-3,PPBG-NBSB,Train,PPBG-NBSB v/DUK goods,2,,,19:40,19:42,2026-12-26,19:35,,,PTNR,34351,yes,reading unclear
+2026-12-26,Down,160,26-3,ECR 00197,ECR,ECR 00197 Delhi (Decon?),3,,,19:40,19:42,2026-12-26,19:38,,,DSJ,,yes,reading unclear
+2026-12-26,Up,113,26-3,ECR 00412,ECR,ECR 00412 Buddhist special 888B,2,,,19:50,19:57,2026-12-26,19:47,,,PTNR,39343,yes,reading unclear
+2026-12-26,Up,114,26-3,Couple,Engine,Couple engines DLS-DEE for Mehsana?,2,,,20:08,20:10,2026-12-26,20:06,,,PTNR,40058,yes,reading unclear
+2026-12-26,Up,115,26-3,TKD-EMBC,Train,TKD-EMBCBFG-NLH GIL goods,2,,,20:30,20:32,2026-12-26,20:28,,,PTNR,32573 32497,yes,reading unclear
+2026-12-26,Down,161,26-3,19300,Train,19300 (Indore? UHL),3,,,20:55,21:12,2026-12-26,20:53,,,DSJ,,yes,reading unclear
+2026-12-26,Up,116,26-3,18237,Train,18237 BSP-ASR Korba Exp?,2,,,21:25,21:28,2026-12-26,21:23,,,PTNR,,yes,reading unclear
+2026-12-26,Down,162,26-3,STPB-EBox,Train,STPB-E/Box TKD goods,3,,,21:30,21:32,2026-12-26,21:28,,,DSJ,32388,yes,reading unclear
+2026-12-26,Down,163,26-3,Couple,Train,Couple T/W NZM,3,,,21:52,21:54,2026-12-26,21:50,,,DSJ,42303,yes,reading unclear
+2026-12-26,Up,117,26-3,PSRS-STPB,Train,PSRS-STPB GIL goods,2,,,22:00,22:01,2026-12-26,21:38,,,PTNR,32870 43393,yes,reading unclear
