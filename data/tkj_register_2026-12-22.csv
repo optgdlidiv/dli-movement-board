@@ -1000,6 +1000,8 @@ date,sheet,sn,page,train,type,description,line,section_line,platform,arrive,depa
 2026-12-25,Down,614,43,64019,Train,64019 PWL-GZB (MEMU),,ML,,23:56,23:56,2026-12-25,23:53,NZM,,,NDLS,,,
 2026-12-25,Up,384,43,12440,Train,12440 SHAR-NZM (unclear),,ML,,23:58,23:58,2026-12-25,23:55,NDLS,,,NZM,,yes,reading unclear
 2026-12-26,Down,621,43,DTE-MC,Engine,DTE machine NDLS (3x machine),,ML,,,,,,BP,,,,"line clear only, no times at end of scan",yes,reading unclear; no times
+2026-12-26,Down,666,46,TW-NDLS,Train,T/Wagon for block (line clear only),,ML,,,,,,DSBP,,,,08:03 line clear; no times,yes,reading unclear; no times
+2026-12-26,Down,667,46,TW2-NDLS,Train,2nd T/Wagon for block (line clear only),,ML,,,,,,DSBP,,,,08:10 line clear; no times,yes,reading unclear; no times
 2026-12-26,Down,617,43,BMD-AZA,Train,BMD-AZA (goods),,ML,,00:15,00:15,2026-12-26,00:08,NZM,,,DSBP,remark LV CR BON 33241,yes,reading unclear
 2026-12-26,Up,385,43,CMGP-PLT,Train,"CMGP-PLT (goods, number not readable)",,ML,,00:21,00:21,2026-12-26,00:17,NDLS,,,NZM,remark 33469,yes,reading unclear
 2026-12-26,Down,618,43,JSWT-GZB,Train,JSWT-GZB (goods),,ML,,00:27,00:27,2026-12-26,00:17,NZM,,,DSBP,"held 10 min; remarks 28823, 28479",yes,reading unclear
@@ -1007,3 +1009,171 @@ date,sheet,sn,page,train,type,description,line,section_line,platform,arrive,depa
 2026-12-26,Down,619,43,64051,Train,64051 GZB-EMU (MEMU),,ML,,00:33,00:33,2026-12-26,00:30,NZM,,,NDLS,,yes,reading unclear
 2026-12-26,Down,620,43,SGH-PMKM,Train,SGH-PMKM via GZB (goods),,ML,,,,,00:34,NZM,,,,remark 42928; no arrival time yet at end of scan,yes,reading unclear; no sent time
 2026-12-26,Up,387,43,64422,Train,64422 NDLS-GZB (goods),,GAL,,00:36,00:40,2026-12-26,00:34,NDLS,,,DSBP,,yes,reading unclear
+2026-12-26,Up,388,43,12626,Train,12626 KOAA? Exp (name not clear),,ML,,01:16,01:16,2026-12-26,01:13,NDLS,,,NZM,,yes,reading unclear
+2026-12-26,Down,623,43,WJ-FN,Train,WJ-FN (goods),,ML,,01:16,01:16,2026-12-26,01:13,NZM,,,NDLS,remark 23849 + 23956,yes,reading unclear
+2026-12-26,Up,389,44,12662?,Train,12662? CIE/E NZM (description unclear),,ML,,01:21,01:21,2026-12-26,01:18,NDLS,,,NZM,"remarks 30306, 37824",yes,reading unclear
+2026-12-26,Down,622,43,BCM-GROUP,Train,BCM Group of wagons SBB (goods),,ML,,01:22,01:22,2026-12-26,01:14,NZM,,,NDLS,remark NR BCM 362 (70779),yes,reading unclear
+2026-12-26,Down,624,44,MTGD-NTPP,Train,MTGD-NTPP (goods) via TKJ,,ML,,01:28,01:28,2026-12-26,01:18,DSBP,,,NZM,remark 42875,yes,reading unclear
+2026-12-26,Down,626,44,12137,Train,12137 Punjab Mail,,ML,,01:39,01:39,2026-12-26,01:37,NZM,,,NDLS,remark 23806 + 23683,,
+2026-12-26,Down,627,44,TKD-BEACON,Train,TKD B/Beacon for ROR (goods?),,ML,,01:40,01:40,2026-12-26,01:31,NZM,,,DSBP,remark 49108,yes,reading unclear
+2026-12-26,Down,625,44,TESTING-WAGON,Train,Testing wagon TKD,,ML,,01:44,01:44,2026-12-26,01:38,DSBP,,,NZM,remark BCR BCN 28096,yes,reading unclear
+2026-12-26,Down,628,44,DIE-DU,Train,DIE DU shunting 36526,,ML,,02:02,02:02,2026-12-26,01:54,NZM,,,NDLS,,yes,reading unclear
+2026-12-26,Up,390,44,CNGP-NZM,Train,"CNGP-NZM (goods, number not readable)",,ML,,02:04,02:04,2026-12-26,02:00,NDLS,,,NZM,,yes,reading unclear
+2026-12-26,Down,629,44,DIE-CRANE,Train,DIE + crane TKJ (stabled on 6th line),,6TH,,02:30,,,02:16,DSBP,yes,,,remark SE BRN 60017; TKJ stable on 6th line,yes,reading unclear
+2026-12-26,Down,630,44,ASE-APLP,Train,ASE-APLP (goods),,ML,,02:45,02:45,2026-12-26,02:37,NZM,,,DSBP,remark 31535,yes,reading unclear
+2026-12-26,Down,631,44,SBPI-RPJ,Train,SBPI-RPJ via DUK (goods),,ML,,02:56,02:56,2026-12-26,02:49,NZM,,,NDLS,remark 48942,yes,reading unclear
+2026-12-26,Down,632,44,DIE-AMVT,Train,DIE AMVT CNGP 70860 (goods),,ML,,02:58,02:58,2026-12-26,02:51,NZM,,,DSBP,,yes,reading unclear
+2026-12-26,Up,391,44,SNDM-FGSG,Train,"SNDM-FGSG (EMU line, number not readable)",,EMU,,03:10,03:10,2026-12-26,03:00,NDLS,,,NZM,remark 24591,yes,reading unclear
+2026-12-26,Down,633,44,BSPC-SAIL,Train,BSPC-SAIL + DDL via DUK (goods),,ML,,03:24,03:24,2026-12-26,03:19,NZM,,,NDLS,"remarks 41611, BRN + BOST",yes,reading unclear
+2026-12-26,Up,392,44,MTSS-CR,Train,"MTSS-CR (EMU line, number not readable)",,EMU,,03:31,03:31,2026-12-26,03:22,NDLS,,,NZM,remark 44182,yes,reading unclear
+2026-12-26,Up,393,44,BIE-TKD,Train,"BIE TKD (EMU line, number not readable)",,EMU,,03:45,03:45,2026-12-26,03:33,NDLS,,,NZM,remark TOS MTSS-CR,yes,reading unclear
+2026-12-26,Up,394,44,TW-SBB,Train,T.W SBB (tower wagon),,ML,,03:47,03:47,2026-12-26,03:42,NDLS,,,DSBP,remark 210097,yes,reading unclear
+2026-12-26,Down,634,44,12004,Train,12004 Lucknow Shatabdi,,ML,,03:51,03:51,2026-12-26,03:50,NZM,,,NDLS,remark 39470,yes,reading unclear
+2026-12-26,Down,636,44,CNGP-NDLS,Train,CNG P NDLS 1=1 (goods),,ML,,04:00,04:00,2026-12-26,03:57,NZM,,,NDLS,remark 33469,yes,reading unclear
+2026-12-26,Down,635,44,12397,Train,12397 Gaya-NDLS (Mahabodhi),,ML,,04:07,04:07,2026-12-26,04:02,DSBP,,,NDLS,,,
+2026-12-26,Down,637,44,ECR 12441,ECR,ECR 12441 NDLS (NR SCR 173864),,ML,,04:09,04:09,2026-12-26,04:02,NZM,,,NDLS,remark 17x59x14,yes,reading unclear
+2026-12-26,Down,638,44,18238,Train,18238 Chhattisgarh Exp,,ML,,04:25,04:25,2026-12-26,04:19,DSBP,,,NZM,,,
+2026-12-26,Down,640,45,20155,Train,20155 (name not readable),,ML,,04:26,04:26,2026-12-26,04:24,NZM,,,NDLS,,yes,reading unclear
+2026-12-26,Down,639,44,PYLA-BTRA,Train,PYLA-BTRA (goods),,ML,,04:32,04:32,2026-12-26,04:19,NZM,,,DSBP,remark 70001,yes,reading unclear
+2026-12-26,Up,395,44,TW-TKJ,Train,"T.W TKJ-0073 (tower wagon, TKJ tower shifted, CN-6 work)",,ML,,04:33,04:33,2026-12-26,04:30,NDLS,,,,"red notes about T.W and CN-6 train, NDLS end; times hard to read",yes,reading unclear
+2026-12-26,Down,641,45,12904,Train,12904 Golden Temple Mail (from/to hard to read),,ML,,04:43,04:43,2026-12-26,04:37,NZM,,,NDLS,,yes,reading unclear
+2026-12-26,Down,642,45,12919,Train,12919 Malwa Exp,,ML,,04:58,04:58,2026-12-26,04:55,NZM,,,NDLS,,,
+2026-12-26,Down,643,45,12402,Train,12402 Nanda Devi? Exp,,ML,,05:11,05:11,2026-12-26,05:05,DSBP,,,NDLS,,yes,reading unclear
+2026-12-26,Down,644,45,12355,Train,12355 (Archana? name unclear),,ML,,05:18,05:18,2026-12-26,05:12,DSBP,,,NDLS,,yes,reading unclear
+2026-12-26,Down,645,45,12471,Train,12471 Swaraj Exp,,ML,,05:23,05:23,2026-12-26,05:20,NZM,,,NDLS,,,
+2026-12-26,Down,646,45,20805,Train,20805 (AP Exp?),,ML,,05:28,05:28,2026-12-26,05:25,NZM,,,NDLS,,yes,reading unclear
+2026-12-26,Down,647,45,12565,Train,12565 Bihar Sampark Kranti,,ML,,05:49,05:49,2026-12-26,05:44,DSBP,,,NDLS,,,
+2026-12-26,Down,648,45,12451,Train,12451 Shram Shakti,,ML,,06:00,06:00,2026-12-26,05:54,DSBP,,,NDLS,,yes,reading unclear
+2026-12-26,Down,649,45,11057,Train,11057 (Amritsar Exp? name unclear),,ML,,06:04,06:04,2026-12-26,06:01,NZM,,,NDLS,,yes,reading unclear
+2026-12-26,Up,396,45,12002,Train,12002 Bhopal Shatabdi,,ML,,06:10,06:10,2026-12-26,06:07,NDLS,,,NZM,,,
+2026-12-26,Up,397,45,22436,Train,22436 Vande Bharat,,ML,,06:10,06:10,2026-12-26,06:05,NDLS,,,NZM,,yes,reading unclear
+2026-12-26,Down,650,45,12615,Train,12615 Grand Trunk Exp,,ML,,06:11,06:11,2026-12-26,06:08,NZM,,,NDLS,,,
+2026-12-26,Up,398,45,12004,Train,12004 Lucknow Shatabdi,,ML,,06:22,06:22,2026-12-26,06:17,NDLS,,,NZM,,yes,reading unclear
+2026-12-26,Up,399,45,12138,Train,12138 Punjab Mail,,ML,,06:23,06:23,2026-12-26,06:20,NDLS,,,NZM,,yes,reading unclear
+2026-12-26,Down,652,45,12415,Train,12415 (name unclear),,ML,,06:31,06:31,2026-12-26,06:29,NZM,,,NDLS,,yes,reading unclear
+2026-12-26,Down,651,45,DSEY-BYH,Train,"DSEY/BYH (goods, number not clear)",,ML,,06:38,06:38,2026-12-26,06:30,DSBP,,,NZM,remark 65157,yes,reading unclear
+2026-12-26,Up,400,45,12450,Train,12450 CDG-MAO (Goa Sampark Kranti),,ML,,06:39,06:39,2026-12-26,06:36,NDLS,,,NZM,,,
+2026-12-26,Down,653,45,TW-TKJ,Train,"PHAR T.W TKJ (tower wagon, terminated at TKJ)",,ML,,06:40,,,LC:C,NZM,yes,,,remark 4201 TKT 75/56,yes,reading unclear
+2026-12-26,Down,655,45,12621,Train,12621 Tamil Nadu Exp,,ML,,06:43,06:43,2026-12-26,06:41,NZM,,,NDLS,,yes,reading unclear
+2026-12-26,Down,654,45,15565,Train,15565 Vaishali? Exp,,ML,,06:45,06:45,2026-12-26,06:38,DSBP,,,NDLS,remark 01 minute stop for crane,yes,reading unclear
+2026-12-26,Up,401,45,64062,Train,64062 PWL (MEMU),,ML,,06:50,06:50,2026-12-26,06:44,NDLS,,,NZM,,,
+2026-12-26,Up,402,45,12017,Train,12017 DDN Shatabdi,,ML,,06:56,06:56,2026-12-26,06:51,NDLS,,,DSBP,,,
+2026-12-26,Up,403,45,64908,Train,64908 BXN (MEMU),,ML,,07:02,07:07,2026-12-26,07:00,NDLS,,,NZM,,yes,reading unclear
+2026-12-26,Up,404,45,TW-BP,Train,"T.W BP km 108 (tower wagon, started from 6th line)",,6TH,,,07:12,2026-12-26,,NDLS,,yes,DSBP,remark Pro Block (0713),yes,reading unclear
+2026-12-26,Down,656,45,12303,Train,12303 Poorva Exp,,ML,,07:20,07:20,2026-12-26,07:15,DSBP,,,NDLS,,,
+2026-12-26,Up,405,46,20152,Train,20152 (name not clear),,ML,,07:22,07:22,2026-12-26,07:19,NDLS,,,NZM,,yes,reading unclear
+2026-12-26,Down,657,46,64417,Train,64417 GZB-DLI (MEMU),,ML,,07:29,07:29,2026-12-26,07:25,DSBP,,,NDLS,,yes,reading unclear
+2026-12-26,Up,406,46,11906,Train,11906 (name not clear),,ML,,07:34,07:34,2026-12-26,07:31,NDLS,,,NZM,,yes,reading unclear
+2026-12-26,Down,658,46,12229,Train,12229 Lucknow Mail,,ML,,07:40,07:40,2026-12-26,07:33,DSBP,,,NDLS,,,
+2026-12-26,Down,660,46,64053,Train,64053 PWL-NDLS (MEMU),,ML,,07:43,07:43,2026-12-26,07:40,NZM,,,NDLS,,,
+2026-12-26,Down,661,46,12723,Train,12723 Telangana Exp,,ML,,07:51,07:51,2026-12-26,07:49,NZM,,,NDLS,,,
+2026-12-26,Down,665,46,12275,Train,12275 Prayagraj Duronto,,ML,,07:58,07:58,2026-12-26,07:54,NZM,,,NDLS,,,
+2026-12-26,Down,662,46,12273,Train,12273 Howrah Duronto,,ML,,08:00,08:00,2026-12-26,07:55,DSBP,,,NDLS,,yes,reading unclear
+2026-12-26,Up,407,46,CRANE-DIE-BP,Train,"Crane + DIE BP (started from 6th line, km 07)",,6TH,,,08:04,2026-12-26,,NDLS,,yes,DSBP,handover to new SM at 08:00; permit block notes below the register,yes,reading unclear
+2026-12-26,Down,664,46,12429,Train,12429 Lucknow AC Exp,,ML,,08:08,08:08,2026-12-26,08:03,DSBP,,,NDLS,,,
+2026-12-26,Down,663,46,EMU-43911,Train,EMU NDLS (43911 + 41721),,EMU,,08:09,,,08:07,NZM,yes,,,no sent time written,yes,reading unclear
+2026-12-26,Down,659,46,TW-TKJ,Train,T.W TKJ at site BP (tower wagon),,ML,,08:15,08:15,2026-12-26,07:31,NZM,,,DSBP,,yes,reading unclear
+2026-12-26,Down,668,46,TW-PWC,Train,T/Wagon (PWC) 2nd T/Wagon,,ML,,08:23,08:23,2026-12-26,08:18,NZM,,,NDLS,from and to hard to read,yes,reading unclear
+2026-12-26,Up,408,47,22686,Train,22686 CDG-YPR,,ML,,08:24,08:25,2026-12-26,08:22,NDLS,,,NZM,departure time hard to read,yes,reading unclear
+2026-12-26,Down,669,46,64405?,Train,"64405? (MEMU, number unclear)",,ML,,08:25,08:25,2026-12-26,08:22,NZM,,,NDLS,,yes,reading unclear
+2026-12-26,Down,670,47,11864?,Train,11864? (name not clear),,ML,,08:35,08:35,2026-12-26,08:32,NZM,,,NDLS,"traffic block BP-TKJ both lines 08:05 to 04:55 next day (bridge replacement work, msg 340-342/KT/2026)",yes,reading unclear
+2026-12-26,Up,409,47,DTE-MACHINE,Engine,"DTE machine (3x machine, TKJ permit block TKJ-BANL on DN gal)",,GAL,,08:56,09:40,2026-12-26,08:54,NDLS,,,TKJ,"Allow at 0900; block 0935-1455, DTE departed 0940, extended up to 1538",yes,reading unclear
+2026-12-26,Up,410,47,64248?,Train,64248? PWL (MEMU),,5TH,,09:07,09:11,2026-12-26,09:05,NDLS,,,NZM,,yes,reading unclear
+2026-12-26,Down,671,47,64900?,Train,64900? (MEMU),,ML,,09:16,09:16,2026-12-26,09:12,NZM,,,NDLS,,yes,reading unclear
+2026-12-26,Down,673,47,64077,Train,64077 (MEMU),,ML,,09:25,09:25,2026-12-26,09:22,NZM,,,NDLS,,yes,reading unclear
+2026-12-26,Up,411,47,ECR 12229,ECR,ECR 12229 TKJ,,ML,,09:28,09:28,2026-12-26,09:19,NDLS,,,NZM,,yes,reading unclear
+2026-12-26,Down,672,47,CIE-NDLS,Train,"CIE NDLS 43911 + 41721 (EMU, formed at TKJ 5th line)",,5TH,,09:28,09:28,2026-12-26,,TKJ,,,NDLS,,yes,reading unclear
+2026-12-26,Up,413,47,ECR 14727,ECR,ECR 14727 TKJ (terminated at TKJ),,ML,,09:30,,,09:26,NDLS,yes,,,,yes,reading unclear
+2026-12-26,Up,412,47,PCT-8259,Engine,PCT machine 8259 TKJ (UP gal to DN gal),,GAL,,09:45,,,09:27,NDLS,yes,,,shunted at TKJ,yes,reading unclear
+2026-12-26,Up,415,47,ECR 14722,ECR,ECR 14722? TKJ (terminated at TKJ),,ML,,09:45,,,09:43,NDLS,yes,,,from 0905,yes,reading unclear
+2026-12-26,Down,674,47,12417,Train,12417 Prayagraj Exp,,ML,,09:59,09:59,2026-12-26,09:46,NZM,,,NDLS,remark crane indicator,yes,reading unclear
+2026-12-26,Up,414,47,ECR 14737,ECR,"ECR 14737 TKJ (formed at TKJ, left)",,EMU,,,10:00,2026-12-26,,TKJ,,yes,NZM,LCC 1000,yes,reading unclear
+2026-12-26,Up,417,47,64962,Train,64962 HNK (MEMU),,5TH,,10:04,10:13,2026-12-26,10:02,NDLS,,,NZM,,yes,reading unclear
+2026-12-26,Down,675,47,12957,Train,12957 Swarna Jayanti Rajdhani,,ML,,10:09,10:09,2026-12-26,10:07,NZM,,,NDLS,remark TOS 12417,yes,reading unclear
+2026-12-26,Up,420,47,ECR 14737,ECR,"ECR 14737 TKJ (second entry, left 10:18; Down sheet marks it wrong entry)",,EMU,,,10:18,2026-12-26,,TKJ,,yes,NZM,same private no 71 as Down sheet wrong entry,yes,reading unclear
+2026-12-26,Down,676,48,12928,Train,12928 (name not clear),,ML,,10:28,10:28,2026-12-26,10:23,NZM,,,NDLS,,yes,reading unclear
+2026-12-26,Up,416,47,T28-MACHINE,Engine,T28 machine TKJ (UP gal to DN gal),,GAL,,10:33,,,10:25,NDLS,yes,,,,yes,reading unclear
+2026-12-26,Up,418,47,ECR 22462,ECR,"ECR 22462 TKJ (terminated, reverse power)",,5TH,,10:40,,,10:32,NDLS,yes,,,remark reverse power,yes,reading unclear
+2026-12-26,Down,677,48,64071,Train,64071 (MEMU),,ML,,10:40,10:40,2026-12-26,10:36,NZM,,,NDLS,,yes,reading unclear
+2026-12-26,Down,678,48,12457,Train,12457? JAT (number unclear),,ML,,10:46,10:46,2026-12-26,10:43,NZM,,,NDLS,,yes,reading unclear
+2026-12-26,Down,679,48,LE,Engine,Electric engine NMS 30520 (light engine),,ML,,11:07,11:07,2026-12-26,10:58,NZM,,,NDLS,,yes,reading unclear
+2026-12-26,Up,421,48,ECR 14727,ECR,"ECR 14727 TKJ (formed at TKJ, left)",,EMU,,,11:08,2026-12-26,,TKJ,,yes,NZM,"PCT machine block 1030-1130, PCT dep 1035; no movement NDLS-TKJ on up and dn gal during block",yes,reading unclear
+2026-12-26,Up,419,47,ECR 64077,ECR,ECR 64077 TKJ,,ML,,11:18,11:18,2026-12-26,11:10,NDLS,,,NZM,,yes,reading unclear
+2026-12-26,Up,422,48,ECR 64424,ECR,ECR 64424? PTNR (after 64038),,5TH,,11:20,11:37,2026-12-26,11:18,NDLS,,,NZM,,yes,reading unclear
+2026-12-26,Up,423,48,64038,Train,64038 DG-PDRN? (MEMU),,ML,,11:25,11:27,2026-12-26,11:21,NDLS,,,NZM,remark X 64491,yes,reading unclear
+2026-12-26,Down,680,48,64491,Train,64491 (MEMU),,ML,,11:25,11:25,2026-12-26,11:22,NZM,,,NDLS,,yes,reading unclear
+2026-12-26,Up,424,48,11078,Train,11078 Jhelum Exp,,ML,,11:42,11:42,2026-12-26,11:38,NDLS,,,NZM,remark late enquiry,yes,reading unclear
+2026-12-26,Down,681,48,14211,Train,14211 Ara? (name unclear),,ML,,11:46,11:46,2026-12-26,11:42,NZM,,,NDLS,T&S power block 1135 to 1625 at TKJ yard (PCT 8254),yes,reading unclear
+2026-12-26,Up,425,48,64062,Train,64062? PWL (MEMU),,ML,,11:55,11:55,2026-12-26,11:48,NDLS,,,NZM,,yes,reading unclear
+2026-12-26,Up,426,48,64491,Train,64491 ECR NZM (MEMU),,ML,,12:05,12:05,2026-12-26,12:01,NDLS,,,NZM,,yes,reading unclear
+2026-12-26,Down,682,49,12627,Train,12627 Karnataka Exp,,ML,,12:24,12:24,2026-12-26,12:21,NZM,,,NDLS,,,
+2026-12-26,Down,683,49,12393,Train,12393 Sampoorna Kranti,,ML,,12:33,12:33,2026-12-26,12:28,NZM,,,NDLS,,,
+2026-12-26,Up,427,49,12298?,Train,12298? NDLS... (remark Mahabodhi),,ML,,12:36,12:36,2026-12-26,12:33,NDLS,,,NZM,remark Mahabodhi; relay room closed 12:40,yes,reading unclear
+2026-12-26,Up,428,49,12274,Train,12274 NDLS-HWH Duronto?,,ML,,12:47,12:47,2026-12-26,12:44,NDLS,,,NZM,,yes,reading unclear
+2026-12-26,Up,429,49,12566,Train,12566 Bihar? Exp,,ML,,12:58,12:58,2026-12-26,12:53,NDLS,,,NZM,,yes,reading unclear
+2026-12-26,Up,430,49,12716,Train,12716 Sachkhand Exp,,ML,,13:10,13:10,2026-12-26,13:07,NDLS,,,NZM,,,
+2026-12-26,Down,684,49,12705,Train,12705 (Intercity? name unclear),,ML,,13:17,13:17,2026-12-26,13:14,NZM,,,NDLS,,yes,reading unclear
+2026-12-26,Down,685,49,64057,Train,64057 PWL (MEMU),,ML,,13:24,13:24,2026-12-26,13:21,NZM,,,NDLS,,yes,reading unclear
+2026-12-26,Up,431,49,ECR 14581,ECR,ECR 14581? DLI area,,ML,,13:50,13:50,2026-12-26,13:42,NDLS,,,NZM,,yes,reading unclear
+2026-12-26,Down,686,49,04005,Train,04005 SMNB-NDLS (special),,ML,,13:55,13:55,2026-12-26,13:51,NZM,,,NDLS,,yes,reading unclear
+2026-12-26,Up,432,49,16031,Train,16031 Andaman Exp,,ML,,14:07,14:07,2026-12-26,14:04,NDLS,,,NZM,,,
+2026-12-26,Up,433,49,ECR 64019,ECR,ECR 64019 NZM,,ML,,14:28,14:46,2026-12-26,14:26,NDLS,,,NZM,remark WR SCRD 188521,yes,reading unclear
+2026-12-26,Down,687,49,12625,Train,12625 Kerala Exp,,ML,,14:40,14:40,2026-12-26,14:38,NZM,,,NDLS,,yes,reading unclear
+2026-12-26,Down,688,49,64037,Train,64037 FDB (MEMU),,ML,,14:58,14:58,2026-12-26,14:56,NZM,,,NDLS,,yes,reading unclear
+2026-12-26,Up,434,49,64016,Train,64016 PWL (MEMU),,5TH,,15:25,15:32,2026-12-26,15:24,NDLS,,,NZM,remark WR SCRD 188521 64/65,yes,reading unclear
+2026-12-26,Up,435,49,12442,Train,12442 Bilaspur Rajdhani,,ML,,15:37,15:37,2026-12-26,15:34,NDLS,,,NZM,,,
+2026-12-26,Up,436,49,14318,Train,14318 (name not clear),,5TH,,15:44,15:44,2026-12-26,15:30,NDLS,,,NZM,"held 14 min; machine block cancelled 15:28, track fit for normal working; charge to new SM at 16:00",yes,reading unclear
+2026-12-26,Down,689,49,64013,Train,64013 (MEMU),,ML,,16:03,16:03,2026-12-26,16:00,NZM,,,NDLS,,yes,reading unclear
+2026-12-26,Up,437,49,12724,Train,12724 Telangana Exp,,ML,,16:10,16:10,2026-12-26,16:08,NDLS,,,NZM,,,
+2026-12-26,Up,438,49,12616,Train,12616 Grand Trunk Exp,,ML,,16:24,16:24,2026-12-26,16:21,NDLS,,,NZM,"bottom of scan cut off, departure assumed",yes,reading unclear
+2026-12-26,Down,690,49,ECR 54424,ECR,"ECR 54424 NDLS (5TH, EMU)",,5TH,,16:26,,,16:15,NZM,yes,,,"bottom of scan cut off, departure not seen",yes,reading unclear
+2026-12-26,Down,691,50,CHG-PILOT,Engine,D/NDLS CHG pilot,,ML,,16:33,16:33,2026-12-26,16:30,NZM,,,NDLS,remark 70865,yes,reading unclear
+2026-12-26,Down,692,50,ECR 22462,ECR,"ECR 22462 NDLS (after scheduled maintenance, started from TKJ)",,ML,,,16:40,2026-12-26,,TKJ,,yes,NDLS,came to TKJ 10:32; reverse power note,yes,reading unclear
+2026-12-26,Down,693,50,ECR 12229,ECR,"ECR 12229 NDLS (for TKJ maintenance, held till 19:15)",,EMU,,16:58,19:15,2026-12-26,16:55,NZM,,,NDLS,after scheduled maintenance,yes,reading unclear
+2026-12-26,Down,694,50,12877,Train,12877 RNC (Ranchi Garib Rath?),,ML,,17:04,17:04,2026-12-26,17:00,NZM,,,NDLS,,yes,reading unclear
+2026-12-26,Up,439,50,12952,Train,12952 Mumbai Rajdhani,,ML,,17:07,17:07,2026-12-26,17:04,NDLS,,,NZM,,,
+2026-12-26,Up,440,50,12926,Train,12926 Paschim Exp,,ML,,17:14,17:14,2026-12-26,17:11,NDLS,,,NZM,,,
+2026-12-26,Down,696,50,64015,Train,64015 PWL-SSB (MEMU),,ML,,17:21,17:21,2026-12-26,17:18,NZM,,,NDLS,,yes,reading unclear
+2026-12-26,Up,442,50,12394,Train,12394 Sampoorna Kranti Exp via AGC,,ML,,17:38,17:38,2026-12-26,17:35,NDLS,,,NZM,,,
+2026-12-26,Up,441,50,ECR 15307,ECR,ECR 15307 TKJ (terminated at TKJ 5th line),,5TH,,17:45,,,17:35,NDLS,yes,,,originates here later,yes,reading unclear
+2026-12-26,Up,443,50,14212,Train,14212 AGC,,ML,,17:52,17:52,2026-12-26,17:49,NDLS,,,NZM,,yes,reading unclear
+2026-12-26,Down,695,50,ECR 12581,ECR,ECR 12581 NDLS,,ML,,17:55,17:55,2026-12-26,17:12,NZM,,,NDLS,remark TOS ECR 12229; waited 43 min before arrival,yes,reading unclear
+2026-12-26,Up,444,50,64492,Train,64492 PWL (MEMU),,ML,,17:57,17:57,2026-12-26,17:56,NDLS,,,NZM,"ent 1756, arrive 1759 or 1757 hard to read",yes,reading unclear
+2026-12-26,Down,698,50,ECR 15307,ECR,ECR 15307 TKJ-SSA (originated TKJ 5th line),,5TH,,,18:00,2026-12-26,,TKJ,,yes,NDLS,remark 30481,yes,reading unclear
+2026-12-26,Down,697,50,ECR 14728,ECR,ECR 14728 TKJ (terminated at TKJ),,EMU,,18:03,,,17:56,NZM,yes,,,,yes,reading unclear
+2026-12-26,Down,699,50,15307,Engine,15307 engine NDLS (terminated from TKJ 5th),,5TH,,,18:05,2026-12-26,,TKJ,,yes,NDLS,remark 30481,yes,reading unclear
+2026-12-26,Down,700,50,ECR 14728,ECR,ECR 14728 TKJ-SGNR (originated TKJ),,ML,,,18:05,2026-12-26,,TKJ,,yes,NDLS,,yes,reading unclear
+2026-12-26,Down,701,50,64461,Train,64461 HNK (MEMU),,ML,,18:23,18:23,2026-12-26,18:16,NZM,,,NDLS,,yes,reading unclear
+2026-12-26,Down,702,50,ECR 14738,ECR,ECR 14738 TKJ (terminated at TKJ),,EMU,,18:33,,,18:25,NZM,yes,,,,yes,reading unclear
+2026-12-26,Up,445,50,11842,Train,11842 Geeta Jayanti Exp,,ML,,18:41,18:41,2026-12-26,18:38,NDLS,,,NZM,,,
+2026-12-26,Down,703,50,ECR 12429,ECR,"ECR 12429 NDLS (after maintenance, held till 21:40)",,6TH,,18:44,21:40,2026-12-26,18:35,NZM,,,NDLS,remark LV NR P.Ca 8173,yes,reading unclear
+2026-12-26,Up,446,50,64906,Train,64906 PWL (MEMU),,ML,,19:18,19:18,2026-12-26,19:15,NDLS,,,NZM,,,
+2026-12-26,Up,447,50,64082,Train,64082 PWL (MEMU),,ML,,19:44,19:44,2026-12-26,19:38,NDLS,,,NZM,,,
+2026-12-26,Down,704,51,DTE-3X,Engine,DTE 3X machine NDLS (started from TKJ after block),,GAL,,,20:05,2026-12-26,,TKJ,,yes,NDLS,,yes,reading unclear
+2026-12-26,Up,448,50,22806,Train,22806 VSKP,,ML,,20:13,20:13,2026-12-26,20:10,NDLS,,,NZM,,yes,reading unclear
+2026-12-26,Up,449,51,12626,Train,12626 Kerala Exp,,ML,,20:19,20:19,2026-12-26,20:16,NDLS,,,NZM,,,
+2026-12-26,Up,450,51,12628,Train,12628 Karnataka Exp,,ML,,20:33,20:33,2026-12-26,20:30,NDLS,,,NZM,TFC block on UP gal at TKJ yard for PCT machine 20:35 to 23:35; earlier PCT block cancelled 20:25,,
+2026-12-26,Up,451,51,11058,Train,11058 Dadar? Exp,,ML,,20:55,20:55,2026-12-26,20:52,NDLS,,,NZM,,yes,reading unclear
+2026-12-26,Up,452,51,12920,Train,12920 Malwa Exp,,ML,,21:01,21:01,2026-12-26,20:58,NDLS,,,NZM,,,
+2026-12-26,Up,453,51,12622,Train,12622 Tamil Nadu Exp,,ML,,21:17,21:17,2026-12-26,21:14,NDLS,,,NZM,,,
+2026-12-26,Down,705,51,11077,Train,11077 Jhelum Exp,,ML,,21:19,21:19,2026-12-26,21:16,NZM,,,NDLS,,,
+2026-12-26,Up,454,51,64910,Train,64910 MTJ (MEMU),,ML,,21:30,21:30,2026-12-26,21:23,NDLS,,,NZM,remark T-28 machine NDLS,yes,reading unclear
+2026-12-26,Down,707,51,20807,Train,20807 (Hirakud? Exp),,ML,,21:34,21:34,2026-12-26,21:31,NZM,,,NDLS,,yes,reading unclear
+2026-12-26,Down,706,51,DIP-T28,Engine,DIP + T-28 machine NDLS (started from TKJ after block),,GAL,,,21:35,2026-12-26,,TKJ,,yes,NDLS,,yes,reading unclear
+2026-12-26,Down,708,51,ECR 20756,ECR,ECR 20756 NDLS,,ML,,21:44,21:44,2026-12-26,21:37,NZM,,,NDLS,relay room closed 21:00,yes,reading unclear
+2026-12-26,Up,455,51,12416,Train,"12416 Intercity? (line clear only, number unclear)",,ML,,,21:57,2026-12-26,,NDLS,,yes,NZM,,yes,reading unclear
+2026-12-26,Down,709,51,11905,Train,11905 MSX,,ML,,21:59,21:59,2026-12-26,21:56,NZM,,,NDLS,T/W block on UP gal 21:55 to 23:55,yes,reading unclear
+2026-12-26,Down,710,51,20451,Train,20451 SGAC?,,ML,,22:05,22:08,2026-12-26,22:05,NZM,,,NDLS,,yes,reading unclear
+2026-12-26,Up,456,51,12472,Train,12472 Swaraj? Exp,,ML,,22:09,22:09,2026-12-26,22:06,NDLS,,,NZM,,yes,reading unclear
+2026-12-26,Up,457,51,12416,Train,12416 Indore Intercity,,ML,,22:17,22:17,2026-12-26,22:14,NDLS,,,NZM,,yes,reading unclear
+2026-12-26,Up,458,51,12418,Train,12418 Prayagraj? via AGC,,ML,,22:24,22:24,2026-12-26,22:21,NDLS,,,NZM,,yes,reading unclear
+2026-12-26,Down,711,51,ECR 18477,ECR,ECR 18477 DEE,,5TH,,22:32,22:32,2026-12-26,22:25,NZM,,,NDLS,remark E/L 39288,yes,reading unclear
+2026-12-26,Down,712,51,19803,Train,19803 KOTA-SVDK,,ML,,22:50,22:50,2026-12-26,22:47,NZM,,,NDLS,,yes,reading unclear
+2026-12-26,Up,459,51,12276,Train,12276 Prayagraj? (diverted?),,ML,,23:14,23:14,2026-12-26,23:11,NDLS,,,NZM,remark diverse,yes,reading unclear
+2026-12-26,Up,460,51,12486,Train,12486 Seemanchal? NEDP,,ML,,23:23,23:27,2026-12-26,23:20,NDLS,,,NZM,,yes,reading unclear
+2026-12-26,Down,713,51,LOCO-27450,Train,Loco 27450 / E-CR standing by on 6th,,6TH,,,23:28,2026-12-26,,TKJ,,yes,NDLS,,yes,reading unclear
+2026-12-26,Up,461,51,20156,Train,20156 (name not clear),,ML,,23:37,23:37,2026-12-26,23:34,NDLS,,,NZM,TFC block PCT work cancelled at 23:30s,yes,reading unclear
+2026-12-26,Down,714,51,12001,Train,12001 BPL Shatabdi? (number as written),,ML,,23:43,23:43,2026-12-26,23:40,NZM,,,NDLS,,yes,reading unclear
+2026-12-26,Down,715,52,ACT-3254,Train,ACT 3254 NDLS (started from TKJ),,GAL,,,23:43,2026-12-26,,TKJ,,yes,NDLS,,yes,reading unclear
+2026-12-27,Down,716,52,64019,Train,64019 SNBP (MEMU),,ML,,00:00,00:00,2026-12-27,23:57,NZM,,,NDLS,"arrival and departure shown as 00:00, entered 23:57 on 26 Dec; later diverted note by 64019",yes,reading unclear
+2026-12-27,Down,717,52,12401,Train,"12401 New Delhi (via DLI-DSA, diverted)",,ML,,00:00,00:07,2026-12-27,23:54,NZM,,,NDLS,remark diverted by now 64019; SM TKJ relieved 00:00 27 Dec,yes,reading unclear
