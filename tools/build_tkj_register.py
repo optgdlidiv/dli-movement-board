@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Turn the hand-transcribed TKJ (Tilak Bridge) double line train register rows (tools/tkj_register_rows.txt)
-into data/tkj_register_2026-12-22.csv and data/tkj_work_items_2026-12-22.csv (22 Dec 00:10 to 26 Dec 00:41, from four scans). Edit the rows file, then rerun.
+into data/tkj_register_2026-12-22.csv and data/tkj_work_items_2026-12-22.csv (22 Dec 00:10 to 27 Dec 00:07, from five scans). Edit the rows file, then rerun.
 Row format: sheet(U/D)|date|page|train|description|section_line|arrive|depart|entered_section|received_from|sent_to|remark|verify(v)
 Times are HHMM.
 Up sheet: NDLS -> TKJ -> DSBP or NZM. Down sheet: DSBP or NZM -> TKJ -> NDLS, DSBP or NZM (some Down trains go from NZM to DSBP, or the reverse).
