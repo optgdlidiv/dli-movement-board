@@ -891,3 +891,168 @@ date,sheet,sn,page,train,type,description,line,platform,arrive,depart,depart_dat
 2026-12-27,Down,602,27-13,12582,Train,NDLS/BSB?,3,,00:41,00:41,2026-12-27,00:35,ML,GZB,GZB line I,yes,reading unclear
 2026-12-27,Up,289,27-5R,12816,Train,CPR?/ANVT (unclear),8,PF-5,00:42,00:42,2026-12-27,00:40,AT,ANVT/DSAP/DSBP,GZB line IV; first entry of 27 Dec,yes,reading unclear
 2026-12-27,Down,603,27-13,SPL-Unimate,Train,"special unimate to SBB, transfer at about 01:05 (no departure time)",2,PF-1,00:54,,,00:45,GAL,GZB,GZB line II; line circled 2,yes,reading unclear; arrival or departure time missing
+2026-12-27,Up,302,28-2R,MFI-DSA,Engine,"MFI-DSA (engine or special, unclear)",6,PF-3,01:53,01:53,2026-12-27,,ML,ANVT/DSAP/DSBP,GZB line IV; block cancelled 01:50 on line 6; times unclear,yes,reading unclear
+2026-12-27,Up,290,28-2L,54025,Train,54025? (origin and destination not legible),5,PF-2,03:28,03:30,2026-12-27,03:25,ML,ANVT/DSAP/DSBP,GZB line III; page very faint,yes,reading unclear
+2026-12-27,Up,291,28-2L,15272?,Train,train number unclear,5,PF-2,03:36,03:36,2026-12-27,03:33,ML,ANVT/DSAP/DSBP,GZB line III; page very faint,yes,reading unclear
+2026-12-27,Up,292,28-2L,UNREAD,Train,"train number overwritten, not legible",5,PF-2,03:41,03:41,2026-12-27,03:38,ML,ANVT/DSAP/DSBP,GZB line III; page very faint,yes,reading unclear
+2026-12-27,Up,303,28-2R,14090,Train,ANVT,8,PF-5,03:45,03:45,2026-12-27,03:40,AT,ANVT/DSAP/DSBP,GZB line IV,,
+2026-12-27,Up,293,28-2L,14312,Train,14312? (unclear),5,PF-2,03:46,03:48,2026-12-27,03:43,ML,ANVT/DSAP/DSBP,GZB line III; page very faint,yes,reading unclear
+2026-12-27,Up,294,28-2L,13174?,Train,train number unclear,5,PF-2,03:49,03:49,2026-12-27,03:46,ML,ANVT/DSAP/DSBP,GZB line III; page very faint,yes,reading unclear
+2026-12-27,Up,295,28-2L,14024?,Train,ANVT train (unclear),7,,03:52,03:54,2026-12-27,03:48,AT,ANVT/DSAP/DSBP,GZB line III; line read 7; page very faint,yes,reading unclear
+2026-12-27,Up,304,28-2R,12801,Train,PURI/ANVT,8,PF-5,04:02,04:02,2026-12-27,03:54,AT,ANVT/DSAP/DSBP,GZB line IV,,
+2026-12-27,Up,296,28-2L,UNREAD,Train,train number not legible,5,PF-2,04:05,04:05,2026-12-27,04:02,ML,ANVT/DSAP/DSBP,GZB line III; page very faint,yes,reading unclear
+2026-12-27,Up,305,28-2R,14005,Train,ANVT,7,,04:10,04:10,2026-12-27,04:03,AT,ANVT/DSAP/DSBP,GZB line IV,,
+2026-12-27,Up,297,28-2L,64105?,Train,train number unclear,5,PF-2,04:16,04:16,2026-12-27,04:13,ML,ANVT/DSAP/DSBP,GZB line III; page very faint,yes,reading unclear
+2026-12-27,Up,306,28-2R,14153,Train,ANVT,8,PF-5,04:20,04:20,2026-12-27,04:14,AT,ANVT/DSAP/DSBP,GZB line IV,,
+2026-12-27,Up,298,28-2L,15258?,Train,train number unclear,5,PF-2,04:23,04:23,2026-12-27,04:20,ML,ANVT/DSAP/DSBP,GZB line III; page very faint,yes,reading unclear
+2026-12-27,Up,307,28-2R,14007,Train,ANVT,8,PF-5,04:35,04:35,2026-12-27,04:30,AT,ANVT/DSAP/DSBP,GZB line IV,,
+2026-12-27,Up,299,28-2L,14205?,Train,train number unclear,5,PF-2,04:38,04:38,2026-12-27,04:35,ML,ANVT/DSAP/DSBP,GZB line III; page very faint,yes,reading unclear
+2026-12-27,Up,308,28-2R,MB-CMK,Train,MB-CMK special via TKD (unclear),6,PF-3,04:52,04:55,2026-12-27,04:45,SPL,ANVT/DSAP/DSBP,GZB line IV; remark T-409,yes,reading unclear
+2026-12-27,Up,300,28-2L,64101?,Train,train number unclear,5,PF-2,04:57,05:00,2026-12-27,04:55,ML,ANVT/DSAP/DSBP,GZB line III; page very faint,yes,reading unclear
+2026-12-27,Up,309,28-2R,18238,Train,KRBA? (unclear),6,PF-3,05:00,05:03,2026-12-27,04:55,SPL,ANVT/DSAP/DSBP,GZB line IV; remark TOS MB-CMK,yes,reading unclear
+2026-12-27,Up,310,28-2R,12402,Train,KOTA? (unclear),6,PF-3,05:08,05:13,2026-12-27,05:04,SPL,ANVT/DSAP/DSBP,GZB line IV; remark TOS 18238,yes,reading unclear
+2026-12-27,Up,301,28-2L,15233?,Train,train number unclear,5,PF-2,05:14,05:20,2026-12-27,05:10,ML,ANVT/DSAP/DSBP,GZB line III; page very faint,yes,reading unclear
+2026-12-27,Up,311,28-2R,04013,Train,LKO/ANVT? (unclear),8,PF-5,05:22,05:22,2026-12-27,05:18,AT,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,312,28-3L,20964,Train,SBB? (destination unclear),5,PF-2,05:28,05:28,2026-12-27,05:25,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,327,28-3R,22431,Train,ANVT (train number unclear),8,PF-5,05:35,05:35,2026-12-27,05:29,AT,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,313,28-3L,12575,Train,DSS?/MDU? (unclear),5,PF-2,05:40,05:40,2026-12-27,05:36,GAL,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,328,28-3R,AO-ASE,Engine,"AO-ASE (engine or special, unclear)",6,PF-3,05:55,05:55,2026-12-27,05:50,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,314,28-3L,64427,Train,MDU? (unclear),5,PF-2,05:57,06:00,2026-12-27,05:55,GAL,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,315,28-3L,15722,Train,MDU? (unclear),5,PF-2,06:18,06:18,2026-12-27,06:14,GAL,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,329,28-3R,12397,Train,NDLS? (unclear),6,PF-3,06:27,06:27,2026-12-27,06:24,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,316,28-3L,12229,Train,LKO/MDU? (unclear),5,PF-2,06:41,06:41,2026-12-27,06:33,GAL,ANVT/DSAP/DSBP,GZB line III; remark 224/26,yes,reading unclear
+2026-12-27,Up,317,28-3L,12351,Train,MDU? (unclear),5,PF-2,06:54,07:01,2026-12-27,06:50,GAL,ANVT/DSAP/DSBP,GZB line III; remark TOS 12335,yes,reading unclear
+2026-12-27,Up,330,28-3R,12555,Train,GKP/NDLS,6,PF-3,06:55,06:55,2026-12-27,06:46,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,331,28-3R,64417,Train,NDLS? (unclear),6,PF-3,07:03,07:08,2026-12-27,06:56,GAL,ANVT/DSAP/DSBP,GZB line IV; remark 12331,yes,reading unclear
+2026-12-27,Up,318,28-3L,14112,Train,PRYJ/BNW? (unclear),5,PF-2,07:08,07:08,2026-12-27,07:00,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,319,28-3L,12451,Train,CHB/MDU? (unclear),5,PF-2,07:16,07:22,2026-12-27,07:14,GAL,ANVT/DSAP/DSBP,GZB line III; remark Lucknow 12429,yes,reading unclear
+2026-12-27,Up,332,28-3R,12429,Train,LKO/NDLS? (unclear),6,PF-3,07:27,07:27,2026-12-27,07:24,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,333,28-3R,12427,Train,ANVT,8,PF-5,07:40,07:40,2026-12-27,07:35,AT,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,320,28-3L,63111,Train,DLI? (unclear),5,PF-2,07:46,07:47,2026-12-27,07:37,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,321,28-3L,14842,Train,unclear,5,PF-2,07:54,07:54,2026-12-27,07:51,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,322,28-3L,54474,Train,SRE? (unclear),5,PF-2,08:10,08:12,2026-12-27,08:06,GAL,ANVT/DSAP/DSBP,GZB line III; handover 08:00 before this row,yes,reading unclear
+2026-12-27,Up,334,28-3R,27421,Train,BSB?/NDLS? (unclear),6,PF-3,08:18,08:18,2026-12-27,08:15,GAL,ANVT/DSAP/DSBP,GZB line IV; handover 08:00 before this row,yes,reading unclear
+2026-12-27,Up,335,28-3R,64439,Train,GZB/NDLS,6,PF-3,08:25,08:29,2026-12-27,08:22,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,323,28-3L,14208,Train,MAB?/DLI? (unclear),6,PF-3,08:35,08:35,2026-12-27,08:18,ML,ANVT/DSAP/DSBP,GZB line III; remark P 12488,yes,reading unclear
+2026-12-27,Up,324,28-3L,12303,Train,HWH/NDLS? (unclear),5,PF-2,08:43,08:43,2026-12-27,08:35,GAL,ANVT/DSAP/DSBP,GZB line III; line circled 5 or 6,yes,reading unclear
+2026-12-27,Up,325,28-3L,14090,Train,MBR? (unclear),5,PF-2,08:50,09:02,2026-12-27,08:46,GAL,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,336,28-3R,12417,Train,PRYJ/NDLS? (unclear),6,PF-3,08:50,08:57,2026-12-27,08:47,GAL,ANVT/DSAP/DSBP,GZB line IV; remark TOS 12303,yes,reading unclear
+2026-12-27,Up,326,28-3L,22412,Train,BSB? (unclear),6,PF-3,09:09,09:11,2026-12-27,09:04,GAL,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,338,28-4L,64582?,Train,DSG?/TKJ? (unclear),5,PF-2,09:11,09:12,2026-12-27,09:08,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,337,28-3R,15565,Train,NDLS? (unclear),6,PF-3,09:17,09:17,2026-12-27,09:13,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,339,28-4L,64558,Train,DLI? (unclear),5,PF-2,09:18,09:18,2026-12-27,09:13,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,340,28-4L,12225,Train,DLI? (unclear),5,PF-2,09:27,09:27,2026-12-27,09:23,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,355,28-4R,22437,Train,PRYJ/ANVT,8,PF-5,09:30,09:30,2026-12-27,09:25,AT,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,341,28-4L,15624,Train,DLI? (unclear),5,PF-2,09:38,09:38,2026-12-27,09:35,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,356,28-4R,64109,Train,DKDE?/NDLS? (unclear),6,PF-3,09:39,09:40,2026-12-27,09:36,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,342,28-4L,64193?,Train,DLI? (unclear),5,PF-2,09:45,09:46,2026-12-27,09:42,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,357,28-4R,64031,Train,NDLS? (unclear),6,PF-3,09:52,09:53,2026-12-27,09:48,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,343,28-4L,64560,Train,DLI? (unclear),5,PF-2,09:56,09:57,2026-12-27,09:52,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,358,28-4R,64105,Train,NDLS? (unclear),6,PF-3,09:59,10:00,2026-12-27,09:55,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,344,28-4L,12309,Train,DLI? (unclear),5,PF-2,10:06,10:06,2026-12-27,10:03,GAL,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,359,28-4R,12367,Train,BSP?/ANVT,8,PF-5,10:06,10:06,2026-12-27,10:02,AT,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,360,28-4R,12393,Train,NDLS? (unclear),6,PF-3,10:21,10:21,2026-12-27,10:18,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,345,28-4L,12559,Train,DLI? (unclear),5,PF-2,10:26,10:26,2026-12-27,10:22,GAL,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,361,28-4R,15273,Train,RXL?/ANVT,8,PF-5,10:39,10:41,2026-12-27,10:35,AT,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,362,28-4R,12056,Train,DDN/NDLS,6,PF-3,10:51,10:51,2026-12-27,10:48,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,346,28-4L,15203,Train,DLI? (unclear),5,PF-2,11:08,11:10,2026-12-27,11:05,GAL,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,347,28-4L,64581,Train,DLI? (unclear),5,PF-2,11:18,11:18,2026-12-27,11:14,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,363,28-4R,13571,Train,GKP?/ANVT,8,PF-5,11:20,11:20,2026-12-27,11:18,AT,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,348,28-4L,15165,Train,DLI? (unclear),5,PF-2,11:26,11:26,2026-12-27,11:23,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,364,28-4R,12581,Train,NDLS? (unclear),6,PF-3,11:31,11:31,2026-12-27,11:28,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,349,28-4L,14662,Train,DLI? (unclear),5,PF-2,11:32,11:32,2026-12-27,11:29,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,365,28-4R,64423,Train,NDLS? (unclear),7,,11:42,12:03,2026-12-27,11:38,GAL,ANVT/DSAP/DSBP,GZB line IV; departure time unclear,yes,reading unclear
+2026-12-27,Up,350,28-4L,22458,Train,DLI? (unclear),5,PF-2,11:46,11:46,2026-12-27,11:44,AT,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,366,28-4R,12901,Train,NDLS? (unclear),6,PF-3,11:52,11:52,2026-12-27,11:49,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,351,28-4L,19326,Train,DLI? (unclear),5,PF-2,11:55,11:56,2026-12-27,11:52,GAL,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,367,28-4R,12557,Train,MFP?/ANVT,8,PF-5,12:02,12:02,2026-12-27,11:57,AT,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,352,28-4L,64491,Train,DLI? (unclear),5,PF-2,12:04,12:05,2026-12-27,12:01,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,353,28-4L,14321,Train,DLI? (unclear),5,PF-2,12:10,12:10,2026-12-27,12:08,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,368,28-4R,22405,Train,BSP?/ANVT,8,PF-5,12:12,12:12,2026-12-27,12:07,AT,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,354,28-4L,12313,Train,DLI? (unclear),5,PF-2,12:16,12:16,2026-12-27,12:13,GAL,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,369,28-5L,14522,Train,UMB? (unclear),5,PF-2,12:23,12:23,2026-12-27,12:20,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,386,28-5R,20507,Train,ANVT? (unclear),8,PF-5,12:32,12:32,2026-12-27,12:28,AT,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,370,28-5L,64052,Train,unclear,5,PF-2,12:35,12:36,2026-12-27,12:32,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,387,28-5R,19566,Train,DDN?/unclear,6,PF-3,12:38,12:38,2026-12-27,12:34,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,388,28-5R,20829,Train,RNC/NDLS?,6,PF-3,12:43,12:43,2026-12-27,12:40,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,371,28-5L,13258,Train,DNR? (unclear),5,PF-2,12:45,12:48,2026-12-27,12:41,AT,ANVT/DSAP/DSBP,GZB line III; remark P 20833,yes,reading unclear
+2026-12-27,Up,372,28-5L,12423,Train,DBRG? (unclear),6,PF-3,12:50,12:53,2026-12-27,12:47,GAL,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,389,28-5R,15725,Train,NGP?/ANVT,8,PF-5,13:09,13:09,2026-12-27,13:04,AT,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,373,28-5L,20801,Train,JUC?/unclear,5,PF-2,13:11,13:11,2026-12-27,13:07,GAL,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,374,28-5L,14682,Train,unclear,5,PF-2,13:17,13:17,2026-12-27,13:14,ML,ANVT/DSAP/DSBP,GZB line III; remark 5204?,yes,reading unclear
+2026-12-27,Up,375,28-5L,20505,Train,DNR?/unclear,6,PF-3,13:26,13:27,2026-12-27,13:23,GAL,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,376,28-5L,15621,Train,ROK? (unclear),5,PF-2,13:30,13:30,2026-12-27,13:28,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,390,28-5R,12392,Train,TE/NDLS,6,PF-3,13:31,13:31,2026-12-27,13:26,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,391,28-5R,22449,Train,NDLS,6,PF-3,13:41,13:41,2026-12-27,13:38,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,392,28-5R,82001,Train,TE/NDLS (train number unclear),6,PF-3,13:48,13:48,2026-12-27,13:45,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,393,28-5R,18427,Train,PURI/ANVT,8,PF-5,13:57,13:57,2026-12-27,13:54,AT,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,377,28-5L,64583,Train,unclear,5,PF-2,13:58,13:59,2026-12-27,13:56,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,378,28-5L,22341,Train,NDLS? (unclear),6,PF-3,14:10,14:10,2026-12-27,14:06,GAL,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,394,28-5R,02487,Train,NDLS (04087 also written),6,PF-3,14:10,14:16,2026-12-27,14:06,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,395,28-5R,22362,Train,CE special? NDLS (unclear),6,PF-3,14:29,14:29,2026-12-27,14:25,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,379,28-5L,12419,Train,Gonda? (unclear),5,PF-2,14:30,14:36,2026-12-27,14:27,GAL,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,380,28-5L,12815,Train,PURI/ANVT? (unclear),8,PF-5,14:49,14:50,2026-12-27,14:45,AT,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,381,28-5L,22415,Train,BSB?/unclear,6,PF-3,14:58,14:58,2026-12-27,14:54,GAL,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,382,28-5L,15036,Train,KGM? (unclear),5,PF-2,15:18,15:18,2026-12-27,15:14,ML,ANVT/DSAP/DSBP,GZB line III; remark X ECR (unclear),yes,reading unclear
+2026-12-27,Up,383,28-5L,12561,Train,unclear,5,PF-2,15:23,15:23,2026-12-27,15:19,GAL,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,396,28-5R,HTE-SPL,Train,"HTE special, NDLS? (unclear)",6,PF-3,15:24,15:29,2026-12-27,15:00,GAL,ANVT/DSAP/DSBP,GZB line IV; remark VIG SPL,yes,reading unclear
+2026-12-27,Up,384,28-5L,15304,Train,unclear,6,PF-3,15:30,15:31,2026-12-27,15:26,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,385,28-5L,20817,Train,NDLS? (unclear),6,PF-3,15:42,15:42,2026-12-27,15:38,GAL,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,397,28-5R,ECR-MTC,ECR,MTC ECR to NDLS,6,PF-3,15:53,15:53,2026-12-27,15:30,GAL,ANVT/DSAP/DSBP,GZB line IV; remark SCOR 93 09418,yes,reading unclear
+2026-12-27,Up,398,28-6L,14332,Train,KLK?/DLI? (unclear),5,PF-2,15:53,15:57,2026-12-27,15:49,ML,ANVT/DSAP/DSBP,GZB line III; handover 16:00 follows this row,yes,reading unclear
+2026-12-27,Up,412,28-6R,HPIL-GDG4,Train,HPIL-GDG4 special (unclear),6,PF-3,15:58,15:58,2026-12-27,15:53,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,399,28-6L,64904,Train,DLI? (unclear),5,PF-2,16:18,16:18,2026-12-27,16:14,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,400,28-6L,15909,Train,unclear,5,PF-2,16:30,16:30,2026-12-27,16:27,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,413,28-6R,64429,Train,GZB/NDLS,6,PF-3,16:40,16:41,2026-12-27,16:38,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,401,28-6L,64107,Train,DLI? (unclear),5,PF-2,16:56,16:56,2026-12-27,16:53,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,414,28-6R,64433,Train,GZB/NDLS,6,PF-3,17:00,17:01,2026-12-27,16:58,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,402,28-6L,RHA-NMG,Train,RHA-NMG special,5,PF-2,17:13,17:13,2026-12-27,17:10,ML,ANVT/DSAP/DSBP,GZB line III; remark VIG SPL,yes,reading unclear
+2026-12-27,Up,403,28-6L,64906,Train,DLI? (unclear),5,PF-2,17:22,17:23,2026-12-27,17:19,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,415,28-6R,64441,Train,GZB/NDLS,6,PF-3,17:30,17:31,2026-12-27,17:28,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,404,28-6L,64151,Train,DLI? (unclear),5,PF-2,17:32,17:38,2026-12-27,17:30,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,416,28-6R,64471,Train,GZB/PNP,6,PF-3,17:57,17:58,2026-12-27,17:54,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,417,28-6R,19020,Train,HWH?/unclear,6,PF-3,18:16,18:16,2026-12-27,18:13,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,418,28-6R,ECR12802,ECR,ECR to ANVT,8,PF-5,18:35,18:35,2026-12-27,18:30,AT,ANVT/DSAP/DSBP,GZB line IV,,
+2026-12-27,Up,405,28-6L,64409,Train,DLI? (unclear),5,PF-2,18:43,18:44,2026-12-27,18:40,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,419,28-6R,AO-ASE,Engine,"AO-ASE (engine or special, unclear)",6,PF-3,18:55,18:55,2026-12-27,18:51,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,406,28-6L,14151,Train,CNB?/ANVT,8,PF-5,19:03,19:03,2026-12-27,19:00,AT,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,420,28-6R,64443,Train,GZB/NDLS,6,PF-3,19:15,19:16,2026-12-27,19:10,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,407,28-6L,22891,Train,BSB?/ANVT,8,PF-5,19:20,19:20,2026-12-27,19:16,AT,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,421,28-6R,HURB-SIRSATTON,Train,HURB-SIRSATTON (unclear),6,PF-3,19:20,19:20,2026-12-27,19:14,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,408,28-6L,20463,Train,SPT? (unclear),5,PF-2,19:42,19:42,2026-12-27,19:38,GAL,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,422,28-6R,11039,Train,KUR? (unclear),6,PF-3,20:19,20:19,2026-12-27,20:17,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,423,28-6R,12487,Train,JBP?/ANVT,8,PF-5,20:35,20:35,2026-12-27,20:31,AT,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,424,28-6R,DORG-ICB,Train,DORG-ICB (unclear),6,PF-3,20:45,20:45,2026-12-27,20:40,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,409,28-6L,18309,Train,TPR? (unclear),5,PF-2,20:58,20:58,2026-12-27,20:55,GAL,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,410,28-6L,13035,Train,unclear,5,PF-2,21:05,21:07,2026-12-27,21:02,GAL,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,425,28-6R,PHOL-61804,Train,"PHOL special, DK? (unclear)",6,PF-3,21:08,21:08,2026-12-27,21:05,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,411,28-6L,15032,Train,unclear,5,PF-2,21:18,21:18,2026-12-27,21:16,GAL,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,426,28-6R,13505,Train,MYQ?/ANVT,8,PF-5,21:30,21:30,2026-12-27,21:26,AT,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,427,28-7L,19037,Train,KT? (unclear),5,PF-2,21:44,21:44,2026-12-27,21:42,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,428,28-7L,13051,Train,HWH?/unclear,5,PF-2,21:52,21:52,2026-12-27,21:49,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,429,28-7L,20412,Train,unclear,5,PF-2,22:00,22:00,2026-12-27,21:58,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,442,28-7R,GNL-EIBCN,Train,GNL-EIBCN special (unclear),6,PF-3,22:00,22:00,2026-12-27,21:55,GAL,ANVT/DSAP/DSBP,GZB line IV; remark Via SPR,yes,reading unclear
+2026-12-27,Up,443,28-7R,12018,Train,NDLS,6,PF-3,22:38,22:38,2026-12-27,22:36,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,430,28-7L,64409,Train,DLI? (unclear),5,PF-2,22:49,22:50,2026-12-27,22:46,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,431,28-7L,SMT-BAN,Train,SMT-BAN special (unclear),5,PF-2,23:00,23:00,2026-12-27,22:53,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-27,Up,444,28-7R,12003,Train,LKO Shatabdi,6,PF-3,23:11,23:11,2026-12-27,23:08,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,445,28-7R,64465,Train,GZB/NDLS,6,PF-3,23:19,23:20,2026-12-27,23:16,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,446,28-7R,22435,Train,unclear,5,PF-2,23:54,23:54,2026-12-27,23:52,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-27,Up,432,28-7L,OAB-TKD,Train,OAB-TKD (unclear),5,PF-2,23:59,23:59,2026-12-27,23:53,GAL,ANVT/DSAP/DSBP,GZB line III; remark SWR BOOST 54563 9644,yes,reading unclear
+2026-12-28,Up,433,28-7L,54307,Train,MB? (unclear),5,PF-2,00:10,00:15,2026-12-28,00:07,ML,ANVT/DSAP/DSBP,GZB line III; handover 00:00 before this row,yes,reading unclear
+2026-12-28,Up,447,28-7R,MB-CMK,Train,MB-CMK via TKD (unclear),6,PF-3,00:12,00:12,2026-12-28,00:08,GAL,ANVT/DSAP/DSBP,GZB line IV; handover 00:00 before this row,yes,reading unclear
+2026-12-28,Up,448,28-7R,PMKM-NDT,Train,PMKM-NDT (unclear),6,PF-3,00:57,00:57,2026-12-28,00:53,GAL,ANVT/DSAP/DSBP,GZB line IV; remark via TKD,yes,reading unclear
+2026-12-28,Up,434,28-7L,22405,Train,NLE?/ANVT,8,PF-5,01:12,01:16,2026-12-28,01:04,AT,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-28,Up,449,28-7R,IORG-ICB,Train,IORG-ICB (unclear),6,PF-3,01:36,01:36,2026-12-28,01:32,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-28,Up,435,28-7L,ECR64420,ECR,ECR to ANVT,6,PF-3,01:44,01:48,2026-12-28,01:32,GAL,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-28,Up,450,28-7R,CE-TKD,Train,CE special TKD (unclear),6,PF-3,01:54,01:54,2026-12-28,01:50,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-28,Up,436,28-7L,PRT-E,Train,PRT-E special (unclear),6,PF-3,02:02,02:02,2026-12-28,01:58,GAL,ANVT/DSAP/DSBP,GZB line III; remark PG DCD?,yes,reading unclear
+2026-12-28,Up,451,28-7R,EIE-NDLS,Train,EIE special NDLS (unclear),6,PF-3,02:12,02:12,2026-12-28,02:09,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-28,Up,437,28-7L,15707,Train,unclear,5,PF-2,02:19,02:20,2026-12-28,02:16,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-28,Up,452,28-7R,15025,Train,MBN? (unclear),8,PF-5,02:42,02:42,2026-12-28,02:38,AT,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-28,Up,438,28-7L,15092,Train,unclear,5,PF-2,03:14,03:14,2026-12-28,03:11,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-28,Up,453,28-7R,GD-EBCN,Train,GD-EBCN special (unclear),6,PF-3,03:26,03:26,2026-12-28,03:22,GAL,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-28,Up,439,28-7L,14217,Train,unclear,6,PF-3,03:31,03:33,2026-12-28,03:28,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-28,Up,440,28-7L,15014,Train,unclear,5,PF-2,03:39,03:41,2026-12-28,03:36,ML,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
+2026-12-28,Up,454,28-7R,12801,Train,PURI/ANVT,8,PF-5,03:46,03:46,2026-12-28,03:42,AT,ANVT/DSAP/DSBP,GZB line IV,yes,reading unclear
+2026-12-28,Up,441,28-7L,18228,Train,BSB? (unclear),6,PF-3,03:52,03:54,2026-12-28,03:48,GAL,ANVT/DSAP/DSBP,GZB line III,yes,reading unclear
