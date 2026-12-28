@@ -68,6 +68,10 @@ work = [
  ('2026-12-26', 'Block / disconnection', 'T-01CT disconnected 00:35 to 01:05, T-02CT 02:25 to 02:55, T-17TF 03:10 to 03:40 (26-1); CH-2 disconnected 09:45 to 10:15, CH-03 10:25 to 10:55 (26-2).', '26-1', 'yes'),
  ('2026-12-26', 'Staff note', 'Night patrolling staff Ravinder and Tushant arrived 23:15, 01:35 and 04:40 (26-1). ECR 19019 stabled on Up line 1 from 04:38 and left 13:20; ECR 4005 stabled on Up line 1 at 18:30; ECR 04441 shown stabled on Up line 4 (26-3, no times); BTMW ECR stabled on Down line 4 at 02:00 (26-1). 30-wagon MBMB-ATLP rake found jammed on Up and released by TM Sandeep (26-3).', '26-1', 'yes'),
  ('2026-12-26', 'Data gap', 'Scan covers 26 Dec 00:00 to 22:05 on both sheets. Down sheet after 21:54 and Up after 22:01 on 26 Dec are not in this scan. The first rows on page 26-1 repeat rows already loaded from page 25-7.', '26-3', 'yes'),
+ ('2026-12-27', 'Shift handover', 'Mukesh Singh Rawat took charge at 15:00 on 27 Dec (27-1); Deepak Kumar took over at 22:00 (27-2, 27-3). Night shift staff Rajender Meena and Rajender Prashad on the Down sheet 28 Dec (27-3).', '27-1', ''),
+ ('2026-12-27', 'Block / disconnection', 'Up sheet 27-2: T-02AT disconnected 19:10 to 19:40, reconnected 19:40, disconnected again 19:40 to 20:10, reconnected 20:10 (numbers partly legible). 28 Dec 27-3: another disconnection about 01:30 to 02:00 (numbers not legible).', '27-2', 'yes'),
+ ('2026-12-27', 'Staff note', 'ECR 4005 shown on Up line 1 at 18:50 (to NZM, for stabling) and left 18:52. Down sheet ends 27 Dec with Couple E/L TKD at 23:05 and resumes at 00:08 on 28 Dec.', '27-2', 'yes'),
+ ('2026-12-27', 'Data gap', 'Scan covers Up 27 Dec 08:14 to 28 Dec 05:53 and Down 09:42 to 28 Dec 05:59. Missing: 26 Dec 22:05 to 27 Dec 08:14 (Up) and 09:42 (Down). Down has no rows 15:37 to 16:47, Up none 22:17 to 23:14. Scan ends 28 Dec about 06:00.', '27-3', 'yes'),
  ('2026-12-21', 'Data gap', 'No Up rows between 14:10 and 16:17 and the Down sheet has a gap near 14:25 to 15:12 in the photos supplied.', 2, 'yes'),
 ]
 with open(root/'data/brsq_work_items_2026-12-21.csv', 'w', newline='', encoding='utf8') as f:
