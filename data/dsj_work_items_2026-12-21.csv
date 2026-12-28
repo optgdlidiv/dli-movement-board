@@ -71,3 +71,13 @@ date,from,to,item,detail,register_page,verify
 2026-12-27,00:10,00:40,Track disconnection,"Disconnection of track no. 88AT allowed 00:10 to 00:40, reconnection received 00:40. Patrolling started by patrolmen Diwan and Tarun, km 8/0 to 6/? (page 10).",10,yes
 2026-12-27,00:45,01:15,Track disconnection,"Disconnection of track no. 88BT allowed 00:45 to 01:15, reconnection received 01:15 (page 10).",10,
 2026-12-27,01:20,01:50,Track disconnection,"Disconnection of SH No. 46 allowed 01:20 to 01:50, reconnection received 01:50 (Down sheet, page 10).",10,
+2026-12-27,03:20,04:00,Night inspection,"Night inspection started 03:20 and completed 04:00, by SS/DSJ (Up sheet, page 11).",11,
+2026-12-27,02:40,,Night patrolling,"Patrolling started by Tarun and Dilwan, km 6/6 to 8/10 at 02:40 (Down sheet, page 11).",11,yes
+2026-12-27,08:00,,Shift handover,"27 Dec: Raman Kumar (SM DSJ) off duty at 08:00. Naveen Chand Pandey (SM/DSJ) took over at 08:00.",11,
+2026-12-27,09:00,09:30,Track disconnection,"Disconnection of track no. 03-T for perimeter check allowed 09:00 to 09:30, reconnection at 09:30 (page 11).",11,yes
+2026-12-27,09:40,10:25,Point disconnection,"Disconnection of point no. 114 for perimeter check 09:40 to 10:25, reconnection at 10:25 (page 12).",12,
+2026-12-27,10:30,11:00,Signal disconnection,"Disconnection of signal S-8 for perimeter check 10:30 to 11:00, reconnection at 11:00 (page 12).",12,
+2026-12-27,12:00,12:30,Signal disconnection,"Disconnection of signal S-10 for perimeter check 12:00 to 12:30, reconnection at 12:30 (Down sheet, page 12).",12,
+2026-12-27,16:00,,Shift handover,"27 Dec: Naveen Chand Pandey relieved at 16:00 by Abhishek Sethi (SM/DSJ).",12,
+2026-12-27,23:00,,Shift handover,"27 Dec: Abhishek Sethi off duty at 23:00. Raman Kumar (SM DSJ) on duty at 23:00.",13,
+2026-12-28,00:40,,Night patrolling,"Night patrolling team Diwan and Amandeep at 00:40, km 8/0 to 6/0 (Up sheet, page 13).",13,yes

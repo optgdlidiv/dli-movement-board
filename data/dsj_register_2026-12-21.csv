@@ -420,3 +420,65 @@ date,sheet,sn,page,train,type,description,line,platform,arrive,depart,depart_dat
 2026-12-27,Down,230,10,15084,Train,STD-JSLS to TKD,3,,00:03,00:07,2026-12-27,23:54,LPNR,"entered section 23:54 on 26 Dec, arrived 00:03 on 27 Dec",,
 2026-12-27,Up,190,10,24466,Train,"TKD-E/BCN-ANDI, second number 23986",2,,00:40,00:43,2026-12-27,00:36,BRSQ,,,
 2026-12-27,Up,191,10,PWL-JBPJ,Train,PWL-JBPJ HRE (number cut off),2,,01:37,01:41,2026-12-27,01:25,BRSQ,,yes,reading unclear
+2026-12-27,Down,231,11,21963+21954,Train,21963+21954 M-AST E/BOX (unclear) to TKD,3,,02:43,02:47,2026-12-27,02:36,LPNR,remark SCRBOXN 76199,yes,reading unclear
+2026-12-27,Up,192,11,PWL-HTGDK,Train,"PWL-HTGDK (unclear), DLI written above",2,,02:47,02:51,2026-12-27,02:41,BRSQ,remarks 49289,yes,reading unclear
+2026-12-27,Up,193,11,WJ-FN,Train,WJ-FN,2,,03:15,03:19,2026-12-27,03:08,BRSQ,remarks 41125,,
+2026-12-27,Up,194,11,GUNA-UMB,Train,GUNA-UMB via DUK,2,,03:30,03:34,2026-12-27,03:23,BRSQ,remark 28004,,
+2026-12-27,Down,232,11,ASANE BOXN,Train,ASANE BOXN to TKD,3,,03:45,03:49,2026-12-27,03:37,LPNR,remark 279057 and 84473,yes,reading unclear
+2026-12-27,Down,233,11,ASE-HPCM,Train,ASE-HPCM to TKD (unclear),3,,04:44,04:50,2026-12-27,04:36,LPNR,remark 27003,yes,reading unclear
+2026-12-27,Down,234,11,STPB E/BOX,Train,STPB E/BOX to TKD,3,,04:56,05:00,2026-12-27,04:48,LPNR,remark 42406,,
+2026-12-27,Up,195,11,PSRS-STPB,Train,PSRS-STPB via ULC (unclear),2,,05:03,05:07,2026-12-27,04:56,BRSQ,remark 60364,yes,reading unclear
+2026-12-27,Up,196,11,20423,Train,"20423 Patalkot Exp, SEY-FZR",1,PF-1,05:45,05:56,2026-12-27,05:38,BRSQ,remark 45049,,
+2026-12-27,Down,235,11,SNL-IAGR,Train,SNL-IAGR to TKD,3,,06:00,06:03,2026-12-27,05:50,LPNR,remark 41822,,
+2026-12-27,Down,236,11,ECR 20155,ECR,ECR 20155 to TKD,3,,06:09,06:13,2026-12-27,06:00,LPNR,,,
+2026-12-27,Down,237,11,DAU-MAAM,Train,DAU-MAAM to TKD,3,,06:36,06:40,2026-12-27,06:28,LPNR,remark 24561 and 27246,,
+2026-12-27,Up,197,11,TKD-EBCN,Train,TKD-EBCN ANDI,2,,06:43,06:47,2026-12-27,06:35,BRSQ,remark 24677,,
+2026-12-27,Down,238,11,ECR 00240,ECR,"ECR Maharaja Express DEE to DSJ, 00240 ex DSJ Up 08:00 (Up sheet line 1)",1,PF-1,06:55,08:00,2026-12-27,06:39,LPNR,"Down arrival row and Up despatch row merged. Up remark: power 40201+40050 to LPNR, 12579 to BRSQ. Loco 33361 written beside",,
+2026-12-27,Up,198,11,JND-NPSB,Train,JND-NPSB via DUK,2,,07:24,07:28,2026-12-27,07:15,BRSQ,remark 51023,,
+2026-12-27,Down,239,11,ECR 00448,ECR,"ECR 00448 NDA SPL to DSJ, stabled line 6 with loco 33361, load 20+40 (stable 08:30), despatched 15:04 to TKD (page 12)",6,,07:35,15:04,2026-12-27,07:11,LPNR,"Arrival page 11, despatch page 12 row circled line 1. Arrival and despatch rows merged",yes,reading unclear
+2026-12-27,Up,199,11,MLR-PDLL,Train,MLR-PDLL ARE (unclear),2,,08:04,08:08,2026-12-27,07:42,BRSQ,"arrival 08:04 against entry 07:42, remark 33729",yes,reading unclear
+2026-12-27,Up,200,11,T/WAGON,Train,Tower wagon to PTNR,2,,08:15,08:19,2026-12-27,08:10,BRSQ,,,
+2026-12-27,Up,201,11,KMKA-MTSS,Train,KMKA-MTSS,2,,08:37,08:41,2026-12-27,08:31,BRSQ,,,
+2026-12-27,Up,202,11,CE ENG-GNDT,Engine,"CE engine, GNDT (unclear)",2,,09:18,09:22,2026-12-27,09:13,BRSQ,numbers 33145 and 43992 written,yes,reading unclear
+2026-12-27,Down,240,12,ECR 18478,ECR,ECR 18478 DEE to NZM,3,,09:55,09:59,2026-12-27,09:50,LPNR,"remarks 39244, 205409, F/T",,
+2026-12-27,Down,241,12,ECR 12429,ECR,"ECR 12429 Delhi area, stabled line 4, despatched 16:14",4,PF-2/PF-3,10:10,16:14,2026-12-27,09:58,LPNR,remark 37167,,
+2026-12-27,Down,242,12,NAS-JAB,Train,NAS-JAB to TKD,3,,10:57,11:01,2026-12-27,10:50,LPNR,"numbers 2340 and 22920 written, remark F/T",,
+2026-12-27,Down,243,12,SSB-DMT,Train,SSB-DMT to TKD,3,,11:26,11:30,2026-12-27,11:17,LPNR,"remark 32566, F/T",,
+2026-12-27,Up,203,12,CPNI-FN,Train,CPNI-FN,2,,11:33,11:37,2026-12-27,11:26,BRSQ,remark 24636,,
+2026-12-27,Down,244,12,20424,Train,20424 FZR-SEY,1,PF-1,12:14,12:22,2026-12-27,12:05,LPNR,remark 37845,,
+2026-12-27,Up,204,12,ECR 15308,ECR,ECR 15308 to BASE (unclear),2,,12:25,12:30,2026-12-27,12:01,BRSQ,arrival 12:25 against entry 12:01,yes,reading unclear
+2026-12-27,Up,205,12,CMLK-DICO,Train,CMLK-DICO,2,,12:41,12:45,2026-12-27,12:34,BRSQ,remark 45793,,
+2026-12-27,Up,206,12,PSRS-STPV,Train,PSRS-STPV,2,,13:00,13:04,2026-12-27,12:52,BRSQ,remark 32049,,
+2026-12-27,Up,207,12,PSRS-STPV,Train,PSRS-STPV (second one),2,,13:32,13:36,2026-12-27,13:25,BRSQ,remark 60636,,
+2026-12-27,Up,208,12,ECR 04082,ECR,ECR 04082 to PTNR,2,,13:44,13:48,2026-12-27,13:37,BRSQ,,,
+2026-12-27,Down,245,12,SOG E/BOX,Train,SOG E/BOX to TKD via yard,3,,14:09,14:13,2026-12-27,14:03,LPNR,remark 39787,,
+2026-12-27,Up,209,12,PYAG-KZW,Train,PYAG-KZW-SPL (unclear),2,,14:16,14:20,2026-12-27,14:08,BRSQ,remark 12862 and 41953,yes,reading unclear
+2026-12-27,Up,210,12,SKL-FN,Train,SKL-FN,2,,14:28,14:32,2026-12-27,14:23,BRSQ,remark 32070,,
+2026-12-27,Down,246,12,ECR 12559,ECR,ECR 12559 Delhi area,3,,15:12,15:16,2026-12-27,14:51,LPNR,remark 42408,,
+2026-12-27,Up,211,12,JDGT-GVG,Train,JDGT-GVG via DUK,3,,15:17,15:21,2026-12-27,15:10,BRSQ,remark 33916,yes,line not allowed on this sheet by connection table
+2026-12-27,Down,247,12,ECR 12551,ECR,ECR 12551 Delhi area,6,,15:30,15:47,2026-12-27,15:13,LPNR,,yes,reading unclear
+2026-12-27,Up,212,12,KMKA-NPSB,Train,KMKA-NPSB via DUK,2,,15:46,15:50,2026-12-27,15:38,BRSQ,remark 41186 and 32097,,
+2026-12-27,Down,248,12,BHOLI-LKU,Train,"Bholi-LKU to GZB, held line 3 (M/over written), despatched 18:35 (page 13)",3,,15:55,18:35,2026-12-27,15:40,LPNR,"Arrival page 12, despatch on page 13 Down row 'T/O'. Remarks 47444 and 42342",yes,reading unclear
+2026-12-27,Up,213,12,CMLK-PCRQ,Train,CMLK-PCRQ via DUK,2,,16:19,16:19,2026-12-27,16:13,BRSQ,"despatch cell hard to read, taken equal to arrival, remark 32188",yes,reading unclear
+2026-12-27,Up,214,13,HTE-MILITARY SP,Train,HTE-Military Sp to BTI,2,,16:34,16:35,2026-12-27,16:30,BRSQ,remark 31356,,
+2026-12-27,Down,249,13,GHS-BWT,Train,GHS-BWT to TKD,4,PF-2/PF-3,17:04,17:08,2026-12-27,16:59,LPNR,"remarks 41592, 42850",,
+2026-12-27,Up,215,13,HPIL-GDGH,Train,HPIL-GDGH,2,,17:12,17:13,2026-12-27,17:08,BRSQ,remark 49271,,
+2026-12-27,Up,218,13,ECR 04087,ECR,"ECR 04087 DLI/TKD/ANVT to DSJ line 6, despatched DEE 20:05",6,,17:18,20:05,2026-12-27,17:12,BRSQ,"Down arrival row and Up despatch row merged. Up remark 35/42, HR-SLR 251334",,
+2026-12-27,Up,216,13,BOSB-ADMS,Train,BOSB-ADMS via DUK,2,,17:23,17:24,2026-12-27,17:19,BRSQ,remark 44415,,
+2026-12-27,Down,250,13,MTSS E/BOX,Train,"MTSS E/BOX to AST, KURJA",4,PF-2/PF-3,18:23,18:27,2026-12-27,18:16,LPNR,remark 41605,,
+2026-12-27,Up,217,13,CFCJ-GFPA,Train,CFCJ-GFPA,2,,18:28,18:29,2026-12-27,18:23,BRSQ,remark 44477,,
+2026-12-27,Down,251,13,SBG E/BOX,Train,SBG E/BOX for TKD yard,3,,19:15,19:16,2026-12-27,19:05,LPNR,remark 41943,,
+2026-12-27,Down,252,13,ECR DLI-TKJ,ECR,ECR DLI-TKJ,3,,19:23,19:24,2026-12-27,19:19,LPNR,remark 27450,,
+2026-12-27,Down,253,13,MTSS E/BOX,Train,MTSS E/BOX to TKD,3,,20:10,20:11,2026-12-27,19:59,LPNR,remark 42521,,
+2026-12-27,Up,219,13,A5-ASE,Train,A5-ASE (unclear),2,,20:15,20:16,2026-12-27,20:02,BRSQ,remark 60073,yes,reading unclear
+2026-12-27,Down,254,13,STPB E/BOX,Train,STPB E/BOX to TKD,3,,20:28,20:29,2026-12-27,20:24,LPNR,remark 60211,,
+2026-12-27,Up,220,13,HURB-SSA,Train,HURB-SSA+TUN (unclear),2,,20:29,20:30,2026-12-27,20:25,BRSQ,remark 49205,yes,reading unclear
+2026-12-27,Down,255,13,ECR 14005,ECR,ECR 14005 to NZM,3,,20:38,20:39,2026-12-27,20:32,LPNR,remark 42447,,
+2026-12-27,Up,221,13,PHEU-STPB,Train,PHEU-STPB,2,,20:50,20:51,2026-12-27,20:46,BRSQ,remarks 33756 and 30774,,
+2026-12-27,Down,256,13,GPHR-HTPP,Train,GPHR-HTPP to TKD,3,,20:50,20:51,2026-12-27,20:42,LPNR,remark 27443,yes,reading unclear
+2026-12-27,Up,222,13,10RG-ICB,Train,10RG-ICB (unclear),2,,21:46,21:47,2026-12-27,21:42,BRSQ,remark 49095,yes,reading unclear
+2026-12-27,Up,223,13,PHDL-EIBCN,Train,PHDL-EIBCN-DK2,2,,22:10,22:11,2026-12-27,22:06,BRSQ,remark 31785,,
+2026-12-27,Up,224,13,GJL-EIBCN,Train,GJL-EIBCN-KLE,2,,23:07,23:08,2026-12-27,23:03,BRSQ,,,
+2026-12-27,Down,257,13,CLK-LANG,Train,CLK/LANG to TKD (unclear),3,,23:17,23:21,2026-12-27,23:08,LPNR,remarks 27359 and 23587,yes,reading unclear
+2026-12-28,Down,258,13,SOG E/BOX,Train,SOG E/BOX to GZB,3,,00:22,,,00:14,LPNR,"despatch cell cut off ('00'), remark 44263",yes,reading unclear; arrival or departure time missing
+2026-12-28,Up,225,13,CIB,Train,CIB (SHUN POS) and DEE (unclear),2,,00:43,00:47,2026-12-28,00:35,BRSQ,remarks 36519 and 36524,yes,reading unclear
